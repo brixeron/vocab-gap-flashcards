@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vocab-GAP · Flashcards</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<main class="shell">
+<header class="top">
+<div><p class="eyebrow">BACKEND ENGINEERING</p><h1>Vocab<span>-GAP</span></h1><p class="subtitle">Flashcards · HTTP</p></div>
+<button id="theme" class="icon-button" type="button" aria-label="Змінити тему">◐</button>
+</header>
+<section class="stats" aria-label="Статистика карток">
+<div><strong id="total">10</strong><span>Карток</span></div>
+<div><strong id="due">—</strong><span>До повторення</span></div>
+<div><strong id="known">—</strong><span>Знаю</span></div>
+</section>
+<nav class="modes" aria-label="Режим навчання">
+<button type="button" data-mode="due" aria-pressed="true">На сьогодні</button>
+<button type="button" data-mode="all" aria-pressed="false">Усі</button>
+<button type="button" data-mode="missed" aria-pressed="false">Помилки</button>
+</nav>
+<div id="storage-warning" class="notice" role="status" hidden>Локальне сховище недоступне. Результати зберігаються лише до закриття сторінки.</div>
+<section id="study" hidden aria-label="Навчальна картка">
+<div class="progress-label"><span id="position">1 / 10</span><span id="topic"></span></div>
+<progress id="progress" max="10" value="0" aria-label="Прогрес поточного проходу"></progress>
+<button id="card" class="flashcard" type="button" aria-label="Показати відповідь" aria-pressed="false">
+<span id="side" class="side">ЗАПИТАННЯ</span><span id="card-text" class="card-text" aria-live="polite"></span><span class="flip-hint">↻ Натисни, щоб перевернути</span>
+</button>
+<div class="ratings"><button id="miss" class="miss" type="button" disabled>× Не знаю</button><button id="know" class="know" type="button" disabled>✓ Знаю</button></div>
+<p class="hint">Спочатку пригадай відповідь, потім переверни картку.</p>
+</section>
+<section id="message" class="message" aria-live="polite">Завантаження карток…</section>
+<footer><span>Тестова версія · 10 карток</span><span>Прогрес лише на цьому пристрої</span></footer>
+<noscript>Для тренажера потрібен JavaScript.</noscript>
+</main>
+</body>
+</html>
