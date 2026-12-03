@@ -77,10 +77,71 @@ $("card").addEventListener("click",()=>{revealed=!revealed;render();});
 $("know").addEventListener("click",()=>rate(true));$("miss").addEventListener("click",()=>rate(false));
 async function init(){
   try{
-    const response=await fetch("./cards.json");if(!response.ok)throw Error("HTTP "+response.status);
+    const response=await fetch("./cards.json?v=2");if(!response.ok)throw Error("HTTP "+response.status);
     const data=await response.json();
     if(!Array.isArray(data)||!data.length||data.some(c=>!c||!["id","topic","front","back"].every(k=>typeof c[k]==="string"&&c[k]))||new Set(data.map(c=>c.id)).size!==data.length)throw Error("Invalid deck");
     cards=data;ready=true;start("due");
   }catch{message("Не вдалося завантажити картки","Перевір підключення до інтернету та повтори спробу.","Спробувати ще раз",init);}
 }
 init();
+
+/* Installation and offline readiness are independent of review storage. */
+let installPrompt=null, registration=null, applyUpdate=false, workerReady=false, workerFailed=false;
+const standalone=matchMedia("(display-mode: standalone)");
+function installed(){return standalone.matches||navigator.standalone===true;}
+function updateInstallUI(){
+  $("install").hidden=installed();
+  if(installed()){$("install-help").hidden=true;$("install").setAttribute("aria-expanded","false");}
+}
+window.addEventListener("beforeinstallprompt",event=>{
+  event.preventDefault();installPrompt=event;updateInstallUI();
+});
+window.addEventListener("appinstalled",()=>{installPrompt=null;$("install").hidden=true;$("install-help").hidden=true;});
+if(standalone.addEventListener)standalone.addEventListener("change",updateInstallUI);
+$("install").addEventListener("click",async()=>{
+  if(installPrompt){
+    const prompt=installPrompt;installPrompt=null;
+    try{await prompt.prompt();await prompt.userChoice;}catch{$("install-help").hidden=false;}
+  }else{$("install-help").hidden=!$("install-help").hidden;}
+  $("install").setAttribute("aria-expanded",String(!$("install-help").hidden));
+});
+updateInstallUI();
+function updateOfflineStatus(){
+  const el=$("offline-status");
+  el.dataset.ready=String(workerReady);
+  if(workerReady)el.textContent=navigator.onLine?"Офлайн готовий":"Офлайн · картки доступні";
+  else if(workerFailed)el.textContent="Офлайн недоступний";
+  else el.textContent=navigator.onLine?"Підготовка офлайн…":"Немає з’єднання";
+}
+window.addEventListener("online",updateOfflineStatus);
+window.addEventListener("offline",updateOfflineStatus);
+function showUpdate(){if(registration?.waiting&&navigator.serviceWorker.controller)$("update").hidden=false;}
+$("update").addEventListener("click",()=>{
+  if(!registration?.waiting)return;
+  applyUpdate=true;$("update").disabled=true;$("update").textContent="Оновлення…";
+  registration.waiting.postMessage({type:"ACTIVATE_UPDATE"});
+});
+async function setupOffline(){
+  if(!("serviceWorker" in navigator)){workerFailed=true;updateOfflineStatus();return;}
+  navigator.serviceWorker.addEventListener("controllerchange",()=>{
+    if(applyUpdate){location.reload();return;}
+    workerReady=Boolean(navigator.serviceWorker.controller);updateOfflineStatus();
+  });
+  try{
+    registration=await navigator.serviceWorker.register("./sw.js",{scope:"./",updateViaCache:"none"});
+    workerReady=Boolean(navigator.serviceWorker.controller);updateOfflineStatus();showUpdate();
+    const watch=worker=>{
+      if(!worker)return;
+      const check=()=>{
+        if(worker.state==="installed")showUpdate();
+        if(worker.state==="redundant"&&!navigator.serviceWorker.controller){workerFailed=true;updateOfflineStatus();}
+      };
+      worker.addEventListener("statechange",check);check();
+    };
+    watch(registration.installing);
+    registration.addEventListener("updatefound",()=>watch(registration.installing));
+    navigator.serviceWorker.ready.then(()=>{workerReady=Boolean(navigator.serviceWorker.controller);updateOfflineStatus();});
+    document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"&&navigator.onLine)registration.update().catch(()=>{});});
+  }catch{workerFailed=true;updateOfflineStatus();}
+}
+setupOffline();
