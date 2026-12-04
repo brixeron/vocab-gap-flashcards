@@ -2,7 +2,7 @@
 
 [Open the mobile trainer](https://brixeron.github.io/vocab-gap-flashcards/)
 
-Version 0.9 includes **255 bilingual English–Ukrainian flashcards in 23 modules**: one introductory recall card for every topic in the 225-topic learning curriculum, plus 30 additional HTTP cards (including the original 10). Each question and answer shows the original English and its Ukrainian translation together. Questions and answers are independently authored summaries of general technical concepts, not personal assessment transcripts. This is a recall deck, not an exhaustive textbook or a measure of mastery.
+Version 0.10 includes **264 bilingual English–Ukrainian flashcards in 23 modules**: one introductory recall card for every topic in the 225-topic learning curriculum, plus 30 additional HTTP cards (including the original 10) and 9 authentication cards. Each question and answer shows the original English and its Ukrainian translation together. Questions and answers are independently authored summaries of general technical concepts, not personal assessment transcripts. This is a recall deck, not an exhaustive textbook or a measure of mastery.
 
 ## Features
 - Tap to reveal the answer, then mark the card known or missed.
@@ -12,7 +12,7 @@ Version 0.9 includes **255 bilingual English–Ukrainian flashcards in 23 module
 - Successful early practice does not accelerate the schedule.
 - The interface remains Ukrainian and module names remain English. Every card side displays English first and Ukrainian underneath, with one shared review rating.
 - Installable PWA and offline review after the first successful online cache preparation.
-- Existing HTTP card IDs and the localStorage key are preserved. Reviews of the original 10 cards remain valid; additional cards use stable gap-NNN or http-NNN IDs.
+- Existing HTTP card IDs and the localStorage key are preserved. Reviews of the original 10 cards remain valid; additional cards use stable gap-NNN, http-NNN or auth-NNN IDs.
 - The selected module, ratings and theme are stored in the browser. No backend, analytics, personal data or cross-device synchronization.
 
 ## Run locally

@@ -12,7 +12,7 @@ function load(){
       if(typeof saved.section==="string")section=saved.section;
       if(saved.reviews&&typeof saved.reviews==="object"&&!Array.isArray(saved.reviews)){
         for(const [id,r] of Object.entries(saved.reviews)){
-          if(/^(?:http|gap)-[0-9]+$/.test(id)&&r&&Number.isFinite(r.due)&&Number.isInteger(r.streak)&&r.streak>=0&&r.streak<=INTERVALS.length&&["known","missed"].includes(r.rating))reviews[id]=r;
+          if(/^(?:http|gap|auth)-[0-9]+$/.test(id)&&r&&Number.isFinite(r.due)&&Number.isInteger(r.streak)&&r.streak>=0&&r.streak<=INTERVALS.length&&["known","missed"].includes(r.rating))reviews[id]=r;
         }
       }
     }
@@ -94,7 +94,7 @@ $("card").addEventListener("click",()=>{revealed=!revealed;render();});
 $("know").addEventListener("click",()=>rate(true));$("miss").addEventListener("click",()=>rate(false));
 async function init(){
   try{
-    const response=await fetch("./cards.json?v=9");if(!response.ok)throw Error("HTTP "+response.status);
+    const response=await fetch("./cards.json?v=10");if(!response.ok)throw Error("HTTP "+response.status);
     const data=await response.json();
     if(!Array.isArray(data)||!data.length||data.some(c=>!c||!["id","section","topic","front","back","front_uk","back_uk"].every(k=>typeof c[k]==="string"&&c[k]))||new Set(data.map(c=>c.id)).size!==data.length)throw Error("Invalid deck");
     cards=data;populateSections();ready=true;start("due");

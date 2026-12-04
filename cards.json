@@ -2293,5 +2293,86 @@
     "back": "On a stable network with an established HTTP/2 connection and application-bound response latency.",
     "front_uk": "Коли HTTP/3 може майже не покращити продуктивність?",
     "back_uk": "У стабільній мережі з уже встановленим HTTP/2-з'єднанням, коли затримку визначає обробка в застосунку."
+  },
+  {
+    "id": "auth-001",
+    "section": "Authentication & authorization",
+    "topic": "Authentication",
+    "front": "Identification vs authentication?",
+    "back": "Identification states a claimed identity; authentication verifies evidence of that identity.",
+    "front_uk": "Чим identification відрізняється від authentication?",
+    "back_uk": "Identification повідомляє заявлену ідентичність; authentication перевіряє доказ цієї ідентичності."
+  },
+  {
+    "id": "auth-002",
+    "section": "Authentication & authorization",
+    "topic": "Authentication",
+    "front": "What are the three categories of authentication factors?",
+    "back": "Knowledge, possession and inherence: something you know, have or are.",
+    "front_uk": "Які три категорії факторів автентифікації?",
+    "back_uk": "Знання, володіння та біометрична характеристика: те, що знаєш, маєш або чим є."
+  },
+  {
+    "id": "auth-003",
+    "section": "Authentication & authorization",
+    "topic": "Authentication",
+    "front": "Does a password plus a PIN constitute MFA?",
+    "back": "No. Both are knowledge factors; MFA requires distinct factor categories.",
+    "front_uk": "Чи є пароль разом із PIN-кодом MFA?",
+    "back_uk": "Ні. Обидва є факторами знання; MFA потребує різних категорій факторів."
+  },
+  {
+    "id": "auth-004",
+    "section": "Authentication & authorization",
+    "topic": "Authentication",
+    "front": "Why can an authenticator app add a possession factor?",
+    "back": "A valid code can demonstrate control of the registered authenticator, in addition to knowledge of a password.",
+    "front_uk": "Чому authenticator app може додати фактор володіння?",
+    "back_uk": "Дійсний код може підтвердити контроль зареєстрованого authenticator, додатково до знання пароля."
+  },
+  {
+    "id": "auth-005",
+    "section": "Authentication & authorization",
+    "topic": "Authentication",
+    "front": "Why is a username not proof of identity?",
+    "back": "It identifies an account but does not demonstrate control of its authenticators.",
+    "front_uk": "Чому username не є доказом ідентичності?",
+    "back_uk": "Він ідентифікує обліковий запис, але не підтверджує контроль його authenticators."
+  },
+  {
+    "id": "auth-006",
+    "section": "Authentication & authorization",
+    "topic": "Authentication",
+    "front": "What establishes the principal on a subsequent authenticated request?",
+    "back": "The server validates the session credential or token, rather than trusting a client-supplied user identifier.",
+    "front_uk": "Що встановлює principal під час наступного автентифікованого запиту?",
+    "back_uk": "Сервер перевіряє session credential або token, а не довіряє ідентифікатору користувача від клієнта."
+  },
+  {
+    "id": "auth-007",
+    "section": "Authentication & authorization",
+    "topic": "Authentication",
+    "front": "What is the role of salt in password hashing?",
+    "back": "A unique random salt makes identical passwords produce different stored verifiers and frustrates precomputed attacks.",
+    "front_uk": "Яка роль salt у хешуванні паролів?",
+    "back_uk": "Унікальна випадкова salt забезпечує різні збережені verifier для однакових паролів і ускладнює атаки з попередніми обчисленнями."
+  },
+  {
+    "id": "auth-008",
+    "section": "Authentication & authorization",
+    "topic": "Authentication",
+    "front": "When are 401 and 403 appropriate for a protected resource?",
+    "back": "401 indicates missing or unacceptable authentication credentials; 403 commonly indicates insufficient permission despite valid credentials.",
+    "front_uk": "Коли для захищеного ресурсу доречні 401 і 403?",
+    "back_uk": "401 означає відсутні або неприйнятні credentials; 403 зазвичай означає недостатні права за наявності дійсних credentials."
+  },
+  {
+    "id": "auth-009",
+    "section": "Authentication & authorization",
+    "topic": "Authentication",
+    "front": "Does HTTPS authenticate the application user?",
+    "back": "Not by itself. Typical HTTPS authenticates the server and protects transport; user authentication is separate.",
+    "front_uk": "Чи автентифікує HTTPS користувача застосунку?",
+    "back_uk": "Не сам по собі. Типовий HTTPS автентифікує сервер і захищає транспорт; автентифікація користувача виконується окремо."
   }
 ]
