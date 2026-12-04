@@ -2239,5 +2239,59 @@
     "back": "Yes. A QUIC packet may carry STREAM frames from several streams. Loss can delay delivery across gaps in those streams without imposing one global byte order.",
     "front_uk": "Чи може втрата одного QUIC packet вплинути на кілька потоків?",
     "back_uk": "Так. QUIC packet може містити STREAM frames кількох потоків. Втрата може затримати доставлення даних після пропусків у цих потоках без єдиного глобального порядку байтів."
+  },
+  {
+    "id": "http-025",
+    "section": "HTTP",
+    "topic": "HTTP versions",
+    "front": "What is round-trip time (RTT)?",
+    "back": "The time for a signal to reach a remote endpoint and for a response to return.",
+    "front_uk": "Що таке round-trip time (RTT)?",
+    "back_uk": "Час проходження сигналу до віддаленого вузла й повернення відповіді."
+  },
+  {
+    "id": "http-026",
+    "section": "HTTP",
+    "topic": "HTTP versions",
+    "front": "Why can QUIC establish a secure connection faster than TCP with TLS?",
+    "back": "QUIC combines transport setup and TLS 1.3, typically allowing client application data after one RTT.",
+    "front_uk": "Чому QUIC може швидше встановлювати захищене з'єднання, ніж TCP із TLS?",
+    "back_uk": "QUIC поєднує встановлення транспорту та TLS 1.3, зазвичай дозволяючи клієнту надсилати прикладні дані після одного RTT."
+  },
+  {
+    "id": "http-027",
+    "section": "HTTP",
+    "topic": "HTTP versions",
+    "front": "What is QUIC 0-RTT early data?",
+    "back": "Application data sent during connection resumption before handshake completion; acceptance is not guaranteed.",
+    "front_uk": "Що таке QUIC 0-RTT early data?",
+    "back_uk": "Прикладні дані, надіслані під час повторного встановлення з'єднання до завершення handshake; прийняття не гарантовано."
+  },
+  {
+    "id": "http-028",
+    "section": "HTTP",
+    "topic": "HTTP versions",
+    "front": "Why must 0-RTT requests be replay-safe?",
+    "back": "Early data can be replayed, so applications must restrict operations or mitigate duplicate effects.",
+    "front_uk": "Чому запити 0-RTT мають бути безпечними щодо replay?",
+    "back_uk": "Early data може бути повторно відтворено, тому застосунок має обмежувати операції або запобігати повторним побічним ефектам."
+  },
+  {
+    "id": "http-029",
+    "section": "HTTP",
+    "topic": "HTTP versions",
+    "front": "What enables QUIC connection migration?",
+    "back": "Connection IDs associate packets with an existing connection despite address changes; the new path is validated.",
+    "front_uk": "Що забезпечує connection migration у QUIC?",
+    "back_uk": "Connection ID дозволяє пов'язувати пакети з існуючим з'єднанням попри зміну адреси; новий мережевий шлях перевіряється."
+  },
+  {
+    "id": "http-030",
+    "section": "HTTP",
+    "topic": "HTTP versions",
+    "front": "When might HTTP/3 offer little performance improvement?",
+    "back": "On a stable network with an established HTTP/2 connection and application-bound response latency.",
+    "front_uk": "Коли HTTP/3 може майже не покращити продуктивність?",
+    "back_uk": "У стабільній мережі з уже встановленим HTTP/2-з'єднанням, коли затримку визначає обробка в застосунку."
   }
 ]
