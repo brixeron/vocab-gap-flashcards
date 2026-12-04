@@ -4,1644 +4,2114 @@
     "topic": "HTTP methods",
     "front": "How does HEAD differ from GET?",
     "back": "HEAD returns the corresponding status and headers without response content; some headers may be omitted.",
-    "section": "HTTP"
+    "section": "HTTP",
+    "front_uk": "Чим HEAD відрізняється від GET?",
+    "back_uk": "HEAD повертає відповідний статус і заголовки без тіла відповіді; деякі заголовки можуть бути пропущені."
   },
   {
     "id": "http-002",
     "topic": "HTTP methods",
     "front": "What makes PUT idempotent?",
     "back": "Repeating the same request has the same intended effect as sending it once.",
-    "section": "HTTP"
+    "section": "HTTP",
+    "front_uk": "Що робить PUT ідемпотентним?",
+    "back_uk": "Повторення однакового запиту має той самий передбачений ефект, що й одноразове надсилання."
   },
   {
     "id": "http-003",
     "topic": "HTTP headers",
     "front": "Content-Type vs Accept?",
     "back": "Content-Type describes the actual content format; Accept expresses preferred response media types.",
-    "section": "HTTP"
+    "section": "HTTP",
+    "front_uk": "Чим відрізняються Content-Type та Accept?",
+    "back_uk": "Content-Type описує фактичний формат вмісту; Accept визначає бажані медіатипи відповіді."
   },
   {
     "id": "http-004",
     "topic": "HTTP status codes",
     "front": "406 Not Acceptable vs 415 Unsupported Media Type?",
     "back": "406 rejects unacceptable response formats; 415 rejects unsupported request content formats or encodings.",
-    "section": "HTTP"
+    "section": "HTTP",
+    "front_uk": "Чим відрізняються 406 Not Acceptable та 415 Unsupported Media Type?",
+    "back_uk": "406 — сервер відмовляє через неприйнятні формати відповіді; 415 — через непідтримуваний формат або кодування вмісту запиту."
   },
   {
     "id": "http-005",
     "topic": "HTTP caching",
     "front": "Why use Vary: Accept?",
     "back": "It tells caches to consider Accept when selecting a stored response variant.",
-    "section": "HTTP"
+    "section": "HTTP",
+    "front_uk": "Навіщо використовувати Vary: Accept?",
+    "back_uk": "Він повідомляє кешу, що при виборі збереженого варіанта відповіді треба враховувати Accept."
   },
   {
     "id": "http-006",
     "topic": "HTTP caching",
     "front": "What does Cache-Control: max-age=60 mean?",
     "back": "A response is fresh while its calculated age is below 60 seconds, allowing reuse under normal cache rules.",
-    "section": "HTTP"
+    "section": "HTTP",
+    "front_uk": "Що означає Cache-Control: max-age=60?",
+    "back_uk": "Відповідь свіжа, поки її розрахований вік менший за 60 секунд; за звичайних правил кешування її можна використовувати повторно."
   },
   {
     "id": "http-007",
     "topic": "HTTP caching",
     "front": "no-cache vs no-store?",
     "back": "no-cache requires validation before reuse; no-store prohibits storage of the response.",
-    "section": "HTTP"
+    "section": "HTTP",
+    "front_uk": "Чим відрізняються no-cache та no-store?",
+    "back_uk": "no-cache вимагає перевірки перед повторним використанням; no-store забороняє зберігати відповідь."
   },
   {
     "id": "http-008",
     "topic": "Conditional requests",
     "front": "What is an ETag?",
     "back": "An opaque validator identifying a representation version for conditional requests.",
-    "section": "HTTP"
+    "section": "HTTP",
+    "front_uk": "Що таке ETag?",
+    "back_uk": "Непрозорий валідатор, який ідентифікує версію представлення ресурсу для умовних запитів."
   },
   {
     "id": "http-009",
     "topic": "Conditional requests",
     "front": "Matching If-None-Match on an otherwise successful GET: result?",
     "back": "304 Not Modified, without response content; reuse the cached representation.",
-    "section": "HTTP"
+    "section": "HTTP",
+    "front_uk": "Який результат збігу If-None-Match для GET, який інакше був би успішним?",
+    "back_uk": "304 Not Modified — без тіла відповіді; використовуємо збережене представлення."
   },
   {
     "id": "http-010",
     "topic": "Conditional requests",
     "front": "Which HTTP precondition prevents overwriting a newer version?",
     "back": "If-Match with a strong ETag; a failed precondition normally returns 412 Precondition Failed.",
-    "section": "HTTP"
+    "section": "HTTP",
+    "front_uk": "Яка HTTP-передумова захищає від перезапису новішої версії?",
+    "back_uk": "If-Match із сильним ETag; якщо передумова не виконується, зазвичай повертається 412 Precondition Failed."
   },
   {
     "id": "gap-001",
     "section": "OOP",
     "topic": "OOP",
     "front": "When is inheritance appropriate?",
-    "back": "When a subtype satisfies the base type's behavioral contract (is-a), not merely to reuse code."
+    "back": "When a subtype satisfies the base type's behavioral contract (is-a), not merely to reuse code.",
+    "front_uk": "Коли доречне успадкування?",
+    "back_uk": "Коли підтип виконує поведінковий контракт базового типу (is-a), а не лише для повторного використання коду."
   },
   {
     "id": "gap-002",
     "section": "OOP",
     "topic": "OOP",
     "front": "What is an association in OOP?",
-    "back": "A relationship between objects without implying ownership or shared lifetimes."
+    "back": "A relationship between objects without implying ownership or shared lifetimes.",
+    "front_uk": "Що таке Association в OOP?",
+    "back_uk": "Зв'язок між об'єктами, який сам по собі не передбачає володіння чи спільного життєвого циклу."
   },
   {
     "id": "gap-003",
     "section": "OOP",
     "topic": "OOP",
     "front": "What distinguishes aggregation from composition?",
-    "back": "Aggregated parts can exist independently of the whole; composition implies stronger ownership."
+    "back": "Aggregated parts can exist independently of the whole; composition implies stronger ownership.",
+    "front_uk": "Чим Aggregation відрізняється від Composition?",
+    "back_uk": "Частини при агрегації можуть існувати незалежно від цілого; композиція передбачає сильніше володіння."
   },
   {
     "id": "gap-004",
     "section": "OOP",
     "topic": "OOP",
     "front": "What is composition in OOP?",
-    "back": "An object owns components and builds behavior from them; their lifecycle is tied to the whole."
+    "back": "An object owns components and builds behavior from them; their lifecycle is tied to the whole.",
+    "front_uk": "Що таке Composition в OOP?",
+    "back_uk": "Об'єкт володіє компонентами та формує з них поведінку; їхній життєвий цикл пов'язаний із цілим."
   },
   {
     "id": "gap-005",
     "section": "SOLID",
     "topic": "SOLID",
     "front": "What does SRP actually require?",
-    "back": "A module should have one reason to change, aligned with one actor or responsibility."
+    "back": "A module should have one reason to change, aligned with one actor or responsibility.",
+    "front_uk": "Чого насправді вимагає SRP?",
+    "back_uk": "Модуль має одну причину для змін, пов'язану з одним актором або відповідальністю."
   },
   {
     "id": "gap-006",
     "section": "SOLID",
     "topic": "SOLID",
     "front": "What does the Open/Closed Principle encourage?",
-    "back": "Extend behavior through stable abstractions without repeatedly modifying existing policy."
+    "back": "Extend behavior through stable abstractions without repeatedly modifying existing policy.",
+    "front_uk": "До чого заохочує Open/Closed Principle?",
+    "back_uk": "Розширювати поведінку через стабільні абстракції, не змінюючи постійно наявну логіку."
   },
   {
     "id": "gap-007",
     "section": "SOLID",
     "topic": "SOLID",
     "front": "What violates Liskov substitution?",
-    "back": "A subtype breaks its base type's guarantees, such as strengthening preconditions."
+    "back": "A subtype breaks its base type's guarantees, such as strengthening preconditions.",
+    "front_uk": "Що порушує Liskov Substitution Principle?",
+    "back_uk": "Підтип порушує гарантії базового типу, наприклад посилює передумови."
   },
   {
     "id": "gap-008",
     "section": "SOLID",
     "topic": "SOLID",
     "front": "What does Interface Segregation prevent?",
-    "back": "Clients depending on operations they do not need; prefer focused interfaces."
+    "back": "Clients depending on operations they do not need; prefer focused interfaces.",
+    "front_uk": "Чому запобігає Interface Segregation?",
+    "back_uk": "Залежності клієнтів від непотрібних їм операцій; слід віддавати перевагу вузьким інтерфейсам."
   },
   {
     "id": "gap-009",
     "section": "SOLID",
     "topic": "SOLID",
     "front": "What is Dependency Inversion?",
-    "back": "High-level policy and low-level details depend on abstractions; details implement those abstractions."
+    "back": "High-level policy and low-level details depend on abstractions; details implement those abstractions.",
+    "front_uk": "Що таке Dependency Inversion?",
+    "back_uk": "Високорівнева логіка й низькорівневі деталі залежать від абстракцій; деталі реалізують ці абстракції."
   },
   {
     "id": "gap-010",
     "section": "Transactions & databases",
     "topic": "Transactions & databases",
     "front": "COMMIT vs ROLLBACK?",
-    "back": "COMMIT makes transaction changes permanent under database guarantees; ROLLBACK discards uncommitted changes."
+    "back": "COMMIT makes transaction changes permanent under database guarantees; ROLLBACK discards uncommitted changes.",
+    "front_uk": "Чим відрізняються COMMIT і ROLLBACK?",
+    "back_uk": "COMMIT робить зміни транзакції постійними в межах гарантій БД; ROLLBACK скасовує незакомічені зміни."
   },
   {
     "id": "gap-011",
     "section": "Transactions & databases",
     "topic": "Transactions & databases",
     "front": "What does ACID atomicity guarantee?",
-    "back": "All operations in a transaction succeed together or none take effect."
+    "back": "All operations in a transaction succeed together or none take effect.",
+    "front_uk": "Що гарантує Atomicity в ACID?",
+    "back_uk": "Усі операції транзакції виконуються разом або жодна з них не набуває чинності."
   },
   {
     "id": "gap-012",
     "section": "Transactions & databases",
     "topic": "Transactions & databases",
     "front": "What does ACID consistency mean?",
-    "back": "A correct transaction preserves defined database invariants and integrity constraints."
+    "back": "A correct transaction preserves defined database invariants and integrity constraints.",
+    "front_uk": "Що означає Consistency в ACID?",
+    "back_uk": "Коректна транзакція зберігає визначені інваріанти БД та обмеження цілісності."
   },
   {
     "id": "gap-013",
     "section": "Transactions & databases",
     "topic": "Transactions & databases",
     "front": "What does transaction isolation control?",
-    "back": "How concurrent transactions observe and interfere with each other's operations."
+    "back": "How concurrent transactions observe and interfere with each other's operations.",
+    "front_uk": "Що контролює Isolation транзакцій?",
+    "back_uk": "Як конкурентні транзакції бачать операції одна одної та впливають на них."
   },
   {
     "id": "gap-014",
     "section": "Transactions & databases",
     "topic": "Transactions & databases",
     "front": "What does ACID durability guarantee?",
-    "back": "Committed changes survive failures within the database's configured durability guarantees."
+    "back": "Committed changes survive failures within the database's configured durability guarantees.",
+    "front_uk": "Що гарантує Durability в ACID?",
+    "back_uk": "Закомічені зміни переживають збої в межах налаштованих гарантій довговічності БД."
   },
   {
     "id": "gap-015",
     "section": "Transactions & databases",
     "topic": "Transactions & databases",
     "front": "What is a lost update?",
-    "back": "One concurrent write overwrites another because both used stale state."
+    "back": "One concurrent write overwrites another because both used stale state.",
+    "front_uk": "Що таке Lost Update?",
+    "back_uk": "Один конкурентний запис перезаписує інший, оскільки обидва використовували застарілий стан."
   },
   {
     "id": "gap-016",
     "section": "Transactions & databases",
     "topic": "Transactions & databases",
     "front": "What is a dirty read?",
-    "back": "Reading changes made by another transaction that has not committed."
+    "back": "Reading changes made by another transaction that has not committed.",
+    "front_uk": "Що таке Dirty Read?",
+    "back_uk": "Читання змін іншої транзакції, яка ще не виконала COMMIT."
   },
   {
     "id": "gap-017",
     "section": "Transactions & databases",
     "topic": "Transactions & databases",
     "front": "What is a non-repeatable read?",
-    "back": "Reading the same row twice yields different committed values within one transaction."
+    "back": "Reading the same row twice yields different committed values within one transaction.",
+    "front_uk": "Що таке Non-repeatable Read?",
+    "back_uk": "Повторне читання того самого рядка в одній транзакції повертає інші закомічені значення."
   },
   {
     "id": "gap-018",
     "section": "Transactions & databases",
     "topic": "Transactions & databases",
     "front": "What is a phantom read?",
-    "back": "Repeating a predicate query returns a different set of matching rows due to concurrent changes."
+    "back": "Repeating a predicate query returns a different set of matching rows due to concurrent changes.",
+    "front_uk": "Що таке Phantom Read?",
+    "back_uk": "Повторення запиту з умовою повертає інший набір відповідних рядків через конкурентні зміни."
   },
   {
     "id": "gap-019",
     "section": "Transactions & databases",
     "topic": "Transactions & databases",
     "front": "What can READ UNCOMMITTED permit?",
-    "back": "Dirty reads; actual guarantees vary by database engine."
+    "back": "Dirty reads; actual guarantees vary by database engine.",
+    "front_uk": "Що може дозволяти READ UNCOMMITTED?",
+    "back_uk": "Dirty Read; фактичні гарантії залежать від рушія БД."
   },
   {
     "id": "gap-020",
     "section": "Transactions & databases",
     "topic": "Transactions & databases",
     "front": "What does READ COMMITTED prevent?",
-    "back": "Dirty reads, but it may allow non-repeatable reads and phantoms."
+    "back": "Dirty reads, but it may allow non-repeatable reads and phantoms.",
+    "front_uk": "Чому запобігає READ COMMITTED?",
+    "back_uk": "Dirty Read, але може дозволяти Non-repeatable Read та Phantom Read."
   },
   {
     "id": "gap-021",
     "section": "Transactions & databases",
     "topic": "Transactions & databases",
     "front": "What does REPEATABLE READ guarantee?",
-    "back": "Repeated reads of the same data remain consistent; phantom behavior depends on implementation."
+    "back": "Repeated reads of the same data remain consistent; phantom behavior depends on implementation.",
+    "front_uk": "Що гарантує REPEATABLE READ?",
+    "back_uk": "Повторні читання тих самих даних залишаються узгодженими; поведінка щодо фантомів залежить від реалізації."
   },
   {
     "id": "gap-022",
     "section": "Transactions & databases",
     "topic": "Transactions & databases",
     "front": "What does SERIALIZABLE isolation guarantee?",
-    "back": "Committed results are equivalent to some serial transaction order; conflicts may require retries."
+    "back": "Committed results are equivalent to some serial transaction order; conflicts may require retries.",
+    "front_uk": "Що гарантує рівень ізоляції SERIALIZABLE?",
+    "back_uk": "Результати закомічених транзакцій еквівалентні певному послідовному порядку; конфлікти можуть вимагати повторних спроб."
   },
   {
     "id": "gap-023",
     "section": "Transactions & databases",
     "topic": "Transactions & databases",
     "front": "How does MVCC support concurrent reads?",
-    "back": "It retains multiple row versions and selects visible versions according to a snapshot."
+    "back": "It retains multiple row versions and selects visible versions according to a snapshot.",
+    "front_uk": "Як MVCC підтримує конкурентне читання?",
+    "back_uk": "Зберігає кілька версій рядків і вибирає видимі версії відповідно до знімка стану (snapshot)."
   },
   {
     "id": "gap-024",
     "section": "Transactions & databases",
     "topic": "Transactions & databases",
     "front": "What causes a database deadlock?",
-    "back": "Transactions wait cyclically for each other's locks; the database typically aborts a victim."
+    "back": "Transactions wait cyclically for each other's locks; the database typically aborts a victim.",
+    "front_uk": "Що спричиняє Deadlock у БД?",
+    "back_uk": "Транзакції циклічно очікують на блокування одна одної; БД зазвичай перериває одну з них."
   },
   {
     "id": "gap-025",
     "section": "Transactions & databases",
     "topic": "Transactions & databases",
     "front": "Why do indexes have a cost?",
-    "back": "Faster selected reads require additional storage and maintenance on writes."
+    "back": "Faster selected reads require additional storage and maintenance on writes.",
+    "front_uk": "Чому індекси мають свою ціну?",
+    "back_uk": "Прискорення певних операцій читання потребує додаткового місця та обслуговування індексів при записі."
   },
   {
     "id": "gap-026",
     "section": "Transactions & databases",
     "topic": "Transactions & databases",
     "front": "How does optimistic locking prevent lost updates?",
-    "back": "Update only if the expected version still matches; detect zero affected rows and resolve the conflict."
+    "back": "Update only if the expected version still matches; detect zero affected rows and resolve the conflict.",
+    "front_uk": "Як Optimistic Locking запобігає Lost Update?",
+    "back_uk": "Оновлюємо лише за збігу очікуваної версії; виявляємо нуль змінених рядків і розв'язуємо конфлікт."
   },
   {
     "id": "gap-027",
     "section": "REST",
     "topic": "REST",
     "front": "What are REST's architectural constraints?",
-    "back": "Client-server, stateless, cacheable, uniform interface, layered system; optional code on demand."
+    "back": "Client-server, stateless, cacheable, uniform interface, layered system; optional code on demand.",
+    "front_uk": "Які архітектурні обмеження REST?",
+    "back_uk": "Client-server, stateless, cacheable, uniform interface, layered system; необов'язкове code on demand."
   },
   {
     "id": "gap-028",
     "section": "REST",
     "topic": "REST",
     "front": "Why separate REST clients and servers?",
-    "back": "Separation of concerns lets UI and data/services evolve independently through a stable contract."
+    "back": "Separation of concerns lets UI and data/services evolve independently through a stable contract.",
+    "front_uk": "Навіщо розділяти клієнтів і сервери в REST?",
+    "back_uk": "Separation of Concerns дозволяє UI та даним/сервісам розвиватися незалежно через стабільний контракт."
   },
   {
     "id": "gap-029",
     "section": "REST",
     "topic": "REST",
     "front": "What does stateless REST require?",
-    "back": "Each request contains the context needed to process it without relying on stored client session context."
+    "back": "Each request contains the context needed to process it without relying on stored client session context.",
+    "front_uk": "Чого вимагає Stateless у REST?",
+    "back_uk": "Кожен запит містить необхідний для обробки контекст без залежності від збереженого контексту сесії клієнта."
   },
   {
     "id": "gap-030",
     "section": "REST",
     "topic": "REST",
     "front": "Why is cacheability a REST constraint?",
-    "back": "Responses identify whether reuse is allowed, reducing latency and server load."
+    "back": "Responses identify whether reuse is allowed, reducing latency and server load.",
+    "front_uk": "Чому Cacheability є обмеженням REST?",
+    "back_uk": "Відповіді визначають, чи можна їх використовувати повторно, зменшуючи затримку та навантаження на сервер."
   },
   {
     "id": "gap-031",
     "section": "REST",
     "topic": "REST",
     "front": "What are the four REST uniform interface constraints?",
-    "back": "Resource identification, manipulation via representations, self-descriptive messages, hypermedia-driven state."
+    "back": "Resource identification, manipulation via representations, self-descriptive messages, hypermedia-driven state.",
+    "front_uk": "Які чотири обмеження Uniform Interface у REST?",
+    "back_uk": "Ідентифікація ресурсів, керування через представлення, самоописові повідомлення, керування станом через гіпермедіа."
   },
   {
     "id": "gap-032",
     "section": "REST",
     "topic": "REST",
     "front": "What is REST's layered system constraint?",
-    "back": "A client need not know whether it communicates with the origin server or an intermediary."
+    "back": "A client need not know whether it communicates with the origin server or an intermediary.",
+    "front_uk": "Що таке Layered System у REST?",
+    "back_uk": "Клієнту не потрібно знати, чи взаємодіє він із сервером-джерелом, чи з посередником."
   },
   {
     "id": "gap-033",
     "section": "REST",
     "topic": "REST",
     "front": "What is REST code on demand?",
-    "back": "An optional constraint allowing servers to extend client functionality with downloaded executable code."
+    "back": "An optional constraint allowing servers to extend client functionality with downloaded executable code.",
+    "front_uk": "Що таке Code on Demand у REST?",
+    "back_uk": "Необов'язкове обмеження, яке дозволяє серверу розширювати функціональність клієнта завантажуваним виконуваним кодом."
   },
   {
     "id": "gap-034",
     "section": "HTTP",
     "topic": "HTTP",
     "front": "What is the basic HTTP request/response model?",
-    "back": "A client sends a method, target, headers and optional content; a server responds with status and headers, optionally content."
+    "back": "A client sends a method, target, headers and optional content; a server responds with status and headers, optionally content.",
+    "front_uk": "Яка базова модель HTTP request/response?",
+    "back_uk": "Клієнт надсилає метод, ціль, заголовки й необов'язковий вміст; сервер відповідає статусом, заголовками та необов'язковим вмістом."
   },
   {
     "id": "gap-035",
     "section": "HTTP",
     "topic": "HTTP",
     "front": "Why choose HEAD instead of GET for metadata?",
-    "back": "To obtain response metadata without downloading representation content."
+    "back": "To obtain response metadata without downloading representation content.",
+    "front_uk": "Чому для метаданих варто вибрати HEAD замість GET?",
+    "back_uk": "Щоб отримати метадані відповіді без завантаження вмісту представлення."
   },
   {
     "id": "gap-036",
     "section": "HTTP",
     "topic": "HTTP",
     "front": "How do POST and PUT differ in intent?",
-    "back": "POST asks the target to process content; PUT requests creation or replacement of state at a known target URI."
+    "back": "POST asks the target to process content; PUT requests creation or replacement of state at a known target URI.",
+    "front_uk": "Чим відрізняється призначення POST і PUT?",
+    "back_uk": "POST просить цільовий ресурс обробити вміст; PUT — створити або замінити стан за відомим цільовим URI."
   },
   {
     "id": "gap-037",
     "section": "HTTP",
     "topic": "HTTP",
     "front": "Is PATCH inherently idempotent?",
-    "back": "No. A patch that sets a value may be idempotent; one that increments it may not be."
+    "back": "No. A patch that sets a value may be idempotent; one that increments it may not be.",
+    "front_uk": "Чи є PATCH ідемпотентним за своєю природою?",
+    "back_uk": "Ні. Patch, що встановлює значення, може бути ідемпотентним; той, що збільшує значення, може не бути."
   },
   {
     "id": "gap-038",
     "section": "HTTP",
     "topic": "HTTP",
     "front": "What do DELETE and OPTIONS request?",
-    "back": "DELETE removes the target URI's association with its current functionality; OPTIONS asks about communication options."
+    "back": "DELETE removes the target URI's association with its current functionality; OPTIONS asks about communication options.",
+    "front_uk": "Що запитують DELETE та OPTIONS?",
+    "back_uk": "DELETE видаляє зв'язок цільового URI з поточною функціональністю; OPTIONS запитує доступні можливості взаємодії."
   },
   {
     "id": "gap-039",
     "section": "HTTP",
     "topic": "HTTP",
     "front": "Safe vs idempotent HTTP methods?",
-    "back": "Safe means read-only intent; idempotent means repeated identical requests have the same intended effect."
+    "back": "Safe means read-only intent; idempotent means repeated identical requests have the same intended effect.",
+    "front_uk": "Чим відрізняються Safe та Idempotent HTTP methods?",
+    "back_uk": "Safe означає намір лише читати; Idempotent — однаковий передбачений ефект повторних ідентичних запитів."
   },
   {
     "id": "gap-040",
     "section": "HTTP",
     "topic": "HTTP",
     "front": "What do the five HTTP status classes mean?",
-    "back": "1xx informational, 2xx success, 3xx redirection, 4xx client error, 5xx server error."
+    "back": "1xx informational, 2xx success, 3xx redirection, 4xx client error, 5xx server error.",
+    "front_uk": "Що означають п'ять класів HTTP status codes?",
+    "back_uk": "1xx — інформація, 2xx — успіх, 3xx — перенаправлення, 4xx — помилка клієнта, 5xx — помилка сервера."
   },
   {
     "id": "gap-041",
     "section": "HTTP",
     "topic": "HTTP",
     "front": "How do HTTP cookies work?",
-    "back": "Set-Cookie stores a cookie in the client; Cookie sends matching stored values on later requests."
+    "back": "Set-Cookie stores a cookie in the client; Cookie sends matching stored values on later requests.",
+    "front_uk": "Як працюють HTTP Cookies?",
+    "back_uk": "Set-Cookie зберігає cookie у клієнта; Cookie надсилає відповідні збережені значення в наступних запитах."
   },
   {
     "id": "gap-042",
     "section": "HTTP",
     "topic": "HTTP",
     "front": "How does a server-side session typically work?",
-    "back": "A client sends a session identifier; the server retrieves the associated session state from storage."
+    "back": "A client sends a session identifier; the server retrieves the associated session state from storage.",
+    "front_uk": "Як зазвичай працює Server-side Session?",
+    "back_uk": "Клієнт надсилає ідентифікатор сесії; сервер отримує пов'язаний стан сесії зі сховища."
   },
   {
     "id": "gap-043",
     "section": "HTTP",
     "topic": "HTTP",
     "front": "What is HTTP content negotiation?",
-    "back": "Selecting a representation using preferences such as Accept, Accept-Language and Accept-Encoding."
+    "back": "Selecting a representation using preferences such as Accept, Accept-Language and Accept-Encoding.",
+    "front_uk": "Що таке HTTP Content Negotiation?",
+    "back_uk": "Вибір представлення з урахуванням уподобань, наприклад Accept, Accept-Language та Accept-Encoding."
   },
   {
     "id": "gap-044",
     "section": "HTTP",
     "topic": "HTTP",
     "front": "Freshness vs revalidation in HTTP caching?",
-    "back": "Freshness allows reuse without validation; revalidation checks whether stored content is still valid."
+    "back": "Freshness allows reuse without validation; revalidation checks whether stored content is still valid.",
+    "front_uk": "Чим відрізняються Freshness та Revalidation у HTTP-кешуванні?",
+    "back_uk": "Freshness дозволяє повторне використання без перевірки; Revalidation перевіряє, чи збережений вміст досі актуальний."
   },
   {
     "id": "gap-045",
     "section": "HTTP",
     "topic": "HTTP",
     "front": "How do HTTP/1.1, HTTP/2 and HTTP/3 differ?",
-    "back": "HTTP/1.1 uses textual framing over TCP; HTTP/2 multiplexes streams over TCP; HTTP/3 uses QUIC."
+    "back": "HTTP/1.1 uses textual framing over TCP; HTTP/2 multiplexes streams over TCP; HTTP/3 uses QUIC.",
+    "front_uk": "Чим відрізняються HTTP/1.1, HTTP/2 та HTTP/3?",
+    "back_uk": "HTTP/1.1 використовує текстове формування повідомлень поверх TCP; HTTP/2 мультиплексує потоки поверх TCP; HTTP/3 використовує QUIC."
   },
   {
     "id": "gap-046",
     "section": "Authentication & authorization",
     "topic": "Authentication & authorization",
     "front": "What is authentication?",
-    "back": "Establishing the identity of a user, service or other principal."
+    "back": "Establishing the identity of a user, service or other principal.",
+    "front_uk": "Що таке Authentication?",
+    "back_uk": "Встановлення ідентичності користувача, сервісу чи іншого суб'єкта."
   },
   {
     "id": "gap-047",
     "section": "Authentication & authorization",
     "topic": "Authentication & authorization",
     "front": "What is authorization?",
-    "back": "Deciding whether a principal may perform an action on a resource."
+    "back": "Deciding whether a principal may perform an action on a resource.",
+    "front_uk": "Що таке Authorization?",
+    "back_uk": "Визначення, чи може суб'єкт виконати певну дію над ресурсом."
   },
   {
     "id": "gap-048",
     "section": "Authentication & authorization",
     "topic": "Authentication & authorization",
     "front": "Why rotate session IDs after login?",
-    "back": "To prevent session fixation; CSRF defenses separately protect against forged browser requests."
+    "back": "To prevent session fixation; CSRF defenses separately protect against forged browser requests.",
+    "front_uk": "Навіщо змінювати Session ID після входу?",
+    "back_uk": "Щоб запобігти Session Fixation; окремі CSRF-захисти запобігають підробленим браузерним запитам."
   },
   {
     "id": "gap-049",
     "section": "Authentication & authorization",
     "topic": "Authentication & authorization",
     "front": "OAuth 2.0 vs OpenID Connect?",
-    "back": "OAuth delegates access; OIDC adds an identity layer and ID tokens for authentication."
+    "back": "OAuth delegates access; OIDC adds an identity layer and ID tokens for authentication.",
+    "front_uk": "Чим відрізняються OAuth 2.0 та OpenID Connect?",
+    "back_uk": "OAuth делегує доступ; OIDC додає рівень ідентичності та ID tokens для автентифікації."
   },
   {
     "id": "gap-050",
     "section": "Authentication & authorization",
     "topic": "Authentication & authorization",
     "front": "What must a JWT consumer validate?",
-    "back": "Signature, allowed algorithm, issuer, audience, expiration and other relevant claims."
+    "back": "Signature, allowed algorithm, issuer, audience, expiration and other relevant claims.",
+    "front_uk": "Що має перевіряти отримувач JWT?",
+    "back_uk": "Підпис, дозволений алгоритм, issuer, audience, термін дії та інші відповідні claims."
   },
   {
     "id": "gap-051",
     "section": "Authentication & authorization",
     "topic": "Authentication & authorization",
     "front": "What is Broken Object Level Authorization (BOLA)?",
-    "back": "An API permits access to an object without checking the caller's permission for that specific object."
+    "back": "An API permits access to an object without checking the caller's permission for that specific object.",
+    "front_uk": "Що таке Broken Object Level Authorization (BOLA)?",
+    "back_uk": "API дозволяє доступ до об'єкта без перевірки дозволу конкретного користувача на цей об'єкт."
   },
   {
     "id": "gap-052",
     "section": "API design",
     "topic": "API design",
     "front": "How do URI, URL and URN relate?",
-    "back": "URI identifies a resource; URLs identify via access/location mechanisms; URNs use the urn scheme."
+    "back": "URI identifies a resource; URLs identify via access/location mechanisms; URNs use the urn scheme.",
+    "front_uk": "Як пов'язані URI, URL та URN?",
+    "back_uk": "URI ідентифікує ресурс; URL ідентифікує через механізм доступу чи розташування; URN використовує схему urn."
   },
   {
     "id": "gap-053",
     "section": "API design",
     "topic": "API design",
     "front": "How does CRUD map to HTTP methods?",
-    "back": "Commonly POST creates, GET reads, PUT/PATCH update, DELETE removes; method semantics govern exceptions."
+    "back": "Commonly POST creates, GET reads, PUT/PATCH update, DELETE removes; method semantics govern exceptions.",
+    "front_uk": "Як CRUD співвідноситься з HTTP-методами?",
+    "back_uk": "Зазвичай POST створює, GET читає, PUT/PATCH оновлюють, DELETE видаляє; винятки визначає семантика методів."
   },
   {
     "id": "gap-054",
     "section": "API design",
     "topic": "API design",
     "front": "How do you send a JSON POST with curl?",
-    "back": "curl -H 'Content-Type: application/json' -d '{\"x\":1}' https://example.com/items"
+    "back": "curl -H 'Content-Type: application/json' -d '{\"x\":1}' https://example.com/items",
+    "front_uk": "Як надіслати JSON POST за допомогою curl?",
+    "back_uk": "curl -H 'Content-Type: application/json' -d '{\"x\":1}' https://example.com/items"
   },
   {
     "id": "gap-055",
     "section": "API design",
     "topic": "API design",
     "front": "JSON syntax validation vs schema validation?",
-    "back": "Syntax checks valid JSON; schema and business validation check required fields, types and constraints."
+    "back": "Syntax checks valid JSON; schema and business validation check required fields, types and constraints.",
+    "front_uk": "Чим відрізняється перевірка синтаксису JSON від перевірки схеми?",
+    "back_uk": "Синтаксис перевіряє коректність JSON; схема й бізнес-валідація — обов'язкові поля, типи та обмеження."
   },
   {
     "id": "gap-056",
     "section": "API design",
     "topic": "API design",
     "front": "What should an API error contract expose?",
-    "back": "Stable machine-readable error details and useful context without leaking secrets or internal traces."
+    "back": "Stable machine-readable error details and useful context without leaking secrets or internal traces.",
+    "front_uk": "Що має надавати контракт помилок API?",
+    "back_uk": "Стабільні машинозчитувані деталі помилки та корисний контекст без розкриття секретів чи внутрішніх трасувань."
   },
   {
     "id": "gap-057",
     "section": "API design",
     "topic": "API design",
     "front": "What makes an API change backward incompatible?",
-    "back": "Existing valid clients can no longer operate correctly due to changed contract or semantics."
+    "back": "Existing valid clients can no longer operate correctly due to changed contract or semantics.",
+    "front_uk": "Коли зміна API порушує зворотну сумісність?",
+    "back_uk": "Коли наявні коректні клієнти більше не можуть працювати правильно через зміну контракту чи семантики."
   },
   {
     "id": "gap-058",
     "section": "API design",
     "topic": "API design",
     "front": "Offset vs cursor pagination?",
-    "back": "Offset skips rows; cursor resumes from a stable ordering key, often improving deep-page performance."
+    "back": "Offset skips rows; cursor resumes from a stable ordering key, often improving deep-page performance.",
+    "front_uk": "Чим відрізняються Offset та Cursor Pagination?",
+    "back_uk": "Offset пропускає рядки; Cursor продовжує зі стабільного ключа сортування, часто прискорюючи далекі сторінки."
   },
   {
     "id": "gap-059",
     "section": "API design",
     "topic": "API design",
     "front": "How does an idempotency key protect POST retries?",
-    "back": "A server associates a key with a logical operation and deduplicates matching retries."
+    "back": "A server associates a key with a logical operation and deduplicates matching retries.",
+    "front_uk": "Як Idempotency Key захищає повторні POST-запити?",
+    "back_uk": "Сервер пов'язує ключ із логічною операцією та усуває дублювання відповідних повторних запитів."
   },
   {
     "id": "gap-060",
     "section": "API design",
     "topic": "API design",
     "front": "What do OpenAPI and contract tests provide?",
-    "back": "A machine-readable API contract and checks that provider/consumer behavior matches expectations."
+    "back": "A machine-readable API contract and checks that provider/consumer behavior matches expectations.",
+    "front_uk": "Що забезпечують OpenAPI та Contract Tests?",
+    "back_uk": "Машинозчитуваний контракт API та перевірки відповідності поведінки постачальника і споживача очікуванням."
   },
   {
     "id": "gap-061",
     "section": "Microservices",
     "topic": "Microservices",
     "front": "What is the main trade-off of microservices?",
-    "back": "Independent deployment and scaling in exchange for distributed failure, data and operational complexity."
+    "back": "Independent deployment and scaling in exchange for distributed failure, data and operational complexity.",
+    "front_uk": "Який головний Trade-off мікросервісів?",
+    "back_uk": "Незалежне розгортання та масштабування в обмін на складність розподілених збоїв, даних і експлуатації."
   },
   {
     "id": "gap-062",
     "section": "Microservices",
     "topic": "Microservices",
     "front": "What is service discovery?",
-    "back": "Finding current network addresses of service instances dynamically rather than hardcoding them."
+    "back": "Finding current network addresses of service instances dynamically rather than hardcoding them.",
+    "front_uk": "Що таке Service Discovery?",
+    "back_uk": "Динамічний пошук поточних мережевих адрес екземплярів сервісу замість жорстко заданих адрес."
   },
   {
     "id": "gap-063",
     "section": "Microservices",
     "topic": "Microservices",
     "front": "Client-side vs server-side service discovery?",
-    "back": "The client selects an instance itself, or a router/proxy selects one on its behalf."
+    "back": "The client selects an instance itself, or a router/proxy selects one on its behalf.",
+    "front_uk": "Чим відрізняються Client-side та Server-side Service Discovery?",
+    "back_uk": "Клієнт сам вибирає екземпляр або маршрутизатор/проксі вибирає його від імені клієнта."
   },
   {
     "id": "gap-064",
     "section": "Microservices",
     "topic": "Microservices",
     "front": "What distinguishes an API gateway from a BFF?",
-    "back": "A gateway handles shared edge concerns; a Backend for Frontend tailors APIs to a specific client."
+    "back": "A gateway handles shared edge concerns; a Backend for Frontend tailors APIs to a specific client.",
+    "front_uk": "Чим API Gateway відрізняється від BFF?",
+    "back_uk": "Gateway обробляє спільні завдання на межі системи; Backend for Frontend адаптує API до конкретного клієнта."
   },
   {
     "id": "gap-065",
     "section": "Microservices",
     "topic": "Microservices",
     "front": "How do timeouts, retries and circuit breakers complement each other?",
-    "back": "Timeouts bound waiting; backoff retries transient failures; breakers stop calls to unhealthy dependencies."
+    "back": "Timeouts bound waiting; backoff retries transient failures; breakers stop calls to unhealthy dependencies.",
+    "front_uk": "Як доповнюють одне одного Timeouts, Retries та Circuit Breakers?",
+    "back_uk": "Timeout обмежує очікування; повтори з backoff обробляють тимчасові збої; breaker зупиняє виклики несправних залежностей."
   },
   {
     "id": "gap-066",
     "section": "Microservices",
     "topic": "Microservices",
     "front": "Why use asynchronous messaging?",
-    "back": "It decouples producer and consumer timing but introduces delivery, ordering and duplication concerns."
+    "back": "It decouples producer and consumer timing but introduces delivery, ordering and duplication concerns.",
+    "front_uk": "Навіщо використовувати Asynchronous Messaging?",
+    "back_uk": "Розділяє в часі роботу виробника й споживача, але додає питання доставки, порядку й дублювання."
   },
   {
     "id": "gap-067",
     "section": "Microservices",
     "topic": "Microservices",
     "front": "Saga vs transactional outbox?",
-    "back": "A saga coordinates steps and compensations; an outbox atomically stores events with local business changes."
+    "back": "A saga coordinates steps and compensations; an outbox atomically stores events with local business changes.",
+    "front_uk": "Чим відрізняються Saga та Transactional Outbox?",
+    "back_uk": "Saga координує кроки й компенсації; Outbox атомарно зберігає події разом із локальними бізнес-змінами."
   },
   {
     "id": "gap-068",
     "section": "Microservices",
     "topic": "Microservices",
     "front": "What does distributed tracing reveal?",
-    "back": "A request's path, timing and causal relationships across service boundaries through correlated spans."
+    "back": "A request's path, timing and causal relationships across service boundaries through correlated spans.",
+    "front_uk": "Що показує Distributed Tracing?",
+    "back_uk": "Шлях запиту, час виконання та причинні зв'язки між сервісами через пов'язані spans."
   },
   {
     "id": "gap-069",
     "section": "Distributed systems",
     "topic": "Distributed systems",
     "front": "What does the CAP theorem constrain?",
-    "back": "During a network partition, a distributed system cannot guarantee both linearizability and availability."
+    "back": "During a network partition, a distributed system cannot guarantee both linearizability and availability.",
+    "front_uk": "Що обмежує CAP Theorem?",
+    "back_uk": "Під час розриву мережі розподілена система не може гарантувати одночасно Linearizability та Availability."
   },
   {
     "id": "gap-070",
     "section": "Distributed systems",
     "topic": "Distributed systems",
     "front": "What is a network partition?",
-    "back": "Groups of nodes cannot reliably communicate, although individual nodes may continue running."
+    "back": "Groups of nodes cannot reliably communicate, although individual nodes may continue running.",
+    "front_uk": "Що таке Network Partition?",
+    "back_uk": "Групи вузлів не можуть надійно обмінюватися даними, хоча окремі вузли можуть продовжувати роботу."
   },
   {
     "id": "gap-071",
     "section": "Distributed systems",
     "topic": "Distributed systems",
     "front": "Linearizability vs eventual consistency?",
-    "back": "Linearizability respects real-time operation order; eventual consistency allows replicas to converge later."
+    "back": "Linearizability respects real-time operation order; eventual consistency allows replicas to converge later.",
+    "front_uk": "Чим відрізняються Linearizability та Eventual Consistency?",
+    "back_uk": "Linearizability дотримується порядку операцій у реальному часі; Eventual Consistency дозволяє реплікам узгодитися згодом."
   },
   {
     "id": "gap-072",
     "section": "Distributed systems",
     "topic": "Distributed systems",
     "front": "Why use read and write quorums?",
-    "back": "Overlapping replica sets can support consistency, depending on the protocol and failure handling."
+    "back": "Overlapping replica sets can support consistency, depending on the protocol and failure handling.",
+    "front_uk": "Навіщо використовувати Read та Write Quorums?",
+    "back_uk": "Набори реплік, що перетинаються, можуть підтримувати узгодженість залежно від протоколу та обробки збоїв."
   },
   {
     "id": "gap-073",
     "section": "Distributed systems",
     "topic": "Distributed systems",
     "front": "What does PACELC add to CAP?",
-    "back": "During partitions, availability vs consistency; otherwise, latency vs consistency."
+    "back": "During partitions, availability vs consistency; otherwise, latency vs consistency.",
+    "front_uk": "Що PACELC додає до CAP?",
+    "back_uk": "При розриві мережі — Availability проти Consistency; інакше — Latency проти Consistency."
   },
   {
     "id": "gap-074",
     "section": "Distributed systems",
     "topic": "Distributed systems",
     "front": "Why does a timeout not prove an operation failed?",
-    "back": "The server may have completed the action while its response was lost; safe retry needs deduplication."
+    "back": "The server may have completed the action while its response was lost; safe retry needs deduplication.",
+    "front_uk": "Чому Timeout не доводить, що операція не виконалася?",
+    "back_uk": "Сервер міг завершити дію, а відповідь — загубитися; безпечний повтор потребує усунення дублювання."
   },
   {
     "id": "gap-075",
     "section": "Networking",
     "topic": "Networking",
     "front": "What are the seven OSI layers?",
-    "back": "Physical, Data Link, Network, Transport, Session, Presentation, Application."
+    "back": "Physical, Data Link, Network, Transport, Session, Presentation, Application.",
+    "front_uk": "Які сім рівнів OSI?",
+    "back_uk": "Фізичний, канальний, мережевий, транспортний, сеансовий, представлення, прикладний."
   },
   {
     "id": "gap-076",
     "section": "Networking",
     "topic": "Networking",
     "front": "What are the four common TCP/IP layers?",
-    "back": "Link, Internet, Transport, Application; they group functions differently from OSI."
+    "back": "Link, Internet, Transport, Application; they group functions differently from OSI.",
+    "front_uk": "Які чотири поширені рівні TCP/IP?",
+    "back_uk": "Link (канальний), Internet (мережевий), Transport (транспортний), Application (прикладний); функції згруповано інакше, ніж у OSI."
   },
   {
     "id": "gap-077",
     "section": "Networking",
     "topic": "Networking",
     "front": "What does TCP provide?",
-    "back": "A reliable, ordered byte stream with flow control and congestion control."
+    "back": "A reliable, ordered byte stream with flow control and congestion control.",
+    "front_uk": "Що забезпечує TCP?",
+    "back_uk": "Надійний упорядкований потік байтів із Flow Control та Congestion Control."
   },
   {
     "id": "gap-078",
     "section": "Networking",
     "topic": "Networking",
     "front": "What does UDP provide?",
-    "back": "Datagrams without built-in guarantees of delivery, ordering or duplicate suppression."
+    "back": "Datagrams without built-in guarantees of delivery, ordering or duplicate suppression.",
+    "front_uk": "Що забезпечує UDP?",
+    "back_uk": "Датаграми без вбудованих гарантій доставки, порядку чи усунення дублікатів."
   },
   {
     "id": "gap-079",
     "section": "Networking",
     "topic": "Networking",
     "front": "How does IP routing work?",
-    "back": "Routers forward packets toward destinations using routing tables and best-effort delivery."
+    "back": "Routers forward packets toward destinations using routing tables and best-effort delivery.",
+    "front_uk": "Як працює IP Routing?",
+    "back_uk": "Маршрутизатори пересилають пакети до цілі за таблицями маршрутизації без гарантії доставки (best effort)."
   },
   {
     "id": "gap-080",
     "section": "Networking",
     "topic": "Networking",
     "front": "Which layer contains HTTP, DNS, SMTP and FTP?",
-    "back": "The application layer; these protocols use different underlying transports."
+    "back": "The application layer; these protocols use different underlying transports.",
+    "front_uk": "На якому рівні працюють HTTP, DNS, SMTP та FTP?",
+    "back_uk": "На прикладному рівні; ці протоколи використовують різні транспортні протоколи."
   },
   {
     "id": "gap-081",
     "section": "Networking",
     "topic": "Networking",
     "front": "What does DNS TTL control?",
-    "back": "How long a cached DNS record may be reused before it needs refreshing."
+    "back": "How long a cached DNS record may be reused before it needs refreshing.",
+    "front_uk": "Що контролює DNS TTL?",
+    "back_uk": "Як довго кешований DNS-запис можна використовувати перед його оновленням."
   },
   {
     "id": "gap-082",
     "section": "Networking",
     "topic": "Networking",
     "front": "What does TLS protect in HTTPS?",
-    "back": "Confidentiality, integrity and peer authentication (normally server authentication)."
+    "back": "Confidentiality, integrity and peer authentication (normally server authentication).",
+    "front_uk": "Що захищає TLS у HTTPS?",
+    "back_uk": "Конфіденційність, цілісність і автентичність іншої сторони (зазвичай сервера)."
   },
   {
     "id": "gap-083",
     "section": "Networking",
     "topic": "Networking",
     "front": "How can you isolate network latency?",
-    "back": "Measure DNS lookup, connection setup, TLS handshake, time to first byte and transfer separately."
+    "back": "Measure DNS lookup, connection setup, TLS handshake, time to first byte and transfer separately.",
+    "front_uk": "Як визначити джерело мережевої затримки?",
+    "back_uk": "Окремо вимірювати DNS lookup, встановлення з'єднання, TLS handshake, час до першого байта та передачу даних."
   },
   {
     "id": "gap-084",
     "section": "Concurrency",
     "topic": "Concurrency",
     "front": "What is synchronous execution?",
-    "back": "A caller waits for an operation's result before continuing that flow."
+    "back": "A caller waits for an operation's result before continuing that flow.",
+    "front_uk": "Що таке Synchronous Execution?",
+    "back_uk": "Викликач очікує результату операції перед продовженням свого потоку виконання."
   },
   {
     "id": "gap-085",
     "section": "Concurrency",
     "topic": "Concurrency",
     "front": "Does asynchronous programming imply parallel execution?",
-    "back": "No. It allows work to progress while other operations wait, without requiring simultaneous execution."
+    "back": "No. It allows work to progress while other operations wait, without requiring simultaneous execution.",
+    "front_uk": "Чи передбачає Asynchronous Programming паралельне виконання?",
+    "back_uk": "Ні. Робота може просуватися, поки інші операції очікують, без обов'язкового одночасного виконання."
   },
   {
     "id": "gap-086",
     "section": "Concurrency",
     "topic": "Concurrency",
     "front": "What is concurrency?",
-    "back": "Multiple tasks make progress during overlapping time periods."
+    "back": "Multiple tasks make progress during overlapping time periods.",
+    "front_uk": "Що таке Concurrency?",
+    "back_uk": "Кілька задач просуваються протягом часових проміжків, що перекриваються."
   },
   {
     "id": "gap-087",
     "section": "Concurrency",
     "topic": "Concurrency",
     "front": "What is parallelism?",
-    "back": "Multiple tasks execute simultaneously, for example on separate CPU cores."
+    "back": "Multiple tasks execute simultaneously, for example on separate CPU cores.",
+    "front_uk": "Що таке Parallelism?",
+    "back_uk": "Кілька задач виконуються одночасно, наприклад на різних ядрах CPU."
   },
   {
     "id": "gap-088",
     "section": "Concurrency",
     "topic": "Concurrency",
     "front": "Blocking vs non-blocking I/O?",
-    "back": "Blocking waits for readiness or completion; non-blocking returns without waiting when not ready."
+    "back": "Blocking waits for readiness or completion; non-blocking returns without waiting when not ready.",
+    "front_uk": "Чим відрізняються Blocking та Non-blocking I/O?",
+    "back_uk": "Blocking очікує готовності чи завершення; Non-blocking повертає керування без очікування, якщо операція не готова."
   },
   {
     "id": "gap-089",
     "section": "Concurrency",
     "topic": "Concurrency",
     "front": "What is a key multithreading risk?",
-    "back": "Threads share memory, so unsynchronized access to mutable state can cause races."
+    "back": "Threads share memory, so unsynchronized access to mutable state can cause races.",
+    "front_uk": "Який основний ризик Multithreading?",
+    "back_uk": "Потоки ділять пам'ять, тому несинхронізований доступ до змінюваного стану може спричинити Race Conditions."
   },
   {
     "id": "gap-090",
     "section": "Concurrency",
     "topic": "Concurrency",
     "front": "What is a key multiprocessing trade-off?",
-    "back": "Separate address spaces improve isolation and CPU parallelism but add IPC and serialization overhead."
+    "back": "Separate address spaces improve isolation and CPU parallelism but add IPC and serialization overhead.",
+    "front_uk": "Який головний Trade-off Multiprocessing?",
+    "back_uk": "Окремі адресні простори покращують ізоляцію й CPU-паралелізм, але додають витрати на IPC та серіалізацію."
   },
   {
     "id": "gap-091",
     "section": "Concurrency",
     "topic": "Concurrency",
     "front": "What does the CPython GIL restrict?",
-    "back": "In a GIL-enabled build, only one thread executes Python bytecode at a time; free-threaded builds differ."
+    "back": "In a GIL-enabled build, only one thread executes Python bytecode at a time; free-threaded builds differ.",
+    "front_uk": "Що обмежує CPython GIL?",
+    "back_uk": "У збірці з GIL лише один потік виконує Python bytecode одночасно; free-threaded збірки відрізняються."
   },
   {
     "id": "gap-092",
     "section": "Concurrency",
     "topic": "Concurrency",
     "front": "What is a race condition?",
-    "back": "Correctness depends on the timing or interleaving of concurrent operations."
+    "back": "Correctness depends on the timing or interleaving of concurrent operations.",
+    "front_uk": "Що таке Race Condition?",
+    "back_uk": "Коректність залежить від часу або порядку чергування конкурентних операцій."
   },
   {
     "id": "gap-093",
     "section": "Concurrency",
     "topic": "Concurrency",
     "front": "Lock vs RLock vs Condition?",
-    "back": "Lock guards a critical section; RLock allows reentry by its owner; Condition coordinates waiting for state changes."
+    "back": "Lock guards a critical section; RLock allows reentry by its owner; Condition coordinates waiting for state changes.",
+    "front_uk": "Чим відрізняються Lock, RLock та Condition?",
+    "back_uk": "Lock захищає критичну секцію; RLock дозволяє повторний захват власником; Condition координує очікування зміни стану."
   },
   {
     "id": "gap-094",
     "section": "Concurrency",
     "topic": "Concurrency",
     "front": "What does an asyncio event loop do?",
-    "back": "Schedules tasks and I/O; blocking work on the loop thread delays other tasks."
+    "back": "Schedules tasks and I/O; blocking work on the loop thread delays other tasks.",
+    "front_uk": "Що робить asyncio Event Loop?",
+    "back_uk": "Планує задачі та I/O; блокувальна робота в потоці циклу затримує інші задачі."
   },
   {
     "id": "gap-095",
     "section": "Concurrency",
     "topic": "Concurrency",
     "front": "Why use structured concurrency with TaskGroup?",
-    "back": "Child tasks share a bounded lifecycle, error propagation and coordinated cancellation/cleanup."
+    "back": "Child tasks share a bounded lifecycle, error propagation and coordinated cancellation/cleanup.",
+    "front_uk": "Навіщо використовувати Structured Concurrency з TaskGroup?",
+    "back_uk": "Дочірні задачі мають обмежений спільний життєвий цикл, поширення помилок і скоординоване скасування та очищення."
   },
   {
     "id": "gap-096",
     "section": "Concurrency",
     "topic": "Concurrency",
     "front": "What is backpressure?",
-    "back": "Slowing producers or limiting queued work when consumers cannot keep up."
+    "back": "Slowing producers or limiting queued work when consumers cannot keep up.",
+    "front_uk": "Що таке Backpressure?",
+    "back_uk": "Уповільнення виробників або обмеження черги робіт, коли споживачі не встигають їх обробляти."
   },
   {
     "id": "gap-097",
     "section": "Git",
     "topic": "Git",
     "front": "Why is Git a distributed version control system?",
-    "back": "Each normal clone has repository history and can create commits locally without a central server."
+    "back": "Each normal clone has repository history and can create commits locally without a central server.",
+    "front_uk": "Чому Git є розподіленою системою контролю версій?",
+    "back_uk": "Кожен звичайний клон має історію репозиторію та може створювати коміти локально без центрального сервера."
   },
   {
     "id": "gap-098",
     "section": "Git",
     "topic": "Git",
     "front": "Working tree vs index vs repository?",
-    "back": "Working tree holds current files; index holds staged content; repository stores commits and objects."
+    "back": "Working tree holds current files; index holds staged content; repository stores commits and objects.",
+    "front_uk": "Чим відрізняються Working Tree, Index та Repository?",
+    "back_uk": "Working Tree містить поточні файли; Index — підготовлений вміст; Repository — коміти й об'єкти."
   },
   {
     "id": "gap-099",
     "section": "Git",
     "topic": "Git",
     "front": "git init vs git clone?",
-    "back": "init creates a repository; clone copies an existing repository and sets up a remote."
+    "back": "init creates a repository; clone copies an existing repository and sets up a remote.",
+    "front_uk": "Чим відрізняються git init та git clone?",
+    "back_uk": "init створює репозиторій; clone копіює наявний репозиторій і налаштовує віддалене джерело (remote)."
   },
   {
     "id": "gap-100",
     "section": "Git",
     "topic": "Git",
     "front": "git status vs git diff vs git log?",
-    "back": "status summarizes state; diff shows changes; log shows commit history."
+    "back": "status summarizes state; diff shows changes; log shows commit history.",
+    "front_uk": "Чим відрізняються git status, git diff та git log?",
+    "back_uk": "status показує стан; diff — зміни; log — історію комітів."
   },
   {
     "id": "gap-101",
     "section": "Git",
     "topic": "Git",
     "front": "What does git commit --amend do?",
-    "back": "Creates a replacement for the latest commit, changing its identity and potentially rewriting shared history."
+    "back": "Creates a replacement for the latest commit, changing its identity and potentially rewriting shared history.",
+    "front_uk": "Що робить git commit --amend?",
+    "back_uk": "Створює заміну останнього коміту, змінюючи його ідентифікатор і потенційно переписуючи спільну історію."
   },
   {
     "id": "gap-102",
     "section": "Git",
     "topic": "Git",
     "front": "Does .gitignore stop tracking committed files?",
-    "back": "No. It affects untracked files; remove tracked files from the index separately."
+    "back": "No. It affects untracked files; remove tracked files from the index separately.",
+    "front_uk": "Чи припиняє .gitignore відстеження вже закомічених файлів?",
+    "back_uk": "Ні. Він впливає на невідстежувані файли; відстежувані потрібно окремо прибрати з індексу."
   },
   {
     "id": "gap-103",
     "section": "Git",
     "topic": "Git",
     "front": "What are Git blobs, trees, commits and refs?",
-    "back": "Blobs store content, trees name entries, commits reference trees/parents, refs point to objects."
+    "back": "Blobs store content, trees name entries, commits reference trees/parents, refs point to objects.",
+    "front_uk": "Що таке Git blobs, trees, commits та refs?",
+    "back_uk": "Blobs зберігають вміст, trees — іменовані записи, commits посилаються на trees і батьківські коміти, refs — на об'єкти."
   },
   {
     "id": "gap-104",
     "section": "Git",
     "topic": "Git",
     "front": "What is detached HEAD?",
-    "back": "HEAD points directly to a commit rather than to a branch; new commits need a ref to remain easily reachable."
+    "back": "HEAD points directly to a commit rather than to a branch; new commits need a ref to remain easily reachable.",
+    "front_uk": "Що таке Detached HEAD?",
+    "back_uk": "HEAD вказує безпосередньо на коміт, а не на гілку; для зручного доступу до нових комітів потрібен ref."
   },
   {
     "id": "gap-105",
     "section": "Git",
     "topic": "Git",
     "front": "git fetch vs git pull?",
-    "back": "fetch downloads objects and updates remote-tracking refs; pull also integrates changes into the current branch."
+    "back": "fetch downloads objects and updates remote-tracking refs; pull also integrates changes into the current branch.",
+    "front_uk": "Чим відрізняються git fetch та git pull?",
+    "back_uk": "fetch завантажує об'єкти й оновлює remote-tracking refs; pull також інтегрує зміни в поточну гілку."
   },
   {
     "id": "gap-106",
     "section": "Git",
     "topic": "Git",
     "front": "Fast-forward vs three-way merge?",
-    "back": "Fast-forward moves a ref along existing history; three-way merge combines divergent histories using a common base."
+    "back": "Fast-forward moves a ref along existing history; three-way merge combines divergent histories using a common base.",
+    "front_uk": "Чим відрізняються Fast-forward та Three-way Merge?",
+    "back_uk": "Fast-forward пересуває ref уздовж наявної історії; Three-way Merge об'єднує розбіжні історії через спільну базу."
   },
   {
     "id": "gap-107",
     "section": "Git",
     "topic": "Git",
     "front": "How should a Git merge conflict be resolved?",
-    "back": "Inspect both changes and the intended behavior, edit the result, stage it and finish the merge."
+    "back": "Inspect both changes and the intended behavior, edit the result, stage it and finish the merge.",
+    "front_uk": "Як розв'язати Git Merge Conflict?",
+    "back_uk": "Проаналізувати обидві зміни та бажану поведінку, відредагувати результат, додати його до індексу й завершити merge."
   },
   {
     "id": "gap-108",
     "section": "Git",
     "topic": "Git",
     "front": "What does git rebase do?",
-    "back": "Replays commits onto a new base, usually producing new commit IDs."
+    "back": "Replays commits onto a new base, usually producing new commit IDs.",
+    "front_uk": "Що робить git rebase?",
+    "back_uk": "Повторно застосовує коміти на новій базі, зазвичай створюючи нові ID комітів."
   },
   {
     "id": "gap-109",
     "section": "Git",
     "topic": "Git",
     "front": "git restore vs reset vs revert?",
-    "back": "restore updates files/index; reset moves refs or resets index; revert creates a compensating commit."
+    "back": "restore updates files/index; reset moves refs or resets index; revert creates a compensating commit.",
+    "front_uk": "Чим відрізняються git restore, reset та revert?",
+    "back_uk": "restore оновлює файли/індекс; reset пересуває refs або скидає індекс; revert створює компенсувальний коміт."
   },
   {
     "id": "gap-110",
     "section": "Git",
     "topic": "Git",
     "front": "What is git stash for?",
-    "back": "Temporarily store working changes so you can switch tasks and reapply them later."
+    "back": "Temporarily store working changes so you can switch tasks and reapply them later.",
+    "front_uk": "Для чого потрібен git stash?",
+    "back_uk": "Тимчасово зберегти робочі зміни, щоб переключитися на іншу задачу й застосувати їх пізніше."
   },
   {
     "id": "gap-111",
     "section": "Git",
     "topic": "Git",
     "front": "How can Git reflog help recovery?",
-    "back": "It records local ref movements, often revealing a previous commit after reset or rebase."
+    "back": "It records local ref movements, often revealing a previous commit after reset or rebase.",
+    "front_uk": "Як Git reflog допомагає відновленню?",
+    "back_uk": "Записує локальні переміщення refs, часто дозволяючи знайти попередній коміт після reset або rebase."
   },
   {
     "id": "gap-112",
     "section": "Git",
     "topic": "Git",
     "front": "What does git cherry-pick do?",
-    "back": "Applies the change introduced by a selected commit onto the current branch as a new commit."
+    "back": "Applies the change introduced by a selected commit onto the current branch as a new commit.",
+    "front_uk": "Що робить git cherry-pick?",
+    "back_uk": "Застосовує зміни вибраного коміту до поточної гілки як новий коміт."
   },
   {
     "id": "gap-113",
     "section": "Git",
     "topic": "Git",
     "front": "What does semantic versioning communicate?",
-    "back": "MAJOR breaking changes, MINOR compatible features, PATCH compatible fixes."
+    "back": "MAJOR breaking changes, MINOR compatible features, PATCH compatible fixes.",
+    "front_uk": "Що повідомляє Semantic Versioning?",
+    "back_uk": "MAJOR — несумісні зміни, MINOR — сумісні нові можливості, PATCH — сумісні виправлення."
   },
   {
     "id": "gap-114",
     "section": "Git",
     "topic": "Git",
     "front": "What is a pull request?",
-    "back": "A proposal to integrate changes, with review, discussion and automated checks before merging."
+    "back": "A proposal to integrate changes, with review, discussion and automated checks before merging.",
+    "front_uk": "Що таке Pull Request?",
+    "back_uk": "Пропозиція інтегрувати зміни з рев'ю, обговоренням і автоматизованими перевірками перед злиттям."
   },
   {
     "id": "gap-115",
     "section": "Git",
     "topic": "Git",
     "front": "Why protect a Git branch?",
-    "back": "To enforce review and CI requirements and restrict destructive or unauthorized updates."
+    "back": "To enforce review and CI requirements and restrict destructive or unauthorized updates.",
+    "front_uk": "Навіщо захищати Git-гілку?",
+    "back_uk": "Щоб забезпечувати обов'язкові рев'ю й CI-перевірки та обмежувати руйнівні або неавторизовані оновлення."
   },
   {
     "id": "gap-116",
     "section": "Git",
     "topic": "Git",
     "front": "Why prefer force-with-lease over force push?",
-    "back": "It rejects the update when the remote ref differs from the expected value, reducing accidental overwrites."
+    "back": "It rejects the update when the remote ref differs from the expected value, reducing accidental overwrites.",
+    "front_uk": "Чому force-with-lease кращий за force push?",
+    "back_uk": "Відхиляє оновлення, якщо віддалений ref відрізняється від очікуваного, зменшуючи ризик випадкового перезапису."
   },
   {
     "id": "gap-117",
     "section": "SQL & data modeling",
     "topic": "SQL & data modeling",
     "front": "Primary key vs foreign key?",
-    "back": "A primary key uniquely identifies a row; a foreign key enforces a reference to a permitted key."
+    "back": "A primary key uniquely identifies a row; a foreign key enforces a reference to a permitted key.",
+    "front_uk": "Чим відрізняються Primary Key та Foreign Key?",
+    "back_uk": "Primary Key унікально ідентифікує рядок; Foreign Key забезпечує посилання на допустимий ключ."
   },
   {
     "id": "gap-118",
     "section": "SQL & data modeling",
     "topic": "SQL & data modeling",
     "front": "What do UNIQUE, CHECK and NOT NULL enforce?",
-    "back": "Uniqueness, valid row predicates and required non-null values, respectively."
+    "back": "Uniqueness, valid row predicates and required non-null values, respectively.",
+    "front_uk": "Що забезпечують UNIQUE, CHECK та NOT NULL?",
+    "back_uk": "Відповідно унікальність, виконання умов для рядка та обов'язкову відсутність NULL."
   },
   {
     "id": "gap-119",
     "section": "SQL & data modeling",
     "topic": "SQL & data modeling",
     "front": "INNER JOIN vs LEFT JOIN?",
-    "back": "INNER returns matching pairs; LEFT also preserves unmatched left rows with NULL right-side fields."
+    "back": "INNER returns matching pairs; LEFT also preserves unmatched left rows with NULL right-side fields.",
+    "front_uk": "Чим відрізняються INNER JOIN та LEFT JOIN?",
+    "back_uk": "INNER повертає відповідні пари; LEFT також зберігає рядки лівої таблиці без відповідності з NULL у правих полях."
   },
   {
     "id": "gap-120",
     "section": "SQL & data modeling",
     "topic": "SQL & data modeling",
     "front": "WHERE vs HAVING in grouped SQL?",
-    "back": "WHERE filters input rows before grouping; HAVING filters the resulting groups."
+    "back": "WHERE filters input rows before grouping; HAVING filters the resulting groups.",
+    "front_uk": "Чим відрізняються WHERE та HAVING у групованому SQL?",
+    "back_uk": "WHERE фільтрує вхідні рядки перед групуванням; HAVING фільтрує отримані групи."
   },
   {
     "id": "gap-121",
     "section": "SQL & data modeling",
     "topic": "SQL & data modeling",
     "front": "EXISTS vs IN for subqueries?",
-    "back": "EXISTS tests whether matching rows exist; IN tests membership and has important NULL semantics."
+    "back": "EXISTS tests whether matching rows exist; IN tests membership and has important NULL semantics.",
+    "front_uk": "Чим відрізняються EXISTS та IN для підзапитів?",
+    "back_uk": "EXISTS перевіряє наявність відповідних рядків; IN перевіряє належність до множини й має важливу семантику NULL."
   },
   {
     "id": "gap-122",
     "section": "SQL & data modeling",
     "topic": "SQL & data modeling",
     "front": "What is a recursive CTE?",
-    "back": "A named query that repeatedly applies a recursive term to an initial result until termination."
+    "back": "A named query that repeatedly applies a recursive term to an initial result until termination.",
+    "front_uk": "Що таке Recursive CTE?",
+    "back_uk": "Іменований запит, який повторно застосовує рекурсивну частину до початкового результату до завершення."
   },
   {
     "id": "gap-123",
     "section": "SQL & data modeling",
     "topic": "SQL & data modeling",
     "front": "Window functions vs GROUP BY?",
-    "back": "Window functions compute across related rows while preserving individual rows; GROUP BY collapses groups."
+    "back": "Window functions compute across related rows while preserving individual rows; GROUP BY collapses groups.",
+    "front_uk": "Чим Window Functions відрізняються від GROUP BY?",
+    "back_uk": "Window Functions обчислюють значення для пов'язаних рядків, зберігаючи окремі рядки; GROUP BY згортає групи."
   },
   {
     "id": "gap-124",
     "section": "SQL & data modeling",
     "topic": "SQL & data modeling",
     "front": "Why normalize a relational schema?",
-    "back": "Reduce redundancy and update anomalies by organizing attributes according to dependencies."
+    "back": "Reduce redundancy and update anomalies by organizing attributes according to dependencies.",
+    "front_uk": "Навіщо нормалізувати реляційну схему?",
+    "back_uk": "Зменшити надлишковість та аномалії оновлення, організовуючи атрибути відповідно до залежностей."
   },
   {
     "id": "gap-125",
     "section": "SQL & data modeling",
     "topic": "SQL & data modeling",
     "front": "What is a covering index?",
-    "back": "An index containing all data needed by a query, potentially avoiding table lookups."
+    "back": "An index containing all data needed by a query, potentially avoiding table lookups.",
+    "front_uk": "Що таке Covering Index?",
+    "back_uk": "Індекс, який містить усі потрібні запиту дані й потенційно дозволяє уникнути звернень до таблиці."
   },
   {
     "id": "gap-126",
     "section": "SQL & data modeling",
     "topic": "SQL & data modeling",
     "front": "What makes a SQL predicate sargable?",
-    "back": "It can use an index search efficiently, often by avoiding functions on indexed columns."
+    "back": "It can use an index search efficiently, often by avoiding functions on indexed columns.",
+    "front_uk": "Що робить SQL-предикат Sargable?",
+    "back_uk": "Можливість ефективного пошуку через індекс, часто завдяки уникненню функцій над індексованими стовпцями."
   },
   {
     "id": "gap-127",
     "section": "SQL & data modeling",
     "topic": "SQL & data modeling",
     "front": "What is the ORM N+1 query problem?",
-    "back": "One query loads N parent rows, then N extra queries load related data; use appropriate eager loading."
+    "back": "One query loads N parent rows, then N extra queries load related data; use appropriate eager loading.",
+    "front_uk": "Що таке проблема ORM N+1 Queries?",
+    "back_uk": "Один запит завантажує N батьківських рядків, потім N додаткових запитів — пов'язані дані; використовуй доречний eager loading."
   },
   {
     "id": "gap-128",
     "section": "SQL & data modeling",
     "topic": "SQL & data modeling",
     "front": "What is an expand-contract database migration?",
-    "back": "Add compatible schema, migrate data and clients, then remove obsolete schema after rollout."
+    "back": "Add compatible schema, migrate data and clients, then remove obsolete schema after rollout.",
+    "front_uk": "Що таке Expand-Contract Database Migration?",
+    "back_uk": "Додати сумісну схему, мігрувати дані й клієнтів, а після розгортання видалити застарілу схему."
   },
   {
     "id": "gap-129",
     "section": "Design patterns",
     "topic": "Design patterns",
     "front": "What is Factory Method?",
-    "back": "A creation method whose implementation can select the concrete product without changing client code."
+    "back": "A creation method whose implementation can select the concrete product without changing client code.",
+    "front_uk": "Що таке Factory Method?",
+    "back_uk": "Метод створення, реалізація якого може вибирати конкретний продукт без зміни клієнтського коду."
   },
   {
     "id": "gap-130",
     "section": "Design patterns",
     "topic": "Design patterns",
     "front": "What is Abstract Factory?",
-    "back": "An interface for creating families of related objects without specifying their concrete classes."
+    "back": "An interface for creating families of related objects without specifying their concrete classes.",
+    "front_uk": "Що таке Abstract Factory?",
+    "back_uk": "Інтерфейс створення сімейств пов'язаних об'єктів без зазначення їхніх конкретних класів."
   },
   {
     "id": "gap-131",
     "section": "Design patterns",
     "topic": "Design patterns",
     "front": "What is Builder?",
-    "back": "A pattern that separates stepwise construction of a complex object from its final representation."
+    "back": "A pattern that separates stepwise construction of a complex object from its final representation.",
+    "front_uk": "Що таке Builder?",
+    "back_uk": "Патерн, який відокремлює покрокову побудову складного об'єкта від його кінцевого представлення."
   },
   {
     "id": "gap-132",
     "section": "Design patterns",
     "topic": "Design patterns",
     "front": "What is a Singleton trade-off?",
-    "back": "One shared instance simplifies access but can introduce global state, lifecycle and testability problems."
+    "back": "One shared instance simplifies access but can introduce global state, lifecycle and testability problems.",
+    "front_uk": "Який Trade-off Singleton?",
+    "back_uk": "Один спільний екземпляр спрощує доступ, але може створити проблеми глобального стану, життєвого циклу й тестованості."
   },
   {
     "id": "gap-133",
     "section": "Design patterns",
     "topic": "Design patterns",
     "front": "What is Adapter?",
-    "back": "Wrap an incompatible interface so it can satisfy the interface expected by a client."
+    "back": "Wrap an incompatible interface so it can satisfy the interface expected by a client.",
+    "front_uk": "Що таке Adapter?",
+    "back_uk": "Обгортає несумісний інтерфейс, щоб він відповідав інтерфейсу, очікуваному клієнтом."
   },
   {
     "id": "gap-134",
     "section": "Design patterns",
     "topic": "Design patterns",
     "front": "What is Facade?",
-    "back": "A simplified interface to a complex subsystem, hiding coordination details."
+    "back": "A simplified interface to a complex subsystem, hiding coordination details.",
+    "front_uk": "Що таке Facade?",
+    "back_uk": "Спрощений інтерфейс до складної підсистеми, який приховує деталі координації."
   },
   {
     "id": "gap-135",
     "section": "Design patterns",
     "topic": "Design patterns",
     "front": "What is Decorator?",
-    "back": "Wrap an object to add behavior while preserving its interface."
+    "back": "Wrap an object to add behavior while preserving its interface.",
+    "front_uk": "Що таке Decorator?",
+    "back_uk": "Обгортає об'єкт для додавання поведінки зі збереженням його інтерфейсу."
   },
   {
     "id": "gap-136",
     "section": "Design patterns",
     "topic": "Design patterns",
     "front": "What is Proxy?",
-    "back": "A substitute that controls access to another object, e.g. for lazy loading or remote access."
+    "back": "A substitute that controls access to another object, e.g. for lazy loading or remote access.",
+    "front_uk": "Що таке Proxy?",
+    "back_uk": "Замінник, який контролює доступ до іншого об'єкта, наприклад для лінивого завантаження чи віддаленого доступу."
   },
   {
     "id": "gap-137",
     "section": "Design patterns",
     "topic": "Design patterns",
     "front": "What is Strategy?",
-    "back": "Encapsulate interchangeable algorithms behind a common interface."
+    "back": "Encapsulate interchangeable algorithms behind a common interface.",
+    "front_uk": "Що таке Strategy?",
+    "back_uk": "Інкапсулює взаємозамінні алгоритми за спільним інтерфейсом."
   },
   {
     "id": "gap-138",
     "section": "Design patterns",
     "topic": "Design patterns",
     "front": "What is Observer?",
-    "back": "A subject notifies subscribed observers when relevant state changes or events occur."
+    "back": "A subject notifies subscribed observers when relevant state changes or events occur.",
+    "front_uk": "Що таке Observer?",
+    "back_uk": "Суб'єкт сповіщає підписаних спостерігачів про відповідні зміни стану чи події."
   },
   {
     "id": "gap-139",
     "section": "Design patterns",
     "topic": "Design patterns",
     "front": "What is Command?",
-    "back": "Encapsulate a request as an object, enabling queuing, logging or undo when supported."
+    "back": "Encapsulate a request as an object, enabling queuing, logging or undo when supported.",
+    "front_uk": "Що таке Command?",
+    "back_uk": "Інкапсулює запит як об'єкт, дозволяючи додавання в чергу, логування або скасування, якщо вони підтримуються."
   },
   {
     "id": "gap-140",
     "section": "Design patterns",
     "topic": "Design patterns",
     "front": "What is Template Method?",
-    "back": "Define an algorithm skeleton in a base type and let subclasses customize selected steps."
+    "back": "Define an algorithm skeleton in a base type and let subclasses customize selected steps.",
+    "front_uk": "Що таке Template Method?",
+    "back_uk": "Визначає каркас алгоритму в базовому типі та дозволяє підкласам налаштовувати окремі кроки."
   },
   {
     "id": "gap-141",
     "section": "Design patterns",
     "topic": "Design patterns",
     "front": "What is State?",
-    "back": "Delegate behavior to state objects so behavior changes with the object's current state."
+    "back": "Delegate behavior to state objects so behavior changes with the object's current state.",
+    "front_uk": "Що таке State?",
+    "back_uk": "Делегує поведінку об'єктам стану, щоб вона змінювалася відповідно до поточного стану об'єкта."
   },
   {
     "id": "gap-142",
     "section": "Design patterns",
     "topic": "Design patterns",
     "front": "What is Composite?",
-    "back": "Treat individual objects and compositions uniformly through a tree-like interface."
+    "back": "Treat individual objects and compositions uniformly through a tree-like interface.",
+    "front_uk": "Що таке Composite?",
+    "back_uk": "Дозволяє однаково працювати з окремими об'єктами та їхніми композиціями через деревоподібний інтерфейс."
   },
   {
     "id": "gap-143",
     "section": "Design patterns",
     "topic": "Design patterns",
     "front": "What is Chain of Responsibility?",
-    "back": "Pass a request through a sequence of handlers until it is handled or the chain ends."
+    "back": "Pass a request through a sequence of handlers until it is handled or the chain ends.",
+    "front_uk": "Що таке Chain of Responsibility?",
+    "back_uk": "Передає запит послідовністю обробників, доки його не оброблено або ланцюжок не закінчився."
   },
   {
     "id": "gap-144",
     "section": "Testing",
     "topic": "Testing",
     "front": "Unit vs integration vs end-to-end testing?",
-    "back": "Unit tests isolate small behavior; integration tests interactions; E2E tests complete user/system flows."
+    "back": "Unit tests isolate small behavior; integration tests interactions; E2E tests complete user/system flows.",
+    "front_uk": "Чим відрізняються Unit, Integration та End-to-end Tests?",
+    "back_uk": "Unit ізолюють невелику поведінку; Integration перевіряють взаємодії; E2E — повні користувацькі або системні сценарії."
   },
   {
     "id": "gap-145",
     "section": "Testing",
     "topic": "Testing",
     "front": "Stub vs mock vs fake vs spy?",
-    "back": "Stub supplies answers; mock verifies expectations; fake has simplified behavior; spy records interactions."
+    "back": "Stub supplies answers; mock verifies expectations; fake has simplified behavior; spy records interactions.",
+    "front_uk": "Чим відрізняються Stub, Mock, Fake та Spy?",
+    "back_uk": "Stub надає відповіді; Mock перевіряє очікування; Fake має спрощену поведінку; Spy записує взаємодії."
   },
   {
     "id": "gap-146",
     "section": "Testing",
     "topic": "Testing",
     "front": "Why test boundary values?",
-    "back": "Defects often occur at transitions between valid and invalid input ranges."
+    "back": "Defects often occur at transitions between valid and invalid input ranges.",
+    "front_uk": "Навіщо тестувати граничні значення?",
+    "back_uk": "Дефекти часто виникають на межах між допустимими й недопустимими діапазонами вхідних даних."
   },
   {
     "id": "gap-147",
     "section": "Testing",
     "topic": "Testing",
     "front": "What is the TDD cycle?",
-    "back": "Red: failing test; green: minimal passing implementation; refactor: improve design while tests stay green."
+    "back": "Red: failing test; green: minimal passing implementation; refactor: improve design while tests stay green.",
+    "front_uk": "Що таке цикл TDD?",
+    "back_uk": "Red — тест, що падає; Green — мінімальна реалізація, що проходить тест; Refactor — покращення дизайну зі збереженням успішних тестів."
   },
   {
     "id": "gap-148",
     "section": "Testing",
     "topic": "Testing",
     "front": "What are pytest fixtures and parametrization?",
-    "back": "Fixtures supply reusable setup/teardown; parametrization runs a test with multiple inputs."
+    "back": "Fixtures supply reusable setup/teardown; parametrization runs a test with multiple inputs.",
+    "front_uk": "Що таке pytest fixtures та parametrization?",
+    "back_uk": "Fixtures забезпечують повторно використовувану підготовку й очищення; parametrization запускає тест із різними вхідними даними."
   },
   {
     "id": "gap-149",
     "section": "Testing",
     "topic": "Testing",
     "front": "Why is high code coverage insufficient?",
-    "back": "Execution alone does not prove assertions detect faults; mutation testing checks test sensitivity."
+    "back": "Execution alone does not prove assertions detect faults; mutation testing checks test sensitivity.",
+    "front_uk": "Чому високого Code Coverage недостатньо?",
+    "back_uk": "Саме виконання коду не доводить, що assertions виявляють дефекти; Mutation Testing перевіряє чутливість тестів."
   },
   {
     "id": "gap-150",
     "section": "Testing",
     "topic": "Testing",
     "front": "How can async tests avoid flaky timing?",
-    "back": "Await explicit completion, isolate resources, use controlled clocks where possible and bounded timeouts."
+    "back": "Await explicit completion, isolate resources, use controlled clocks where possible and bounded timeouts.",
+    "front_uk": "Як Async Tests можуть уникати нестабільності через таймінги?",
+    "back_uk": "Очікувати явного завершення, ізолювати ресурси, за можливості використовувати контрольований годинник та обмежені таймаути."
   },
   {
     "id": "gap-151",
     "section": "Testing",
     "topic": "Testing",
     "front": "What is consumer-driven contract testing?",
-    "back": "Consumers publish expectations that providers verify without requiring every service to run together."
+    "back": "Consumers publish expectations that providers verify without requiring every service to run together.",
+    "front_uk": "Що таке Consumer-driven Contract Testing?",
+    "back_uk": "Споживачі публікують очікування, які постачальники перевіряють без необхідності запускати всі сервіси разом."
   },
   {
     "id": "gap-152",
     "section": "Algorithms & data structures",
     "topic": "Algorithms & data structures",
     "front": "What does Big O describe?",
-    "back": "An asymptotic upper bound on growth of time or space as input size increases."
+    "back": "An asymptotic upper bound on growth of time or space as input size increases.",
+    "front_uk": "Що описує Big O?",
+    "back_uk": "Асимптотичну верхню межу зростання часу або пам'яті зі збільшенням розміру вхідних даних."
   },
   {
     "id": "gap-153",
     "section": "Algorithms & data structures",
     "topic": "Algorithms & data structures",
     "front": "Dynamic array vs linked list?",
-    "back": "Arrays provide O(1) indexing; linked lists need traversal but support O(1) insertion at a known node."
+    "back": "Arrays provide O(1) indexing; linked lists need traversal but support O(1) insertion at a known node.",
+    "front_uk": "Чим відрізняються Dynamic Array та Linked List?",
+    "back_uk": "Масиви мають індексацію O(1); зв'язні списки потребують проходу, але дозволяють вставку O(1) біля відомого вузла."
   },
   {
     "id": "gap-154",
     "section": "Algorithms & data structures",
     "topic": "Algorithms & data structures",
     "front": "Stack vs queue vs deque?",
-    "back": "Stack is LIFO; queue is FIFO; deque supports insertion and removal at both ends."
+    "back": "Stack is LIFO; queue is FIFO; deque supports insertion and removal at both ends.",
+    "front_uk": "Чим відрізняються Stack, Queue та Deque?",
+    "back_uk": "Stack — LIFO; Queue — FIFO; Deque підтримує вставку та видалення з обох кінців."
   },
   {
     "id": "gap-155",
     "section": "Algorithms & data structures",
     "topic": "Algorithms & data structures",
     "front": "What causes a hash table collision?",
-    "back": "Different keys map to the same bucket; a collision resolution method distinguishes them."
+    "back": "Different keys map to the same bucket; a collision resolution method distinguishes them.",
+    "front_uk": "Що спричиняє колізію в Hash Table?",
+    "back_uk": "Різні ключі потрапляють в один bucket; метод розв'язання колізій дозволяє їх розрізняти."
   },
   {
     "id": "gap-156",
     "section": "Algorithms & data structures",
     "topic": "Algorithms & data structures",
     "front": "What precondition does binary search require?",
-    "back": "A sorted or monotonic search space; it halves the remaining search interval each step."
+    "back": "A sorted or monotonic search space; it halves the remaining search interval each step.",
+    "front_uk": "Яка передумова Binary Search?",
+    "back_uk": "Відсортований або монотонний простір пошуку; на кожному кроці пошук ділить решту інтервалу навпіл."
   },
   {
     "id": "gap-157",
     "section": "Algorithms & data structures",
     "topic": "Algorithms & data structures",
     "front": "BST vs heap?",
-    "back": "A BST orders keys across subtrees; a heap only enforces parent-child priority for efficient extremum access."
+    "back": "A BST orders keys across subtrees; a heap only enforces parent-child priority for efficient extremum access.",
+    "front_uk": "Чим відрізняються BST та Heap?",
+    "back_uk": "BST впорядковує ключі між піддеревами; Heap забезпечує лише пріоритет батьківських і дочірніх вузлів для швидкого доступу до екстремуму."
   },
   {
     "id": "gap-158",
     "section": "Algorithms & data structures",
     "topic": "Algorithms & data structures",
     "front": "BFS vs DFS?",
-    "back": "BFS explores by distance using a queue; DFS explores paths using a stack or recursion."
+    "back": "BFS explores by distance using a queue; DFS explores paths using a stack or recursion.",
+    "front_uk": "Чим відрізняються BFS та DFS?",
+    "back_uk": "BFS досліджує за відстанню через чергу; DFS досліджує шляхи через стек або рекурсію."
   },
   {
     "id": "gap-159",
     "section": "Algorithms & data structures",
     "topic": "Algorithms & data structures",
     "front": "When is dynamic programming useful?",
-    "back": "When subproblems overlap and optimal solutions can be composed from their results."
+    "back": "When subproblems overlap and optimal solutions can be composed from their results.",
+    "front_uk": "Коли корисне Dynamic Programming?",
+    "back_uk": "Коли підзадачі перекриваються, а оптимальний розв'язок можна побудувати з їхніх результатів."
   },
   {
     "id": "gap-160",
     "section": "Algorithms & data structures",
     "topic": "Algorithms & data structures",
     "front": "When are prefix sums useful?",
-    "back": "After O(n) preprocessing, range sums can be answered in O(1) using differences of prefix sums."
+    "back": "After O(n) preprocessing, range sums can be answered in O(1) using differences of prefix sums.",
+    "front_uk": "Коли корисні Prefix Sums?",
+    "back_uk": "Після попередньої обробки O(n) суми діапазонів обчислюються за O(1) через різницю префіксних сум."
   },
   {
     "id": "gap-161",
     "section": "Algorithms & data structures",
     "topic": "Algorithms & data structures",
     "front": "Greedy vs backtracking?",
-    "back": "Greedy commits to local choices; backtracking explores alternatives and abandons invalid paths."
+    "back": "Greedy commits to local choices; backtracking explores alternatives and abandons invalid paths.",
+    "front_uk": "Чим відрізняються Greedy та Backtracking?",
+    "back_uk": "Greedy фіксує локальні вибори; Backtracking досліджує альтернативи та відкидає недопустимі шляхи."
   },
   {
     "id": "gap-162",
     "section": "Operating systems",
     "topic": "Operating systems",
     "front": "Process vs thread at the OS level?",
-    "back": "Processes usually have separate address spaces; threads share process resources and have separate execution state."
+    "back": "Processes usually have separate address spaces; threads share process resources and have separate execution state.",
+    "front_uk": "Чим відрізняються Process та Thread на рівні ОС?",
+    "back_uk": "Процеси зазвичай мають окремі адресні простори; потоки ділять ресурси процесу й мають окремий стан виконання."
   },
   {
     "id": "gap-163",
     "section": "Operating systems",
     "topic": "Operating systems",
     "front": "Stack vs heap memory?",
-    "back": "Stacks hold call frames and local execution state; heaps support dynamically allocated objects."
+    "back": "Stacks hold call frames and local execution state; heaps support dynamically allocated objects.",
+    "front_uk": "Чим відрізняються Stack та Heap Memory?",
+    "back_uk": "Stack містить кадри викликів і локальний стан виконання; Heap підтримує динамічно виділені об'єкти."
   },
   {
     "id": "gap-164",
     "section": "Operating systems",
     "topic": "Operating systems",
     "front": "What is virtual memory?",
-    "back": "An address-space abstraction mapped to physical memory through page tables; pages may be backed by storage."
+    "back": "An address-space abstraction mapped to physical memory through page tables; pages may be backed by storage.",
+    "front_uk": "Що таке Virtual Memory?",
+    "back_uk": "Абстракція адресного простору, відображеного на фізичну пам'ять через таблиці сторінок; сторінки можуть зберігатися на накопичувачі."
   },
   {
     "id": "gap-165",
     "section": "Operating systems",
     "topic": "Operating systems",
     "front": "What makes context switching expensive?",
-    "back": "Saving/restoring state and disrupting CPU caches, pipelines or address-translation caches."
+    "back": "Saving/restoring state and disrupting CPU caches, pipelines or address-translation caches.",
+    "front_uk": "Чому Context Switching коштовний?",
+    "back_uk": "Потребує збереження й відновлення стану та порушує ефективність CPU-кешів, конвеєрів або кешів трансляції адрес."
   },
   {
     "id": "gap-166",
     "section": "Operating systems",
     "topic": "Operating systems",
     "front": "What is a system call?",
-    "back": "A controlled transition from user code to the kernel to request an operating system service."
+    "back": "A controlled transition from user code to the kernel to request an operating system service.",
+    "front_uk": "Що таке System Call?",
+    "back_uk": "Контрольований перехід від користувацького коду до ядра для запиту послуги операційної системи."
   },
   {
     "id": "gap-167",
     "section": "Operating systems",
     "topic": "Operating systems",
     "front": "What are common IPC mechanisms?",
-    "back": "Pipes, sockets, shared memory and message queues; choose based on isolation and communication needs."
+    "back": "Pipes, sockets, shared memory and message queues; choose based on isolation and communication needs.",
+    "front_uk": "Які поширені механізми IPC?",
+    "back_uk": "Pipes, sockets, shared memory та message queues; вибір залежить від потреб ізоляції й обміну даними."
   },
   {
     "id": "gap-168",
     "section": "Operating systems",
     "topic": "Operating systems",
     "front": "What is I/O multiplexing?",
-    "back": "Monitoring many file descriptors for readiness, e.g. using select, poll or epoll."
+    "back": "Monitoring many file descriptors for readiness, e.g. using select, poll or epoll.",
+    "front_uk": "Що таке I/O Multiplexing?",
+    "back_uk": "Спостереження за готовністю багатьох файлових дескрипторів, наприклад через select, poll або epoll."
   },
   {
     "id": "gap-169",
     "section": "Operating systems",
     "topic": "Operating systems",
     "front": "What is a resource leak?",
-    "back": "Resources remain allocated after they are no longer needed, eventually exhausting capacity."
+    "back": "Resources remain allocated after they are no longer needed, eventually exhausting capacity.",
+    "front_uk": "Що таке Resource Leak?",
+    "back_uk": "Ресурси залишаються виділеними після того, як уже не потрібні, поступово вичерпуючи доступну ємність."
   },
   {
     "id": "gap-170",
     "section": "Application security",
     "topic": "Application security",
     "front": "How do parameterized SQL queries prevent injection?",
-    "back": "They bind untrusted input as data rather than interpreting it as SQL syntax."
+    "back": "They bind untrusted input as data rather than interpreting it as SQL syntax.",
+    "front_uk": "Як параметризовані SQL-запити запобігають Injection?",
+    "back_uk": "Прив'язують недовірені вхідні значення як дані, а не інтерпретують їх як SQL-синтаксис."
   },
   {
     "id": "gap-171",
     "section": "Application security",
     "topic": "Application security",
     "front": "How do you prevent cross-site scripting (XSS)?",
-    "back": "Use contextual output encoding, safe DOM APIs and sanitization where needed; CSP adds defense in depth."
+    "back": "Use contextual output encoding, safe DOM APIs and sanitization where needed; CSP adds defense in depth.",
+    "front_uk": "Як запобігати Cross-site Scripting (XSS)?",
+    "back_uk": "Контекстне кодування виводу, безпечні DOM API та санітизація за потреби; CSP додає додатковий рівень захисту."
   },
   {
     "id": "gap-172",
     "section": "Application security",
     "topic": "Application security",
     "front": "What is SSRF?",
-    "back": "An attacker induces a server to make unintended requests; restrict destinations and validate resolved addresses."
+    "back": "An attacker induces a server to make unintended requests; restrict destinations and validate resolved addresses.",
+    "front_uk": "Що таке SSRF?",
+    "back_uk": "Зловмисник спонукає сервер виконувати небажані запити; слід обмежувати цілі й перевіряти отримані адреси."
   },
   {
     "id": "gap-173",
     "section": "Application security",
     "topic": "Application security",
     "front": "What does CORS control?",
-    "back": "Whether a browser permits cross-origin response access; it does not replace authentication or CSRF defenses."
+    "back": "Whether a browser permits cross-origin response access; it does not replace authentication or CSRF defenses.",
+    "front_uk": "Що контролює CORS?",
+    "back_uk": "Чи дозволяє браузер доступ до відповіді іншого origin; CORS не замінює автентифікацію або CSRF-захист."
   },
   {
     "id": "gap-174",
     "section": "Application security",
     "topic": "Application security",
     "front": "Hashing vs encryption vs digital signatures?",
-    "back": "Hashing produces a digest; encryption protects confidentiality; signatures authenticate integrity and origin."
+    "back": "Hashing produces a digest; encryption protects confidentiality; signatures authenticate integrity and origin.",
+    "front_uk": "Чим відрізняються Hashing, Encryption та Digital Signatures?",
+    "back_uk": "Hashing створює дайджест; Encryption захищає конфіденційність; підпис підтверджує цілісність і походження."
   },
   {
     "id": "gap-175",
     "section": "Application security",
     "topic": "Application security",
     "front": "How should passwords be stored?",
-    "back": "Use a salted password KDF such as Argon2id, with suitable cost parameters; optionally add a protected pepper."
+    "back": "Use a salted password KDF such as Argon2id, with suitable cost parameters; optionally add a protected pepper.",
+    "front_uk": "Як слід зберігати паролі?",
+    "back_uk": "Використовувати KDF для паролів із salt, наприклад Argon2id, з відповідними параметрами вартості; необов'язково додавати захищений pepper."
   },
   {
     "id": "gap-176",
     "section": "Application security",
     "topic": "Application security",
     "front": "What is least privilege for secrets?",
-    "back": "Grant only necessary access, store secrets securely, limit exposure and rotate them when appropriate."
+    "back": "Grant only necessary access, store secrets securely, limit exposure and rotate them when appropriate.",
+    "front_uk": "Що означає Least Privilege для секретів?",
+    "back_uk": "Надавати лише необхідний доступ, безпечно зберігати секрети, обмежувати їх розкриття й за потреби виконувати ротацію."
   },
   {
     "id": "gap-177",
     "section": "Software architecture",
     "topic": "Software architecture",
     "front": "Coupling vs cohesion?",
-    "back": "Coupling measures dependency between modules; cohesion measures how closely a module's responsibilities relate."
+    "back": "Coupling measures dependency between modules; cohesion measures how closely a module's responsibilities relate.",
+    "front_uk": "Чим відрізняються Coupling та Cohesion?",
+    "back_uk": "Coupling вимірює залежність між модулями; Cohesion — наскільки тісно пов'язані відповідальності одного модуля."
   },
   {
     "id": "gap-178",
     "section": "Software architecture",
     "topic": "Software architecture",
     "front": "What do DRY, KISS and YAGNI encourage?",
-    "back": "Avoid duplicating knowledge, prefer simple designs and avoid speculative features."
+    "back": "Avoid duplicating knowledge, prefer simple designs and avoid speculative features.",
+    "front_uk": "До чого заохочують DRY, KISS та YAGNI?",
+    "back_uk": "Уникати дублювання знань, віддавати перевагу простим рішенням і не додавати спекулятивні можливості."
   },
   {
     "id": "gap-179",
     "section": "Software architecture",
     "topic": "Software architecture",
     "front": "What is a modular monolith?",
-    "back": "One deployable application with explicit internal module boundaries and controlled dependencies."
+    "back": "One deployable application with explicit internal module boundaries and controlled dependencies.",
+    "front_uk": "Що таке Modular Monolith?",
+    "back_uk": "Один застосунок, який розгортається як ціле, з явними внутрішніми межами модулів і контрольованими залежностями."
   },
   {
     "id": "gap-180",
     "section": "Software architecture",
     "topic": "Software architecture",
     "front": "What is Clean Architecture's dependency rule?",
-    "back": "Source dependencies point inward toward domain and application policy, not external frameworks."
+    "back": "Source dependencies point inward toward domain and application policy, not external frameworks.",
+    "front_uk": "Яке правило залежностей Clean Architecture?",
+    "back_uk": "Залежності вихідного коду спрямовані всередину, до домену та логіки застосунку, а не до зовнішніх фреймворків."
   },
   {
     "id": "gap-181",
     "section": "Software architecture",
     "topic": "Software architecture",
     "front": "What are ports and adapters?",
-    "back": "Ports define application boundaries; adapters connect those interfaces to external technologies."
+    "back": "Ports define application boundaries; adapters connect those interfaces to external technologies.",
+    "front_uk": "Що таке Ports and Adapters?",
+    "back_uk": "Ports визначають межі застосунку; Adapters з'єднують ці інтерфейси із зовнішніми технологіями."
   },
   {
     "id": "gap-182",
     "section": "Software architecture",
     "topic": "Software architecture",
     "front": "What is a DDD aggregate?",
-    "back": "A consistency boundary of related domain objects accessed through an aggregate root."
+    "back": "A consistency boundary of related domain objects accessed through an aggregate root.",
+    "front_uk": "Що таке DDD Aggregate?",
+    "back_uk": "Межа узгодженості пов'язаних доменних об'єктів, доступ до яких здійснюється через Aggregate Root."
   },
   {
     "id": "gap-183",
     "section": "Software architecture",
     "topic": "Software architecture",
     "front": "Repository vs Unit of Work?",
-    "back": "A repository abstracts access to aggregates; a Unit of Work coordinates persistence changes in a transaction."
+    "back": "A repository abstracts access to aggregates; a Unit of Work coordinates persistence changes in a transaction.",
+    "front_uk": "Чим відрізняються Repository та Unit of Work?",
+    "back_uk": "Repository абстрагує доступ до агрегатів; Unit of Work координує зміни збереження в межах транзакції."
   },
   {
     "id": "gap-184",
     "section": "Software architecture",
     "topic": "Software architecture",
     "front": "Dependency injection vs inversion of control?",
-    "back": "IoC shifts control to another component/framework; DI supplies a component's dependencies from outside."
+    "back": "IoC shifts control to another component/framework; DI supplies a component's dependencies from outside.",
+    "front_uk": "Чим відрізняються Dependency Injection та Inversion of Control?",
+    "back_uk": "IoC передає контроль іншому компоненту або фреймворку; DI надає залежності компонента ззовні."
   },
   {
     "id": "gap-185",
     "section": "Software architecture",
     "topic": "Software architecture",
     "front": "What is CQRS?",
-    "back": "Separate command/write models from query/read models; the separation need not use different databases."
+    "back": "Separate command/write models from query/read models; the separation need not use different databases.",
+    "front_uk": "Що таке CQRS?",
+    "back_uk": "Розділення моделей команд/запису та запитів/читання; для цього не обов'язкові різні БД."
   },
   {
     "id": "gap-186",
     "section": "Software architecture",
     "topic": "Software architecture",
     "front": "What is Event Sourcing?",
-    "back": "Store domain changes as events and reconstruct state by replaying them; snapshots can accelerate replay."
+    "back": "Store domain changes as events and reconstruct state by replaying them; snapshots can accelerate replay.",
+    "front_uk": "Що таке Event Sourcing?",
+    "back_uk": "Збереження доменних змін як подій і відновлення стану їх повторним відтворенням; snapshots можуть прискорювати відтворення."
   },
   {
     "id": "gap-187",
     "section": "System design",
     "topic": "System design",
     "front": "Vertical vs horizontal scaling?",
-    "back": "Vertical increases resources per instance; horizontal adds instances and requires coordination."
+    "back": "Vertical increases resources per instance; horizontal adds instances and requires coordination.",
+    "front_uk": "Чим відрізняються Vertical та Horizontal Scaling?",
+    "back_uk": "Vertical збільшує ресурси одного екземпляра; Horizontal додає екземпляри й потребує координації."
   },
   {
     "id": "gap-188",
     "section": "System design",
     "topic": "System design",
     "front": "What does a load balancer do?",
-    "back": "Routes traffic among eligible backend instances using health and routing rules."
+    "back": "Routes traffic among eligible backend instances using health and routing rules.",
+    "front_uk": "Що робить Load Balancer?",
+    "back_uk": "Спрямовує трафік між придатними backend-екземплярами за правилами маршрутизації та станом їхньої працездатності."
   },
   {
     "id": "gap-189",
     "section": "System design",
     "topic": "System design",
     "front": "What is a read-replica trade-off?",
-    "back": "Offload reads from the primary, but asynchronous replicas may return stale data."
+    "back": "Offload reads from the primary, but asynchronous replicas may return stale data.",
+    "front_uk": "Який Trade-off Read Replica?",
+    "back_uk": "Зменшує навантаження читання на primary, але асинхронні репліки можуть повертати застарілі дані."
   },
   {
     "id": "gap-190",
     "section": "System design",
     "topic": "System design",
     "front": "Why use consistent hashing for sharding?",
-    "back": "It can limit key movement when nodes join or leave, compared with simple modulo partitioning."
+    "back": "It can limit key movement when nodes join or leave, compared with simple modulo partitioning.",
+    "front_uk": "Навіщо використовувати Consistent Hashing для Sharding?",
+    "back_uk": "Може обмежити переміщення ключів при додаванні чи видаленні вузлів порівняно з простим поділом за модулем."
   },
   {
     "id": "gap-191",
     "section": "System design",
     "topic": "System design",
     "front": "How should SQL vs NoSQL be chosen?",
-    "back": "Evaluate access patterns, integrity, consistency, transactions, scalability and operational requirements."
+    "back": "Evaluate access patterns, integrity, consistency, transactions, scalability and operational requirements.",
+    "front_uk": "Як вибирати між SQL та NoSQL?",
+    "back_uk": "Оцінити шаблони доступу, цілісність, узгодженість, транзакції, масштабованість і вимоги експлуатації."
   },
   {
     "id": "gap-192",
     "section": "System design",
     "topic": "System design",
     "front": "What is Redis commonly used for?",
-    "back": "Fast in-memory data structures, caching and coordination; TTL and persistence are configurable."
+    "back": "Fast in-memory data structures, caching and coordination; TTL and persistence are configurable.",
+    "front_uk": "Для чого зазвичай використовують Redis?",
+    "back_uk": "Швидкі структури даних у пам'яті, кешування та координація; TTL і персистентність налаштовуються."
   },
   {
     "id": "gap-193",
     "section": "System design",
     "topic": "System design",
     "front": "What is cache-aside?",
-    "back": "The application reads the cache, loads missing data from the database, and populates the cache."
+    "back": "The application reads the cache, loads missing data from the database, and populates the cache.",
+    "front_uk": "Що таке Cache-aside?",
+    "back_uk": "Застосунок читає кеш, завантажує відсутні дані з БД і заповнює кеш."
   },
   {
     "id": "gap-194",
     "section": "System design",
     "topic": "System design",
     "front": "What is a cache stampede?",
-    "back": "Many requests rebuild the same expired cache entry at once; coalescing or jitter can reduce load."
+    "back": "Many requests rebuild the same expired cache entry at once; coalescing or jitter can reduce load.",
+    "front_uk": "Що таке Cache Stampede?",
+    "back_uk": "Багато запитів одночасно відновлюють той самий прострочений запис кешу; об'єднання запитів або jitter зменшують навантаження."
   },
   {
     "id": "gap-195",
     "section": "System design",
     "topic": "System design",
     "front": "How does a token bucket rate limiter work?",
-    "back": "Tokens refill at a fixed rate; requests consume tokens, allowing bounded bursts."
+    "back": "Tokens refill at a fixed rate; requests consume tokens, allowing bounded bursts.",
+    "front_uk": "Як працює Token Bucket Rate Limiter?",
+    "back_uk": "Токени поповнюються з фіксованою швидкістю; запити витрачають токени, що дозволяє обмежені сплески навантаження."
   },
   {
     "id": "gap-196",
     "section": "System design",
     "topic": "System design",
     "front": "Kafka vs RabbitMQ at a high level?",
-    "back": "Kafka is a partitioned retained log; RabbitMQ commonly uses routed queues and acknowledgments."
+    "back": "Kafka is a partitioned retained log; RabbitMQ commonly uses routed queues and acknowledgments.",
+    "front_uk": "Чим загалом відрізняються Kafka та RabbitMQ?",
+    "back_uk": "Kafka — партиціонований журнал із збереженням записів; RabbitMQ зазвичай використовує маршрутизовані черги й підтвердження."
   },
   {
     "id": "gap-197",
     "section": "System design",
     "topic": "System design",
     "front": "Why is exactly-once processing difficult?",
-    "back": "Failures can leave ambiguous outcomes; transactional integration or idempotent effects are often needed."
+    "back": "Failures can leave ambiguous outcomes; transactional integration or idempotent effects are often needed.",
+    "front_uk": "Чому складно забезпечити Exactly-once Processing?",
+    "back_uk": "Збої можуть залишати невизначений результат; часто потрібна транзакційна інтеграція або ідемпотентні ефекти."
   },
   {
     "id": "gap-198",
     "section": "System design",
     "topic": "System design",
     "front": "What comes first in system design?",
-    "back": "Clarify functional requirements, constraints, traffic and reliability goals before choosing architecture."
+    "back": "Clarify functional requirements, constraints, traffic and reliability goals before choosing architecture.",
+    "front_uk": "З чого починається System Design?",
+    "back_uk": "Уточнити функціональні вимоги, обмеження, трафік і цілі надійності перед вибором архітектури."
   },
   {
     "id": "gap-199",
     "section": "Reliability & performance",
     "topic": "Reliability & performance",
     "front": "What does p99 latency mean?",
-    "back": "99% of measured requests complete at or below that latency; the remaining 1% are slower."
+    "back": "99% of measured requests complete at or below that latency; the remaining 1% are slower.",
+    "front_uk": "Що означає p99 Latency?",
+    "back_uk": "99% виміряних запитів завершуються за цей час або швидше; решта 1% повільніші."
   },
   {
     "id": "gap-200",
     "section": "Reliability & performance",
     "topic": "Reliability & performance",
     "front": "How do profiling and tracing differ?",
-    "back": "Profiling attributes resource use to code; tracing follows operations across components and time."
+    "back": "Profiling attributes resource use to code; tracing follows operations across components and time.",
+    "front_uk": "Чим відрізняються Profiling та Tracing?",
+    "back_uk": "Profiling пов'язує споживання ресурсів із кодом; Tracing відстежує операції між компонентами та в часі."
   },
   {
     "id": "gap-201",
     "section": "Reliability & performance",
     "topic": "Reliability & performance",
     "front": "Why use connection pooling?",
-    "back": "Reuse expensive connections and bound database concurrency; oversized pools can overload dependencies."
+    "back": "Reuse expensive connections and bound database concurrency; oversized pools can overload dependencies.",
+    "front_uk": "Навіщо використовувати Connection Pooling?",
+    "back_uk": "Повторно використовувати дорогі з'єднання й обмежувати конкурентність БД; завеликий пул може перевантажити залежності."
   },
   {
     "id": "gap-202",
     "section": "Reliability & performance",
     "topic": "Reliability & performance",
     "front": "Load vs stress vs spike vs soak testing?",
-    "back": "Expected load, beyond-capacity load, sudden bursts, and sustained workload to expose long-term issues."
+    "back": "Expected load, beyond-capacity load, sudden bursts, and sustained workload to expose long-term issues.",
+    "front_uk": "Чим відрізняються Load, Stress, Spike та Soak Testing?",
+    "back_uk": "Очікуване навантаження, навантаження понад ємність, раптові сплески та тривале навантаження для виявлення довгострокових проблем."
   },
   {
     "id": "gap-203",
     "section": "Reliability & performance",
     "topic": "Reliability & performance",
     "front": "SLI vs SLO vs SLA?",
-    "back": "SLI is a measured indicator; SLO is its target; SLA is an agreement with defined consequences."
+    "back": "SLI is a measured indicator; SLO is its target; SLA is an agreement with defined consequences.",
+    "front_uk": "Чим відрізняються SLI, SLO та SLA?",
+    "back_uk": "SLI — вимірюваний показник; SLO — його цільове значення; SLA — угода з визначеними наслідками."
   },
   {
     "id": "gap-204",
     "section": "Reliability & performance",
     "topic": "Reliability & performance",
     "front": "What is graceful degradation?",
-    "back": "Preserve essential functionality when dependencies or capacity fail by reducing nonessential features."
+    "back": "Preserve essential functionality when dependencies or capacity fail by reducing nonessential features.",
+    "front_uk": "Що таке Graceful Degradation?",
+    "back_uk": "Збереження основної функціональності при збоях залежностей або нестачі ресурсів через скорочення другорядних можливостей."
   },
   {
     "id": "gap-205",
     "section": "Reliability & performance",
     "topic": "Reliability & performance",
     "front": "RPO vs RTO?",
-    "back": "Recovery Point Objective limits acceptable data loss; Recovery Time Objective limits restoration time."
+    "back": "Recovery Point Objective limits acceptable data loss; Recovery Time Objective limits restoration time.",
+    "front_uk": "Чим відрізняються RPO та RTO?",
+    "back_uk": "Recovery Point Objective обмежує допустиму втрату даних; Recovery Time Objective — час відновлення."
   },
   {
     "id": "gap-206",
     "section": "DevOps",
     "topic": "DevOps",
     "front": "What do Linux file permission bits represent?",
-    "back": "Read, write and execute permissions for owner, group and others."
+    "back": "Read, write and execute permissions for owner, group and others.",
+    "front_uk": "Що означають біти дозволів файлів Linux?",
+    "back_uk": "Дозволи на читання, запис і виконання для власника, групи та інших."
   },
   {
     "id": "gap-207",
     "section": "DevOps",
     "topic": "DevOps",
     "front": "Docker image vs container?",
-    "back": "An image is a packaged template; a container is an isolated running or stopped instance of it."
+    "back": "An image is a packaged template; a container is an isolated running or stopped instance of it.",
+    "front_uk": "Чим відрізняються Docker Image та Container?",
+    "back_uk": "Image — запакований шаблон; Container — його ізольований запущений або зупинений екземпляр."
   },
   {
     "id": "gap-208",
     "section": "DevOps",
     "topic": "DevOps",
     "front": "What is Docker Compose for?",
-    "back": "Declaring and running a multi-container application with shared networks, volumes and configuration."
+    "back": "Declaring and running a multi-container application with shared networks, volumes and configuration.",
+    "front_uk": "Для чого потрібен Docker Compose?",
+    "back_uk": "Опис і запуск багатоконтейнерного застосунку зі спільними мережами, томами та конфігурацією."
   },
   {
     "id": "gap-209",
     "section": "DevOps",
     "topic": "DevOps",
     "front": "Kubernetes Pod vs Deployment vs Service?",
-    "back": "Pod runs containers; Deployment manages replicas/rollouts; Service provides stable access to selected pods."
+    "back": "Pod runs containers; Deployment manages replicas/rollouts; Service provides stable access to selected pods.",
+    "front_uk": "Чим відрізняються Kubernetes Pod, Deployment та Service?",
+    "back_uk": "Pod запускає контейнери; Deployment керує репліками й розгортанням; Service забезпечує стабільний доступ до вибраних Pods."
   },
   {
     "id": "gap-210",
     "section": "DevOps",
     "topic": "DevOps",
     "front": "What is a CI/CD pipeline?",
-    "back": "Automated build, test and delivery/deployment stages with artifacts and quality gates."
+    "back": "Automated build, test and delivery/deployment stages with artifacts and quality gates.",
+    "front_uk": "Що таке CI/CD Pipeline?",
+    "back_uk": "Автоматизовані етапи збірки, тестування й доставки/розгортання з артефактами та перевірками якості."
   },
   {
     "id": "gap-211",
     "section": "DevOps",
     "topic": "DevOps",
     "front": "What is TLS termination at a reverse proxy?",
-    "back": "The proxy handles client TLS and forwards requests to an upstream, optionally using TLS again."
+    "back": "The proxy handles client TLS and forwards requests to an upstream, optionally using TLS again.",
+    "front_uk": "Що таке TLS Termination на Reverse Proxy?",
+    "back_uk": "Проксі обробляє клієнтське TLS-з'єднання й пересилає запити до upstream, за потреби знову через TLS."
   },
   {
     "id": "gap-212",
     "section": "DevOps",
     "topic": "DevOps",
     "front": "What is infrastructure drift?",
-    "back": "Actual infrastructure differs from its declared configuration; detect and reconcile the difference."
+    "back": "Actual infrastructure differs from its declared configuration; detect and reconcile the difference.",
+    "front_uk": "Що таке Infrastructure Drift?",
+    "back_uk": "Фактична інфраструктура відрізняється від задекларованої конфігурації; різницю слід виявити й усунути."
   },
   {
     "id": "gap-213",
     "section": "DevOps",
     "topic": "DevOps",
     "front": "IaaS vs PaaS vs SaaS?",
-    "back": "Infrastructure resources, managed application platforms, and finished hosted applications."
+    "back": "Infrastructure resources, managed application platforms, and finished hosted applications.",
+    "front_uk": "Чим відрізняються IaaS, PaaS та SaaS?",
+    "back_uk": "Інфраструктурні ресурси, керовані платформи для застосунків та готові розміщені застосунки відповідно."
   },
   {
     "id": "gap-214",
     "section": "DevOps",
     "topic": "DevOps",
     "front": "Rolling vs blue-green vs canary deployment?",
-    "back": "Replace instances incrementally, switch between environments, or expose a new version to a small traffic share."
+    "back": "Replace instances incrementally, switch between environments, or expose a new version to a small traffic share.",
+    "front_uk": "Чим відрізняються Rolling, Blue-green та Canary Deployment?",
+    "back_uk": "Поступова заміна екземплярів, перемикання між середовищами або спрямування невеликої частки трафіку до нової версії."
   },
   {
     "id": "gap-215",
     "section": "DevOps",
     "topic": "DevOps",
     "front": "Readiness vs liveness probes?",
-    "back": "Readiness controls traffic eligibility; liveness detects a condition that requires restarting a container."
+    "back": "Readiness controls traffic eligibility; liveness detects a condition that requires restarting a container.",
+    "front_uk": "Чим відрізняються Readiness та Liveness Probes?",
+    "back_uk": "Readiness визначає готовність приймати трафік; Liveness виявляє стан, що потребує перезапуску контейнера."
   },
   {
     "id": "gap-216",
     "section": "Python backend",
     "topic": "Python backend",
     "front": "WSGI vs ASGI?",
-    "back": "WSGI is a synchronous Python web interface; ASGI supports asynchronous event-driven protocols."
+    "back": "WSGI is a synchronous Python web interface; ASGI supports asynchronous event-driven protocols.",
+    "front_uk": "Чим відрізняються WSGI та ASGI?",
+    "back_uk": "WSGI — синхронний вебінтерфейс Python; ASGI підтримує асинхронні подієві протоколи."
   },
   {
     "id": "gap-217",
     "section": "Python backend",
     "topic": "Python backend",
     "front": "What is Django middleware?",
-    "back": "Components that wrap request/response processing around views for cross-cutting behavior."
+    "back": "Components that wrap request/response processing around views for cross-cutting behavior.",
+    "front_uk": "Що таке Django Middleware?",
+    "back_uk": "Компоненти, які обгортають обробку запиту й відповіді навколо views для наскрізної функціональності."
   },
   {
     "id": "gap-218",
     "section": "Python backend",
     "topic": "Python backend",
     "front": "When is a Django QuerySet evaluated?",
-    "back": "Usually lazily, when iterated, converted to a list or otherwise forced to execute a database query."
+    "back": "Usually lazily, when iterated, converted to a list or otherwise forced to execute a database query.",
+    "front_uk": "Коли обчислюється Django QuerySet?",
+    "back_uk": "Зазвичай ліниво: під час ітерації, перетворення на список або іншої дії, що примушує виконати запит до БД."
   },
   {
     "id": "gap-219",
     "section": "Python backend",
     "topic": "Python backend",
     "front": "How does FastAPI validate request data?",
-    "back": "It uses declared types and Pydantic models for parsing and validation, with explicit dependency injection."
+    "back": "It uses declared types and Pydantic models for parsing and validation, with explicit dependency injection.",
+    "front_uk": "Як FastAPI валідує дані запиту?",
+    "back_uk": "Використовує оголошені типи й Pydantic-моделі для розбору та валідації, з явним Dependency Injection."
   },
   {
     "id": "gap-220",
     "section": "Python backend",
     "topic": "Python backend",
     "front": "What is Flask's request context?",
-    "back": "Context-local access to the current request and session during handling, separate from the application context."
+    "back": "Context-local access to the current request and session during handling, separate from the application context.",
+    "front_uk": "Що таке Flask Request Context?",
+    "back_uk": "Контекстно-локальний доступ до поточного запиту й сесії під час обробки, окремий від Application Context."
   },
   {
     "id": "gap-221",
     "section": "Python backend",
     "topic": "Python backend",
     "front": "What does SQLAlchemy's Session manage?",
-    "back": "An identity map, tracked object changes, transactions and persistence through a unit of work."
+    "back": "An identity map, tracked object changes, transactions and persistence through a unit of work.",
+    "front_uk": "Чим керує SQLAlchemy Session?",
+    "back_uk": "Identity Map, відстежуваними змінами об'єктів, транзакціями та збереженням через Unit of Work."
   },
   {
     "id": "gap-222",
     "section": "Python backend",
     "topic": "Python backend",
     "front": "Why should Celery tasks be idempotent?",
-    "back": "Retries, worker failures and redelivery can cause repeated execution; repeated effects must be safe."
+    "back": "Retries, worker failures and redelivery can cause repeated execution; repeated effects must be safe.",
+    "front_uk": "Чому Celery Tasks мають бути ідемпотентними?",
+    "back_uk": "Повторні спроби, збої workers і повторна доставка можуть спричинити повторне виконання; повторні ефекти мають бути безпечними."
   },
   {
     "id": "gap-223",
     "section": "Python backend",
     "topic": "Python backend",
     "front": "Gunicorn vs Uvicorn?",
-    "back": "Gunicorn manages worker processes; Uvicorn is an ASGI server for asynchronous Python applications."
+    "back": "Gunicorn manages worker processes; Uvicorn is an ASGI server for asynchronous Python applications.",
+    "front_uk": "Чим відрізняються Gunicorn та Uvicorn?",
+    "back_uk": "Gunicorn керує робочими процесами; Uvicorn — ASGI-сервер для асинхронних Python-застосунків."
   },
   {
     "id": "gap-224",
     "section": "Python backend",
     "topic": "Python backend",
     "front": "How should Python web API tests isolate state?",
-    "back": "Use test clients, isolated databases/transactions and dependency overrides or fixtures as appropriate."
+    "back": "Use test clients, isolated databases/transactions and dependency overrides or fixtures as appropriate.",
+    "front_uk": "Як тести Python Web API мають ізолювати стан?",
+    "back_uk": "Використовувати тестові клієнти, ізольовані БД/транзакції та підміну залежностей або fixtures за потреби."
   },
   {
     "id": "gap-225",
     "section": "Python backend",
     "topic": "Python backend",
     "front": "What belongs in a production Python backend design?",
-    "back": "Clear layers, validated inputs, safe data access, bounded concurrency, observability and deployment controls."
+    "back": "Clear layers, validated inputs, safe data access, bounded concurrency, observability and deployment controls.",
+    "front_uk": "Що має входити до дизайну Production Python Backend?",
+    "back_uk": "Чіткі шари, валідовані вхідні дані, безпечний доступ до даних, обмежена конкурентність, Observability та контроль розгортання."
   }
 ]

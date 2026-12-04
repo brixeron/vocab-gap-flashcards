@@ -2,7 +2,7 @@
 
 [Open the mobile trainer](https://brixeron.github.io/vocab-gap-flashcards/)
 
-Version 0.3 includes **235 English flashcards in 23 modules**: one introductory recall card for every topic in the 225-topic learning curriculum, plus the 10 original HTTP cards translated into English. Questions and answers are independently authored summaries of general technical concepts, not personal assessment transcripts. This is a recall deck, not an exhaustive textbook or a measure of mastery.
+Version 0.4 includes **235 bilingual English–Ukrainian flashcards in 23 modules**: one introductory recall card for every topic in the 225-topic learning curriculum, plus the 10 original HTTP cards. Each question and answer shows the original English and its Ukrainian translation together. Questions and answers are independently authored summaries of general technical concepts, not personal assessment transcripts. This is a recall deck, not an exhaustive textbook or a measure of mastery.
 
 ## Features
 - Tap to reveal the answer, then mark the card known or missed.
@@ -10,7 +10,7 @@ Version 0.3 includes **235 English flashcards in 23 modules**: one introductory 
 - Due mode prioritizes previously reviewed due cards before new cards; All and Missed modes remain available.
 - Review intervals: 1, 3, 7, 14, 30, 60 and 120 days. Missed cards are immediately due.
 - Successful early practice does not accelerate the schedule.
-- The interface remains Ukrainian; all flashcard content and module names are English.
+- The interface remains Ukrainian and module names remain English. Every card side displays English first and Ukrainian underneath, with one shared review rating.
 - Installable PWA and offline review after the first successful online cache preparation.
 - Existing HTTP card IDs and the localStorage key are preserved. Reviews of the original 10 cards remain valid; new cards have stable gap-NNN IDs.
 - The selected module, ratings and theme are stored in the browser. No backend, analytics, personal data or cross-device synchronization.
@@ -25,7 +25,7 @@ On Android Chrome use the Install button or browser menu; on iOS Safari use Shar
 - index.html — interface
 - style.css — responsive styling
 - app.js — review, module selection and storage
-- cards.json — English deck with stable IDs
+- cards.json — bilingual deck with stable IDs; front/back contain English, front_uk/back_uk contain Ukrainian
 - manifest.webmanifest — installation metadata
 - sw.js — versioned app-shell cache
 - icons/ — application icons

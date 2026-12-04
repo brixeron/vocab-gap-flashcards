@@ -64,7 +64,9 @@ function render(){
   const c=queue[index];$("message").hidden=true;$("study").hidden=false;
   $("position").textContent=(index+1)+" / "+queue.length;$("topic").textContent=c.topic;
   $("progress").max=queue.length;$("progress").value=index;
-  $("side").textContent=revealed?"ВІДПОВІДЬ":"ЗАПИТАННЯ";$("card-text").textContent=revealed?c.back:c.front;
+  $("side").textContent=revealed?"ВІДПОВІДЬ / ANSWER":"ЗАПИТАННЯ / QUESTION";
+  $("card-en").textContent=revealed?c.back:c.front;
+  $("card-uk").textContent=revealed?c.back_uk:c.front_uk;
   $("card").setAttribute("aria-pressed",String(revealed));$("card").setAttribute("aria-label",revealed?"Показати запитання":"Показати відповідь");
   $("miss").disabled=!revealed;$("know").disabled=!revealed;
 }
@@ -92,9 +94,9 @@ $("card").addEventListener("click",()=>{revealed=!revealed;render();});
 $("know").addEventListener("click",()=>rate(true));$("miss").addEventListener("click",()=>rate(false));
 async function init(){
   try{
-    const response=await fetch("./cards.json?v=3");if(!response.ok)throw Error("HTTP "+response.status);
+    const response=await fetch("./cards.json?v=4");if(!response.ok)throw Error("HTTP "+response.status);
     const data=await response.json();
-    if(!Array.isArray(data)||!data.length||data.some(c=>!c||!["id","section","topic","front","back"].every(k=>typeof c[k]==="string"&&c[k]))||new Set(data.map(c=>c.id)).size!==data.length)throw Error("Invalid deck");
+    if(!Array.isArray(data)||!data.length||data.some(c=>!c||!["id","section","topic","front","back","front_uk","back_uk"].every(k=>typeof c[k]==="string"&&c[k]))||new Set(data.map(c=>c.id)).size!==data.length)throw Error("Invalid deck");
     cards=data;populateSections();ready=true;start("due");
   }catch{message("Не вдалося завантажити картки","Перевір підключення до інтернету та повтори спробу.","Спробувати ще раз",init);}
 }
