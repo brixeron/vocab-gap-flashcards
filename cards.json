@@ -2410,5 +2410,50 @@
     "back": "Deny access unless an applicable policy explicitly permits it.",
     "front_uk": "Що означає deny by default в авторизації?",
     "back_uk": "Забороняти доступ, якщо застосовна політика явно його не дозволяє."
+  },
+  {
+    "id": "auth-014",
+    "section": "Authentication & authorization",
+    "topic": "Session security and CSRF",
+    "front": "What enables classical CSRF?",
+    "back": "A browser automatically attaches valid credentials to an unwanted request, and the server accepts the action without effective CSRF protection.",
+    "front_uk": "Що уможливлює класичну CSRF-атаку?",
+    "back_uk": "Браузер автоматично додає чинні credentials до небажаного запиту, а сервер дозволяє операцію без ефективного CSRF-захисту."
+  },
+  {
+    "id": "auth-015",
+    "section": "Authentication & authorization",
+    "topic": "Session security and CSRF",
+    "front": "Why does HttpOnly not prevent CSRF?",
+    "back": "It prevents JavaScript from reading the cookie through cookie APIs, but does not prevent the browser from sending it with eligible requests.",
+    "front_uk": "Чому HttpOnly не запобігає CSRF?",
+    "back_uk": "Він забороняє JavaScript читати cookie через cookie API, але не забороняє браузеру надсилати її з відповідними запитами."
+  },
+  {
+    "id": "auth-016",
+    "section": "Authentication & authorization",
+    "topic": "Session security and CSRF",
+    "front": "What does SameSite=Lax permit during cross-site navigation?",
+    "back": "It allows cookies on top-level cross-site navigation with safe HTTP methods, so state-changing GET endpoints remain dangerous.",
+    "front_uk": "Що дозволяє SameSite=Lax під час cross-site navigation?",
+    "back_uk": "Він дозволяє надсилати cookie під час міжсайтової навігації верхнього рівня з safe HTTP-методами, тому GET endpoints, які змінюють стан, залишаються небезпечними."
+  },
+  {
+    "id": "auth-017",
+    "section": "Authentication & authorization",
+    "topic": "Session security and CSRF",
+    "front": "How does a synchronizer CSRF token protect state-changing requests?",
+    "back": "The client explicitly submits an unpredictable session-bound token; the server verifies it before allowing the operation.",
+    "front_uk": "Як synchronizer CSRF token захищає запити, що змінюють стан?",
+    "back_uk": "Клієнт явно передає непередбачуваний токен, пов'язаний із сесією; сервер перевіряє його перед виконанням операції."
+  },
+  {
+    "id": "auth-018",
+    "section": "Authentication & authorization",
+    "topic": "Session security and CSRF",
+    "front": "Why must logout invalidate a server-side session?",
+    "back": "Removing the browser cookie alone does not invalidate copies of its session identifier; the server must reject the old identifier.",
+    "front_uk": "Чому logout має відкликати серверну сесію?",
+    "back_uk": "Саме видалення cookie з браузера не робить недійсними копії ідентифікатора сесії; сервер має відхиляти старий ідентифікатор."
   }
 ]
