@@ -2455,5 +2455,50 @@
     "back": "Removing the browser cookie alone does not invalidate copies of its session identifier; the server must reject the old identifier.",
     "front_uk": "Чому logout має відкликати серверну сесію?",
     "back_uk": "Саме видалення cookie з браузера не робить недійсними копії ідентифікатора сесії; сервер має відхиляти старий ідентифікатор."
+  },
+  {
+    "id": "auth-019",
+    "section": "Authentication & authorization",
+    "topic": "OAuth 2.0 and OIDC",
+    "front": "Who consumes an access token versus an OIDC ID token?",
+    "back": "The resource server consumes the access token to authorize API access; the OIDC client validates the ID token to establish the authenticated user's identity.",
+    "front_uk": "Хто використовує Access Token, а хто — OIDC ID Token?",
+    "back_uk": "Resource Server приймає Access Token для авторизації доступу до API; OIDC client перевіряє ID Token для встановлення ідентичності автентифікованого користувача."
+  },
+  {
+    "id": "auth-020",
+    "section": "Authentication & authorization",
+    "topic": "OAuth 2.0 and OIDC",
+    "front": "What is a refresh token used for?",
+    "back": "The client presents it to the authorization server's token endpoint to obtain a new access token while the grant remains valid; it is not an API credential.",
+    "front_uk": "Для чого потрібен Refresh Token?",
+    "back_uk": "Client передає його до token endpoint сервера авторизації для отримання нового Access Token, доки дозвіл чинний; це не credential для викликів API."
+  },
+  {
+    "id": "auth-021",
+    "section": "Authentication & authorization",
+    "topic": "OAuth 2.0 and OIDC",
+    "front": "What is an OAuth authorization code?",
+    "back": "A short-lived, single-use credential exchanged at the token endpoint for tokens; it is not itself an access token.",
+    "front_uk": "Що таке OAuth Authorization Code?",
+    "back_uk": "Короткоживучий одноразовий credential, який обмінюють на токени через token endpoint; сам він не є Access Token."
+  },
+  {
+    "id": "auth-022",
+    "section": "Authentication & authorization",
+    "topic": "OAuth 2.0 and OIDC",
+    "front": "How does PKCE protect the authorization code exchange?",
+    "back": "The client sends a challenge derived from a random verifier at authorization time and supplies the verifier at token exchange. The server checks the match, making a stolen code alone insufficient.",
+    "front_uk": "Як PKCE захищає обмін Authorization Code?",
+    "back_uk": "Client передає challenge, отриманий із випадкового verifier, на початку авторизації, а verifier — під час обміну на токени. Сервер перевіряє відповідність; одного викраденого code недостатньо."
+  },
+  {
+    "id": "auth-023",
+    "section": "Authentication & authorization",
+    "topic": "OAuth 2.0 and OIDC",
+    "front": "What does an OAuth scope represent?",
+    "back": "An authorized extent of access, such as read permission for a class of resources. It does not replace authorization for a specific resource instance.",
+    "front_uk": "Що означає OAuth scope?",
+    "back_uk": "Дозволений обсяг доступу, наприклад право читання певного класу ресурсів. Він не замінює авторизацію для конкретного екземпляра ресурсу."
   }
 ]
