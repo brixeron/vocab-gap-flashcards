@@ -2500,5 +2500,14 @@
     "back": "An authorized extent of access, such as read permission for a class of resources. It does not replace authorization for a specific resource instance.",
     "front_uk": "Що означає OAuth scope?",
     "back_uk": "Дозволений обсяг доступу, наприклад право читання певного класу ресурсів. Він не замінює авторизацію для конкретного екземпляра ресурсу."
+  },
+  {
+    "id": "auth-024",
+    "section": "Authentication & authorization",
+    "topic": "OAuth 2.0 and OIDC",
+    "front": "How is an OAuth refresh grant sent to the token endpoint?",
+    "back": "Send an HTTPS POST with an application/x-www-form-urlencoded body containing grant_type=refresh_token and refresh_token. A new authorization code or PKCE exchange is not required.",
+    "front_uk": "Як надіслати OAuth refresh grant до token endpoint?",
+    "back_uk": "Надіслати HTTPS POST із тілом application/x-www-form-urlencoded, яке містить grant_type=refresh_token та refresh_token. Новий Authorization Code або PKCE exchange не потрібен."
   }
 ]
