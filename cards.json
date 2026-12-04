@@ -2374,5 +2374,41 @@
     "back": "Not by itself. Typical HTTPS authenticates the server and protects transport; user authentication is separate.",
     "front_uk": "Чи автентифікує HTTPS користувача застосунку?",
     "back_uk": "Не сам по собі. Типовий HTTPS автентифікує сервер і захищає транспорт; автентифікація користувача виконується окремо."
+  },
+  {
+    "id": "auth-010",
+    "section": "Authentication & authorization",
+    "topic": "Authorization",
+    "front": "What is a principal in access control?",
+    "back": "A user, service or other subject on whose behalf an operation is performed.",
+    "front_uk": "Що таке principal у контролі доступу?",
+    "back_uk": "Користувач, сервіс або інший суб'єкт, від імені якого виконується операція."
+  },
+  {
+    "id": "auth-011",
+    "section": "Authentication & authorization",
+    "topic": "Authorization",
+    "front": "How does RBAC differ from object-level authorization?",
+    "back": "RBAC grants permissions through roles; object-level authorization checks access to a specific resource instance. They can be combined.",
+    "front_uk": "Чим RBAC відрізняється від object-level authorization?",
+    "back_uk": "RBAC надає дозволи через ролі; object-level authorization перевіряє доступ до конкретного екземпляра ресурсу. Їх можна поєднувати."
+  },
+  {
+    "id": "auth-012",
+    "section": "Authentication & authorization",
+    "topic": "Authorization",
+    "front": "What is attribute-based access control (ABAC)?",
+    "back": "Policies evaluate attributes of the subject, resource, action or environment to decide access.",
+    "front_uk": "Що таке Attribute-Based Access Control (ABAC)?",
+    "back_uk": "Політики оцінюють атрибути суб'єкта, ресурсу, дії або середовища для прийняття рішення про доступ."
+  },
+  {
+    "id": "auth-013",
+    "section": "Authentication & authorization",
+    "topic": "Authorization",
+    "front": "What does deny by default mean in authorization?",
+    "back": "Deny access unless an applicable policy explicitly permits it.",
+    "front_uk": "Що означає deny by default в авторизації?",
+    "back_uk": "Забороняти доступ, якщо застосовна політика явно його не дозволяє."
   }
 ]
