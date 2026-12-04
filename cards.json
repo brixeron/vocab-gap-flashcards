@@ -2212,5 +2212,23 @@
     "back": "No. Multiplexing interleaves logical streams on a shared channel; server-side concurrency and CPU parallelism are separate.",
     "front_uk": "Чи потребує multiplexing паралельного виконання запитів?",
     "back_uk": "Ні. Multiplexing чергує дані логічних потоків у спільному каналі; concurrency на сервері та CPU parallelism — окремі поняття."
+  },
+  {
+    "id": "http-022",
+    "section": "HTTP",
+    "topic": "HTTP versions",
+    "front": "What is in the HTTP/2 frame header?",
+    "back": "A 9-byte header: payload length, type, flags, a reserved bit and a 31-bit stream identifier.",
+    "front_uk": "З чого складається заголовок HTTP/2 frame?",
+    "back_uk": "9 байтів: довжина payload, тип, прапорці, зарезервований біт і 31-бітовий ідентифікатор потоку."
+  },
+  {
+    "id": "http-023",
+    "section": "HTTP",
+    "topic": "HTTP versions",
+    "front": "What does HTTP/2 stream identifier zero represent?",
+    "back": "Connection-level control, not an ordinary request/response stream.",
+    "front_uk": "Що означає ідентифікатор потоку 0 у HTTP/2?",
+    "back_uk": "Керування з'єднанням загалом, а не звичайний потік запиту й відповіді."
   }
 ]
