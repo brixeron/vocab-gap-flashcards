@@ -2,61 +2,1646 @@
   {
     "id": "http-001",
     "topic": "HTTP methods",
-    "front": "Чим HEAD відрізняється від GET?",
-    "back": "HEAD повертає відповідний статус і метадані, але без тіла відповіді."
+    "front": "How does HEAD differ from GET?",
+    "back": "HEAD returns the corresponding status and headers without response content; some headers may be omitted.",
+    "section": "HTTP"
   },
   {
     "id": "http-002",
     "topic": "HTTP methods",
-    "front": "Що означає ідемпотентність PUT?",
-    "back": "Повторення однакового запиту має той самий передбачений ефект, що й один запит."
+    "front": "What makes PUT idempotent?",
+    "back": "Repeating the same request has the same intended effect as sending it once.",
+    "section": "HTTP"
   },
   {
     "id": "http-003",
     "topic": "HTTP headers",
-    "front": "Content-Type vs Accept — у чому різниця?",
-    "back": "Content-Type описує фактичний формат вмісту. Accept задає бажані формати відповіді."
+    "front": "Content-Type vs Accept?",
+    "back": "Content-Type describes the actual content format; Accept expresses preferred response media types.",
+    "section": "HTTP"
   },
   {
     "id": "http-004",
     "topic": "HTTP status codes",
     "front": "406 Not Acceptable vs 415 Unsupported Media Type?",
-    "back": "406 — немає прийнятного представлення відповіді й сервер відмовляє. 415 — не підтримується формат або кодування вмісту запиту."
+    "back": "406 rejects unacceptable response formats; 415 rejects unsupported request content formats or encodings.",
+    "section": "HTTP"
   },
   {
     "id": "http-005",
     "topic": "HTTP caching",
-    "front": "Навіщо потрібен Vary: Accept?",
-    "back": "Щоб кеш ураховував Accept при виборі збереженого представлення ресурсу."
+    "front": "Why use Vary: Accept?",
+    "back": "It tells caches to consider Accept when selecting a stored response variant.",
+    "section": "HTTP"
   },
   {
     "id": "http-006",
     "topic": "HTTP caching",
-    "front": "Що дозволяє Cache-Control: max-age=60?",
-    "back": "За звичайних умов використовувати відповідь, поки її вік менший за 60 секунд, без мережевої перевірки."
+    "front": "What does Cache-Control: max-age=60 mean?",
+    "back": "A response is fresh while its calculated age is below 60 seconds, allowing reuse under normal cache rules.",
+    "section": "HTTP"
   },
   {
     "id": "http-007",
     "topic": "HTTP caching",
-    "front": "Чим no-cache відрізняється від no-store?",
-    "back": "no-cache дозволяє зберігати, але вимагає перевірки перед повторним використанням. no-store забороняє зберігати."
+    "front": "no-cache vs no-store?",
+    "back": "no-cache requires validation before reuse; no-store prohibits storage of the response.",
+    "section": "HTTP"
   },
   {
     "id": "http-008",
     "topic": "Conditional requests",
-    "front": "Що таке ETag?",
-    "back": "Непрозорий валідатор представлення ресурсу, який допомагає перевірити його актуальність."
+    "front": "What is an ETag?",
+    "back": "An opaque validator identifying a representation version for conditional requests.",
+    "section": "HTTP"
   },
   {
     "id": "http-009",
     "topic": "Conditional requests",
-    "front": "Що повертає умовний GET з If-None-Match при збігу ETag?",
-    "back": "304 Not Modified — без тіла відповіді; можна використати збережене представлення."
+    "front": "Matching If-None-Match on an otherwise successful GET: result?",
+    "back": "304 Not Modified, without response content; reuse the cached representation.",
+    "section": "HTTP"
   },
   {
     "id": "http-010",
     "topic": "Conditional requests",
-    "front": "Яка передумова захищає від конкурентного перезапису?",
-    "back": "If-Match із сильним ETag. За невідповідності сервер зазвичай повертає 412 Precondition Failed."
+    "front": "Which HTTP precondition prevents overwriting a newer version?",
+    "back": "If-Match with a strong ETag; a failed precondition normally returns 412 Precondition Failed.",
+    "section": "HTTP"
+  },
+  {
+    "id": "gap-001",
+    "section": "OOP",
+    "topic": "OOP",
+    "front": "When is inheritance appropriate?",
+    "back": "When a subtype satisfies the base type's behavioral contract (is-a), not merely to reuse code."
+  },
+  {
+    "id": "gap-002",
+    "section": "OOP",
+    "topic": "OOP",
+    "front": "What is an association in OOP?",
+    "back": "A relationship between objects without implying ownership or shared lifetimes."
+  },
+  {
+    "id": "gap-003",
+    "section": "OOP",
+    "topic": "OOP",
+    "front": "What distinguishes aggregation from composition?",
+    "back": "Aggregated parts can exist independently of the whole; composition implies stronger ownership."
+  },
+  {
+    "id": "gap-004",
+    "section": "OOP",
+    "topic": "OOP",
+    "front": "What is composition in OOP?",
+    "back": "An object owns components and builds behavior from them; their lifecycle is tied to the whole."
+  },
+  {
+    "id": "gap-005",
+    "section": "SOLID",
+    "topic": "SOLID",
+    "front": "What does SRP actually require?",
+    "back": "A module should have one reason to change, aligned with one actor or responsibility."
+  },
+  {
+    "id": "gap-006",
+    "section": "SOLID",
+    "topic": "SOLID",
+    "front": "What does the Open/Closed Principle encourage?",
+    "back": "Extend behavior through stable abstractions without repeatedly modifying existing policy."
+  },
+  {
+    "id": "gap-007",
+    "section": "SOLID",
+    "topic": "SOLID",
+    "front": "What violates Liskov substitution?",
+    "back": "A subtype breaks its base type's guarantees, such as strengthening preconditions."
+  },
+  {
+    "id": "gap-008",
+    "section": "SOLID",
+    "topic": "SOLID",
+    "front": "What does Interface Segregation prevent?",
+    "back": "Clients depending on operations they do not need; prefer focused interfaces."
+  },
+  {
+    "id": "gap-009",
+    "section": "SOLID",
+    "topic": "SOLID",
+    "front": "What is Dependency Inversion?",
+    "back": "High-level policy and low-level details depend on abstractions; details implement those abstractions."
+  },
+  {
+    "id": "gap-010",
+    "section": "Transactions & databases",
+    "topic": "Transactions & databases",
+    "front": "COMMIT vs ROLLBACK?",
+    "back": "COMMIT makes transaction changes permanent under database guarantees; ROLLBACK discards uncommitted changes."
+  },
+  {
+    "id": "gap-011",
+    "section": "Transactions & databases",
+    "topic": "Transactions & databases",
+    "front": "What does ACID atomicity guarantee?",
+    "back": "All operations in a transaction succeed together or none take effect."
+  },
+  {
+    "id": "gap-012",
+    "section": "Transactions & databases",
+    "topic": "Transactions & databases",
+    "front": "What does ACID consistency mean?",
+    "back": "A correct transaction preserves defined database invariants and integrity constraints."
+  },
+  {
+    "id": "gap-013",
+    "section": "Transactions & databases",
+    "topic": "Transactions & databases",
+    "front": "What does transaction isolation control?",
+    "back": "How concurrent transactions observe and interfere with each other's operations."
+  },
+  {
+    "id": "gap-014",
+    "section": "Transactions & databases",
+    "topic": "Transactions & databases",
+    "front": "What does ACID durability guarantee?",
+    "back": "Committed changes survive failures within the database's configured durability guarantees."
+  },
+  {
+    "id": "gap-015",
+    "section": "Transactions & databases",
+    "topic": "Transactions & databases",
+    "front": "What is a lost update?",
+    "back": "One concurrent write overwrites another because both used stale state."
+  },
+  {
+    "id": "gap-016",
+    "section": "Transactions & databases",
+    "topic": "Transactions & databases",
+    "front": "What is a dirty read?",
+    "back": "Reading changes made by another transaction that has not committed."
+  },
+  {
+    "id": "gap-017",
+    "section": "Transactions & databases",
+    "topic": "Transactions & databases",
+    "front": "What is a non-repeatable read?",
+    "back": "Reading the same row twice yields different committed values within one transaction."
+  },
+  {
+    "id": "gap-018",
+    "section": "Transactions & databases",
+    "topic": "Transactions & databases",
+    "front": "What is a phantom read?",
+    "back": "Repeating a predicate query returns a different set of matching rows due to concurrent changes."
+  },
+  {
+    "id": "gap-019",
+    "section": "Transactions & databases",
+    "topic": "Transactions & databases",
+    "front": "What can READ UNCOMMITTED permit?",
+    "back": "Dirty reads; actual guarantees vary by database engine."
+  },
+  {
+    "id": "gap-020",
+    "section": "Transactions & databases",
+    "topic": "Transactions & databases",
+    "front": "What does READ COMMITTED prevent?",
+    "back": "Dirty reads, but it may allow non-repeatable reads and phantoms."
+  },
+  {
+    "id": "gap-021",
+    "section": "Transactions & databases",
+    "topic": "Transactions & databases",
+    "front": "What does REPEATABLE READ guarantee?",
+    "back": "Repeated reads of the same data remain consistent; phantom behavior depends on implementation."
+  },
+  {
+    "id": "gap-022",
+    "section": "Transactions & databases",
+    "topic": "Transactions & databases",
+    "front": "What does SERIALIZABLE isolation guarantee?",
+    "back": "Committed results are equivalent to some serial transaction order; conflicts may require retries."
+  },
+  {
+    "id": "gap-023",
+    "section": "Transactions & databases",
+    "topic": "Transactions & databases",
+    "front": "How does MVCC support concurrent reads?",
+    "back": "It retains multiple row versions and selects visible versions according to a snapshot."
+  },
+  {
+    "id": "gap-024",
+    "section": "Transactions & databases",
+    "topic": "Transactions & databases",
+    "front": "What causes a database deadlock?",
+    "back": "Transactions wait cyclically for each other's locks; the database typically aborts a victim."
+  },
+  {
+    "id": "gap-025",
+    "section": "Transactions & databases",
+    "topic": "Transactions & databases",
+    "front": "Why do indexes have a cost?",
+    "back": "Faster selected reads require additional storage and maintenance on writes."
+  },
+  {
+    "id": "gap-026",
+    "section": "Transactions & databases",
+    "topic": "Transactions & databases",
+    "front": "How does optimistic locking prevent lost updates?",
+    "back": "Update only if the expected version still matches; detect zero affected rows and resolve the conflict."
+  },
+  {
+    "id": "gap-027",
+    "section": "REST",
+    "topic": "REST",
+    "front": "What are REST's architectural constraints?",
+    "back": "Client-server, stateless, cacheable, uniform interface, layered system; optional code on demand."
+  },
+  {
+    "id": "gap-028",
+    "section": "REST",
+    "topic": "REST",
+    "front": "Why separate REST clients and servers?",
+    "back": "Separation of concerns lets UI and data/services evolve independently through a stable contract."
+  },
+  {
+    "id": "gap-029",
+    "section": "REST",
+    "topic": "REST",
+    "front": "What does stateless REST require?",
+    "back": "Each request contains the context needed to process it without relying on stored client session context."
+  },
+  {
+    "id": "gap-030",
+    "section": "REST",
+    "topic": "REST",
+    "front": "Why is cacheability a REST constraint?",
+    "back": "Responses identify whether reuse is allowed, reducing latency and server load."
+  },
+  {
+    "id": "gap-031",
+    "section": "REST",
+    "topic": "REST",
+    "front": "What are the four REST uniform interface constraints?",
+    "back": "Resource identification, manipulation via representations, self-descriptive messages, hypermedia-driven state."
+  },
+  {
+    "id": "gap-032",
+    "section": "REST",
+    "topic": "REST",
+    "front": "What is REST's layered system constraint?",
+    "back": "A client need not know whether it communicates with the origin server or an intermediary."
+  },
+  {
+    "id": "gap-033",
+    "section": "REST",
+    "topic": "REST",
+    "front": "What is REST code on demand?",
+    "back": "An optional constraint allowing servers to extend client functionality with downloaded executable code."
+  },
+  {
+    "id": "gap-034",
+    "section": "HTTP",
+    "topic": "HTTP",
+    "front": "What is the basic HTTP request/response model?",
+    "back": "A client sends a method, target, headers and optional content; a server responds with status and headers, optionally content."
+  },
+  {
+    "id": "gap-035",
+    "section": "HTTP",
+    "topic": "HTTP",
+    "front": "Why choose HEAD instead of GET for metadata?",
+    "back": "To obtain response metadata without downloading representation content."
+  },
+  {
+    "id": "gap-036",
+    "section": "HTTP",
+    "topic": "HTTP",
+    "front": "How do POST and PUT differ in intent?",
+    "back": "POST asks the target to process content; PUT requests creation or replacement of state at a known target URI."
+  },
+  {
+    "id": "gap-037",
+    "section": "HTTP",
+    "topic": "HTTP",
+    "front": "Is PATCH inherently idempotent?",
+    "back": "No. A patch that sets a value may be idempotent; one that increments it may not be."
+  },
+  {
+    "id": "gap-038",
+    "section": "HTTP",
+    "topic": "HTTP",
+    "front": "What do DELETE and OPTIONS request?",
+    "back": "DELETE removes the target URI's association with its current functionality; OPTIONS asks about communication options."
+  },
+  {
+    "id": "gap-039",
+    "section": "HTTP",
+    "topic": "HTTP",
+    "front": "Safe vs idempotent HTTP methods?",
+    "back": "Safe means read-only intent; idempotent means repeated identical requests have the same intended effect."
+  },
+  {
+    "id": "gap-040",
+    "section": "HTTP",
+    "topic": "HTTP",
+    "front": "What do the five HTTP status classes mean?",
+    "back": "1xx informational, 2xx success, 3xx redirection, 4xx client error, 5xx server error."
+  },
+  {
+    "id": "gap-041",
+    "section": "HTTP",
+    "topic": "HTTP",
+    "front": "How do HTTP cookies work?",
+    "back": "Set-Cookie stores a cookie in the client; Cookie sends matching stored values on later requests."
+  },
+  {
+    "id": "gap-042",
+    "section": "HTTP",
+    "topic": "HTTP",
+    "front": "How does a server-side session typically work?",
+    "back": "A client sends a session identifier; the server retrieves the associated session state from storage."
+  },
+  {
+    "id": "gap-043",
+    "section": "HTTP",
+    "topic": "HTTP",
+    "front": "What is HTTP content negotiation?",
+    "back": "Selecting a representation using preferences such as Accept, Accept-Language and Accept-Encoding."
+  },
+  {
+    "id": "gap-044",
+    "section": "HTTP",
+    "topic": "HTTP",
+    "front": "Freshness vs revalidation in HTTP caching?",
+    "back": "Freshness allows reuse without validation; revalidation checks whether stored content is still valid."
+  },
+  {
+    "id": "gap-045",
+    "section": "HTTP",
+    "topic": "HTTP",
+    "front": "How do HTTP/1.1, HTTP/2 and HTTP/3 differ?",
+    "back": "HTTP/1.1 uses textual framing over TCP; HTTP/2 multiplexes streams over TCP; HTTP/3 uses QUIC."
+  },
+  {
+    "id": "gap-046",
+    "section": "Authentication & authorization",
+    "topic": "Authentication & authorization",
+    "front": "What is authentication?",
+    "back": "Establishing the identity of a user, service or other principal."
+  },
+  {
+    "id": "gap-047",
+    "section": "Authentication & authorization",
+    "topic": "Authentication & authorization",
+    "front": "What is authorization?",
+    "back": "Deciding whether a principal may perform an action on a resource."
+  },
+  {
+    "id": "gap-048",
+    "section": "Authentication & authorization",
+    "topic": "Authentication & authorization",
+    "front": "Why rotate session IDs after login?",
+    "back": "To prevent session fixation; CSRF defenses separately protect against forged browser requests."
+  },
+  {
+    "id": "gap-049",
+    "section": "Authentication & authorization",
+    "topic": "Authentication & authorization",
+    "front": "OAuth 2.0 vs OpenID Connect?",
+    "back": "OAuth delegates access; OIDC adds an identity layer and ID tokens for authentication."
+  },
+  {
+    "id": "gap-050",
+    "section": "Authentication & authorization",
+    "topic": "Authentication & authorization",
+    "front": "What must a JWT consumer validate?",
+    "back": "Signature, allowed algorithm, issuer, audience, expiration and other relevant claims."
+  },
+  {
+    "id": "gap-051",
+    "section": "Authentication & authorization",
+    "topic": "Authentication & authorization",
+    "front": "What is Broken Object Level Authorization (BOLA)?",
+    "back": "An API permits access to an object without checking the caller's permission for that specific object."
+  },
+  {
+    "id": "gap-052",
+    "section": "API design",
+    "topic": "API design",
+    "front": "How do URI, URL and URN relate?",
+    "back": "URI identifies a resource; URLs identify via access/location mechanisms; URNs use the urn scheme."
+  },
+  {
+    "id": "gap-053",
+    "section": "API design",
+    "topic": "API design",
+    "front": "How does CRUD map to HTTP methods?",
+    "back": "Commonly POST creates, GET reads, PUT/PATCH update, DELETE removes; method semantics govern exceptions."
+  },
+  {
+    "id": "gap-054",
+    "section": "API design",
+    "topic": "API design",
+    "front": "How do you send a JSON POST with curl?",
+    "back": "curl -H 'Content-Type: application/json' -d '{\"x\":1}' https://example.com/items"
+  },
+  {
+    "id": "gap-055",
+    "section": "API design",
+    "topic": "API design",
+    "front": "JSON syntax validation vs schema validation?",
+    "back": "Syntax checks valid JSON; schema and business validation check required fields, types and constraints."
+  },
+  {
+    "id": "gap-056",
+    "section": "API design",
+    "topic": "API design",
+    "front": "What should an API error contract expose?",
+    "back": "Stable machine-readable error details and useful context without leaking secrets or internal traces."
+  },
+  {
+    "id": "gap-057",
+    "section": "API design",
+    "topic": "API design",
+    "front": "What makes an API change backward incompatible?",
+    "back": "Existing valid clients can no longer operate correctly due to changed contract or semantics."
+  },
+  {
+    "id": "gap-058",
+    "section": "API design",
+    "topic": "API design",
+    "front": "Offset vs cursor pagination?",
+    "back": "Offset skips rows; cursor resumes from a stable ordering key, often improving deep-page performance."
+  },
+  {
+    "id": "gap-059",
+    "section": "API design",
+    "topic": "API design",
+    "front": "How does an idempotency key protect POST retries?",
+    "back": "A server associates a key with a logical operation and deduplicates matching retries."
+  },
+  {
+    "id": "gap-060",
+    "section": "API design",
+    "topic": "API design",
+    "front": "What do OpenAPI and contract tests provide?",
+    "back": "A machine-readable API contract and checks that provider/consumer behavior matches expectations."
+  },
+  {
+    "id": "gap-061",
+    "section": "Microservices",
+    "topic": "Microservices",
+    "front": "What is the main trade-off of microservices?",
+    "back": "Independent deployment and scaling in exchange for distributed failure, data and operational complexity."
+  },
+  {
+    "id": "gap-062",
+    "section": "Microservices",
+    "topic": "Microservices",
+    "front": "What is service discovery?",
+    "back": "Finding current network addresses of service instances dynamically rather than hardcoding them."
+  },
+  {
+    "id": "gap-063",
+    "section": "Microservices",
+    "topic": "Microservices",
+    "front": "Client-side vs server-side service discovery?",
+    "back": "The client selects an instance itself, or a router/proxy selects one on its behalf."
+  },
+  {
+    "id": "gap-064",
+    "section": "Microservices",
+    "topic": "Microservices",
+    "front": "What distinguishes an API gateway from a BFF?",
+    "back": "A gateway handles shared edge concerns; a Backend for Frontend tailors APIs to a specific client."
+  },
+  {
+    "id": "gap-065",
+    "section": "Microservices",
+    "topic": "Microservices",
+    "front": "How do timeouts, retries and circuit breakers complement each other?",
+    "back": "Timeouts bound waiting; backoff retries transient failures; breakers stop calls to unhealthy dependencies."
+  },
+  {
+    "id": "gap-066",
+    "section": "Microservices",
+    "topic": "Microservices",
+    "front": "Why use asynchronous messaging?",
+    "back": "It decouples producer and consumer timing but introduces delivery, ordering and duplication concerns."
+  },
+  {
+    "id": "gap-067",
+    "section": "Microservices",
+    "topic": "Microservices",
+    "front": "Saga vs transactional outbox?",
+    "back": "A saga coordinates steps and compensations; an outbox atomically stores events with local business changes."
+  },
+  {
+    "id": "gap-068",
+    "section": "Microservices",
+    "topic": "Microservices",
+    "front": "What does distributed tracing reveal?",
+    "back": "A request's path, timing and causal relationships across service boundaries through correlated spans."
+  },
+  {
+    "id": "gap-069",
+    "section": "Distributed systems",
+    "topic": "Distributed systems",
+    "front": "What does the CAP theorem constrain?",
+    "back": "During a network partition, a distributed system cannot guarantee both linearizability and availability."
+  },
+  {
+    "id": "gap-070",
+    "section": "Distributed systems",
+    "topic": "Distributed systems",
+    "front": "What is a network partition?",
+    "back": "Groups of nodes cannot reliably communicate, although individual nodes may continue running."
+  },
+  {
+    "id": "gap-071",
+    "section": "Distributed systems",
+    "topic": "Distributed systems",
+    "front": "Linearizability vs eventual consistency?",
+    "back": "Linearizability respects real-time operation order; eventual consistency allows replicas to converge later."
+  },
+  {
+    "id": "gap-072",
+    "section": "Distributed systems",
+    "topic": "Distributed systems",
+    "front": "Why use read and write quorums?",
+    "back": "Overlapping replica sets can support consistency, depending on the protocol and failure handling."
+  },
+  {
+    "id": "gap-073",
+    "section": "Distributed systems",
+    "topic": "Distributed systems",
+    "front": "What does PACELC add to CAP?",
+    "back": "During partitions, availability vs consistency; otherwise, latency vs consistency."
+  },
+  {
+    "id": "gap-074",
+    "section": "Distributed systems",
+    "topic": "Distributed systems",
+    "front": "Why does a timeout not prove an operation failed?",
+    "back": "The server may have completed the action while its response was lost; safe retry needs deduplication."
+  },
+  {
+    "id": "gap-075",
+    "section": "Networking",
+    "topic": "Networking",
+    "front": "What are the seven OSI layers?",
+    "back": "Physical, Data Link, Network, Transport, Session, Presentation, Application."
+  },
+  {
+    "id": "gap-076",
+    "section": "Networking",
+    "topic": "Networking",
+    "front": "What are the four common TCP/IP layers?",
+    "back": "Link, Internet, Transport, Application; they group functions differently from OSI."
+  },
+  {
+    "id": "gap-077",
+    "section": "Networking",
+    "topic": "Networking",
+    "front": "What does TCP provide?",
+    "back": "A reliable, ordered byte stream with flow control and congestion control."
+  },
+  {
+    "id": "gap-078",
+    "section": "Networking",
+    "topic": "Networking",
+    "front": "What does UDP provide?",
+    "back": "Datagrams without built-in guarantees of delivery, ordering or duplicate suppression."
+  },
+  {
+    "id": "gap-079",
+    "section": "Networking",
+    "topic": "Networking",
+    "front": "How does IP routing work?",
+    "back": "Routers forward packets toward destinations using routing tables and best-effort delivery."
+  },
+  {
+    "id": "gap-080",
+    "section": "Networking",
+    "topic": "Networking",
+    "front": "Which layer contains HTTP, DNS, SMTP and FTP?",
+    "back": "The application layer; these protocols use different underlying transports."
+  },
+  {
+    "id": "gap-081",
+    "section": "Networking",
+    "topic": "Networking",
+    "front": "What does DNS TTL control?",
+    "back": "How long a cached DNS record may be reused before it needs refreshing."
+  },
+  {
+    "id": "gap-082",
+    "section": "Networking",
+    "topic": "Networking",
+    "front": "What does TLS protect in HTTPS?",
+    "back": "Confidentiality, integrity and peer authentication (normally server authentication)."
+  },
+  {
+    "id": "gap-083",
+    "section": "Networking",
+    "topic": "Networking",
+    "front": "How can you isolate network latency?",
+    "back": "Measure DNS lookup, connection setup, TLS handshake, time to first byte and transfer separately."
+  },
+  {
+    "id": "gap-084",
+    "section": "Concurrency",
+    "topic": "Concurrency",
+    "front": "What is synchronous execution?",
+    "back": "A caller waits for an operation's result before continuing that flow."
+  },
+  {
+    "id": "gap-085",
+    "section": "Concurrency",
+    "topic": "Concurrency",
+    "front": "Does asynchronous programming imply parallel execution?",
+    "back": "No. It allows work to progress while other operations wait, without requiring simultaneous execution."
+  },
+  {
+    "id": "gap-086",
+    "section": "Concurrency",
+    "topic": "Concurrency",
+    "front": "What is concurrency?",
+    "back": "Multiple tasks make progress during overlapping time periods."
+  },
+  {
+    "id": "gap-087",
+    "section": "Concurrency",
+    "topic": "Concurrency",
+    "front": "What is parallelism?",
+    "back": "Multiple tasks execute simultaneously, for example on separate CPU cores."
+  },
+  {
+    "id": "gap-088",
+    "section": "Concurrency",
+    "topic": "Concurrency",
+    "front": "Blocking vs non-blocking I/O?",
+    "back": "Blocking waits for readiness or completion; non-blocking returns without waiting when not ready."
+  },
+  {
+    "id": "gap-089",
+    "section": "Concurrency",
+    "topic": "Concurrency",
+    "front": "What is a key multithreading risk?",
+    "back": "Threads share memory, so unsynchronized access to mutable state can cause races."
+  },
+  {
+    "id": "gap-090",
+    "section": "Concurrency",
+    "topic": "Concurrency",
+    "front": "What is a key multiprocessing trade-off?",
+    "back": "Separate address spaces improve isolation and CPU parallelism but add IPC and serialization overhead."
+  },
+  {
+    "id": "gap-091",
+    "section": "Concurrency",
+    "topic": "Concurrency",
+    "front": "What does the CPython GIL restrict?",
+    "back": "In a GIL-enabled build, only one thread executes Python bytecode at a time; free-threaded builds differ."
+  },
+  {
+    "id": "gap-092",
+    "section": "Concurrency",
+    "topic": "Concurrency",
+    "front": "What is a race condition?",
+    "back": "Correctness depends on the timing or interleaving of concurrent operations."
+  },
+  {
+    "id": "gap-093",
+    "section": "Concurrency",
+    "topic": "Concurrency",
+    "front": "Lock vs RLock vs Condition?",
+    "back": "Lock guards a critical section; RLock allows reentry by its owner; Condition coordinates waiting for state changes."
+  },
+  {
+    "id": "gap-094",
+    "section": "Concurrency",
+    "topic": "Concurrency",
+    "front": "What does an asyncio event loop do?",
+    "back": "Schedules tasks and I/O; blocking work on the loop thread delays other tasks."
+  },
+  {
+    "id": "gap-095",
+    "section": "Concurrency",
+    "topic": "Concurrency",
+    "front": "Why use structured concurrency with TaskGroup?",
+    "back": "Child tasks share a bounded lifecycle, error propagation and coordinated cancellation/cleanup."
+  },
+  {
+    "id": "gap-096",
+    "section": "Concurrency",
+    "topic": "Concurrency",
+    "front": "What is backpressure?",
+    "back": "Slowing producers or limiting queued work when consumers cannot keep up."
+  },
+  {
+    "id": "gap-097",
+    "section": "Git",
+    "topic": "Git",
+    "front": "Why is Git a distributed version control system?",
+    "back": "Each normal clone has repository history and can create commits locally without a central server."
+  },
+  {
+    "id": "gap-098",
+    "section": "Git",
+    "topic": "Git",
+    "front": "Working tree vs index vs repository?",
+    "back": "Working tree holds current files; index holds staged content; repository stores commits and objects."
+  },
+  {
+    "id": "gap-099",
+    "section": "Git",
+    "topic": "Git",
+    "front": "git init vs git clone?",
+    "back": "init creates a repository; clone copies an existing repository and sets up a remote."
+  },
+  {
+    "id": "gap-100",
+    "section": "Git",
+    "topic": "Git",
+    "front": "git status vs git diff vs git log?",
+    "back": "status summarizes state; diff shows changes; log shows commit history."
+  },
+  {
+    "id": "gap-101",
+    "section": "Git",
+    "topic": "Git",
+    "front": "What does git commit --amend do?",
+    "back": "Creates a replacement for the latest commit, changing its identity and potentially rewriting shared history."
+  },
+  {
+    "id": "gap-102",
+    "section": "Git",
+    "topic": "Git",
+    "front": "Does .gitignore stop tracking committed files?",
+    "back": "No. It affects untracked files; remove tracked files from the index separately."
+  },
+  {
+    "id": "gap-103",
+    "section": "Git",
+    "topic": "Git",
+    "front": "What are Git blobs, trees, commits and refs?",
+    "back": "Blobs store content, trees name entries, commits reference trees/parents, refs point to objects."
+  },
+  {
+    "id": "gap-104",
+    "section": "Git",
+    "topic": "Git",
+    "front": "What is detached HEAD?",
+    "back": "HEAD points directly to a commit rather than to a branch; new commits need a ref to remain easily reachable."
+  },
+  {
+    "id": "gap-105",
+    "section": "Git",
+    "topic": "Git",
+    "front": "git fetch vs git pull?",
+    "back": "fetch downloads objects and updates remote-tracking refs; pull also integrates changes into the current branch."
+  },
+  {
+    "id": "gap-106",
+    "section": "Git",
+    "topic": "Git",
+    "front": "Fast-forward vs three-way merge?",
+    "back": "Fast-forward moves a ref along existing history; three-way merge combines divergent histories using a common base."
+  },
+  {
+    "id": "gap-107",
+    "section": "Git",
+    "topic": "Git",
+    "front": "How should a Git merge conflict be resolved?",
+    "back": "Inspect both changes and the intended behavior, edit the result, stage it and finish the merge."
+  },
+  {
+    "id": "gap-108",
+    "section": "Git",
+    "topic": "Git",
+    "front": "What does git rebase do?",
+    "back": "Replays commits onto a new base, usually producing new commit IDs."
+  },
+  {
+    "id": "gap-109",
+    "section": "Git",
+    "topic": "Git",
+    "front": "git restore vs reset vs revert?",
+    "back": "restore updates files/index; reset moves refs or resets index; revert creates a compensating commit."
+  },
+  {
+    "id": "gap-110",
+    "section": "Git",
+    "topic": "Git",
+    "front": "What is git stash for?",
+    "back": "Temporarily store working changes so you can switch tasks and reapply them later."
+  },
+  {
+    "id": "gap-111",
+    "section": "Git",
+    "topic": "Git",
+    "front": "How can Git reflog help recovery?",
+    "back": "It records local ref movements, often revealing a previous commit after reset or rebase."
+  },
+  {
+    "id": "gap-112",
+    "section": "Git",
+    "topic": "Git",
+    "front": "What does git cherry-pick do?",
+    "back": "Applies the change introduced by a selected commit onto the current branch as a new commit."
+  },
+  {
+    "id": "gap-113",
+    "section": "Git",
+    "topic": "Git",
+    "front": "What does semantic versioning communicate?",
+    "back": "MAJOR breaking changes, MINOR compatible features, PATCH compatible fixes."
+  },
+  {
+    "id": "gap-114",
+    "section": "Git",
+    "topic": "Git",
+    "front": "What is a pull request?",
+    "back": "A proposal to integrate changes, with review, discussion and automated checks before merging."
+  },
+  {
+    "id": "gap-115",
+    "section": "Git",
+    "topic": "Git",
+    "front": "Why protect a Git branch?",
+    "back": "To enforce review and CI requirements and restrict destructive or unauthorized updates."
+  },
+  {
+    "id": "gap-116",
+    "section": "Git",
+    "topic": "Git",
+    "front": "Why prefer force-with-lease over force push?",
+    "back": "It rejects the update when the remote ref differs from the expected value, reducing accidental overwrites."
+  },
+  {
+    "id": "gap-117",
+    "section": "SQL & data modeling",
+    "topic": "SQL & data modeling",
+    "front": "Primary key vs foreign key?",
+    "back": "A primary key uniquely identifies a row; a foreign key enforces a reference to a permitted key."
+  },
+  {
+    "id": "gap-118",
+    "section": "SQL & data modeling",
+    "topic": "SQL & data modeling",
+    "front": "What do UNIQUE, CHECK and NOT NULL enforce?",
+    "back": "Uniqueness, valid row predicates and required non-null values, respectively."
+  },
+  {
+    "id": "gap-119",
+    "section": "SQL & data modeling",
+    "topic": "SQL & data modeling",
+    "front": "INNER JOIN vs LEFT JOIN?",
+    "back": "INNER returns matching pairs; LEFT also preserves unmatched left rows with NULL right-side fields."
+  },
+  {
+    "id": "gap-120",
+    "section": "SQL & data modeling",
+    "topic": "SQL & data modeling",
+    "front": "WHERE vs HAVING in grouped SQL?",
+    "back": "WHERE filters input rows before grouping; HAVING filters the resulting groups."
+  },
+  {
+    "id": "gap-121",
+    "section": "SQL & data modeling",
+    "topic": "SQL & data modeling",
+    "front": "EXISTS vs IN for subqueries?",
+    "back": "EXISTS tests whether matching rows exist; IN tests membership and has important NULL semantics."
+  },
+  {
+    "id": "gap-122",
+    "section": "SQL & data modeling",
+    "topic": "SQL & data modeling",
+    "front": "What is a recursive CTE?",
+    "back": "A named query that repeatedly applies a recursive term to an initial result until termination."
+  },
+  {
+    "id": "gap-123",
+    "section": "SQL & data modeling",
+    "topic": "SQL & data modeling",
+    "front": "Window functions vs GROUP BY?",
+    "back": "Window functions compute across related rows while preserving individual rows; GROUP BY collapses groups."
+  },
+  {
+    "id": "gap-124",
+    "section": "SQL & data modeling",
+    "topic": "SQL & data modeling",
+    "front": "Why normalize a relational schema?",
+    "back": "Reduce redundancy and update anomalies by organizing attributes according to dependencies."
+  },
+  {
+    "id": "gap-125",
+    "section": "SQL & data modeling",
+    "topic": "SQL & data modeling",
+    "front": "What is a covering index?",
+    "back": "An index containing all data needed by a query, potentially avoiding table lookups."
+  },
+  {
+    "id": "gap-126",
+    "section": "SQL & data modeling",
+    "topic": "SQL & data modeling",
+    "front": "What makes a SQL predicate sargable?",
+    "back": "It can use an index search efficiently, often by avoiding functions on indexed columns."
+  },
+  {
+    "id": "gap-127",
+    "section": "SQL & data modeling",
+    "topic": "SQL & data modeling",
+    "front": "What is the ORM N+1 query problem?",
+    "back": "One query loads N parent rows, then N extra queries load related data; use appropriate eager loading."
+  },
+  {
+    "id": "gap-128",
+    "section": "SQL & data modeling",
+    "topic": "SQL & data modeling",
+    "front": "What is an expand-contract database migration?",
+    "back": "Add compatible schema, migrate data and clients, then remove obsolete schema after rollout."
+  },
+  {
+    "id": "gap-129",
+    "section": "Design patterns",
+    "topic": "Design patterns",
+    "front": "What is Factory Method?",
+    "back": "A creation method whose implementation can select the concrete product without changing client code."
+  },
+  {
+    "id": "gap-130",
+    "section": "Design patterns",
+    "topic": "Design patterns",
+    "front": "What is Abstract Factory?",
+    "back": "An interface for creating families of related objects without specifying their concrete classes."
+  },
+  {
+    "id": "gap-131",
+    "section": "Design patterns",
+    "topic": "Design patterns",
+    "front": "What is Builder?",
+    "back": "A pattern that separates stepwise construction of a complex object from its final representation."
+  },
+  {
+    "id": "gap-132",
+    "section": "Design patterns",
+    "topic": "Design patterns",
+    "front": "What is a Singleton trade-off?",
+    "back": "One shared instance simplifies access but can introduce global state, lifecycle and testability problems."
+  },
+  {
+    "id": "gap-133",
+    "section": "Design patterns",
+    "topic": "Design patterns",
+    "front": "What is Adapter?",
+    "back": "Wrap an incompatible interface so it can satisfy the interface expected by a client."
+  },
+  {
+    "id": "gap-134",
+    "section": "Design patterns",
+    "topic": "Design patterns",
+    "front": "What is Facade?",
+    "back": "A simplified interface to a complex subsystem, hiding coordination details."
+  },
+  {
+    "id": "gap-135",
+    "section": "Design patterns",
+    "topic": "Design patterns",
+    "front": "What is Decorator?",
+    "back": "Wrap an object to add behavior while preserving its interface."
+  },
+  {
+    "id": "gap-136",
+    "section": "Design patterns",
+    "topic": "Design patterns",
+    "front": "What is Proxy?",
+    "back": "A substitute that controls access to another object, e.g. for lazy loading or remote access."
+  },
+  {
+    "id": "gap-137",
+    "section": "Design patterns",
+    "topic": "Design patterns",
+    "front": "What is Strategy?",
+    "back": "Encapsulate interchangeable algorithms behind a common interface."
+  },
+  {
+    "id": "gap-138",
+    "section": "Design patterns",
+    "topic": "Design patterns",
+    "front": "What is Observer?",
+    "back": "A subject notifies subscribed observers when relevant state changes or events occur."
+  },
+  {
+    "id": "gap-139",
+    "section": "Design patterns",
+    "topic": "Design patterns",
+    "front": "What is Command?",
+    "back": "Encapsulate a request as an object, enabling queuing, logging or undo when supported."
+  },
+  {
+    "id": "gap-140",
+    "section": "Design patterns",
+    "topic": "Design patterns",
+    "front": "What is Template Method?",
+    "back": "Define an algorithm skeleton in a base type and let subclasses customize selected steps."
+  },
+  {
+    "id": "gap-141",
+    "section": "Design patterns",
+    "topic": "Design patterns",
+    "front": "What is State?",
+    "back": "Delegate behavior to state objects so behavior changes with the object's current state."
+  },
+  {
+    "id": "gap-142",
+    "section": "Design patterns",
+    "topic": "Design patterns",
+    "front": "What is Composite?",
+    "back": "Treat individual objects and compositions uniformly through a tree-like interface."
+  },
+  {
+    "id": "gap-143",
+    "section": "Design patterns",
+    "topic": "Design patterns",
+    "front": "What is Chain of Responsibility?",
+    "back": "Pass a request through a sequence of handlers until it is handled or the chain ends."
+  },
+  {
+    "id": "gap-144",
+    "section": "Testing",
+    "topic": "Testing",
+    "front": "Unit vs integration vs end-to-end testing?",
+    "back": "Unit tests isolate small behavior; integration tests interactions; E2E tests complete user/system flows."
+  },
+  {
+    "id": "gap-145",
+    "section": "Testing",
+    "topic": "Testing",
+    "front": "Stub vs mock vs fake vs spy?",
+    "back": "Stub supplies answers; mock verifies expectations; fake has simplified behavior; spy records interactions."
+  },
+  {
+    "id": "gap-146",
+    "section": "Testing",
+    "topic": "Testing",
+    "front": "Why test boundary values?",
+    "back": "Defects often occur at transitions between valid and invalid input ranges."
+  },
+  {
+    "id": "gap-147",
+    "section": "Testing",
+    "topic": "Testing",
+    "front": "What is the TDD cycle?",
+    "back": "Red: failing test; green: minimal passing implementation; refactor: improve design while tests stay green."
+  },
+  {
+    "id": "gap-148",
+    "section": "Testing",
+    "topic": "Testing",
+    "front": "What are pytest fixtures and parametrization?",
+    "back": "Fixtures supply reusable setup/teardown; parametrization runs a test with multiple inputs."
+  },
+  {
+    "id": "gap-149",
+    "section": "Testing",
+    "topic": "Testing",
+    "front": "Why is high code coverage insufficient?",
+    "back": "Execution alone does not prove assertions detect faults; mutation testing checks test sensitivity."
+  },
+  {
+    "id": "gap-150",
+    "section": "Testing",
+    "topic": "Testing",
+    "front": "How can async tests avoid flaky timing?",
+    "back": "Await explicit completion, isolate resources, use controlled clocks where possible and bounded timeouts."
+  },
+  {
+    "id": "gap-151",
+    "section": "Testing",
+    "topic": "Testing",
+    "front": "What is consumer-driven contract testing?",
+    "back": "Consumers publish expectations that providers verify without requiring every service to run together."
+  },
+  {
+    "id": "gap-152",
+    "section": "Algorithms & data structures",
+    "topic": "Algorithms & data structures",
+    "front": "What does Big O describe?",
+    "back": "An asymptotic upper bound on growth of time or space as input size increases."
+  },
+  {
+    "id": "gap-153",
+    "section": "Algorithms & data structures",
+    "topic": "Algorithms & data structures",
+    "front": "Dynamic array vs linked list?",
+    "back": "Arrays provide O(1) indexing; linked lists need traversal but support O(1) insertion at a known node."
+  },
+  {
+    "id": "gap-154",
+    "section": "Algorithms & data structures",
+    "topic": "Algorithms & data structures",
+    "front": "Stack vs queue vs deque?",
+    "back": "Stack is LIFO; queue is FIFO; deque supports insertion and removal at both ends."
+  },
+  {
+    "id": "gap-155",
+    "section": "Algorithms & data structures",
+    "topic": "Algorithms & data structures",
+    "front": "What causes a hash table collision?",
+    "back": "Different keys map to the same bucket; a collision resolution method distinguishes them."
+  },
+  {
+    "id": "gap-156",
+    "section": "Algorithms & data structures",
+    "topic": "Algorithms & data structures",
+    "front": "What precondition does binary search require?",
+    "back": "A sorted or monotonic search space; it halves the remaining search interval each step."
+  },
+  {
+    "id": "gap-157",
+    "section": "Algorithms & data structures",
+    "topic": "Algorithms & data structures",
+    "front": "BST vs heap?",
+    "back": "A BST orders keys across subtrees; a heap only enforces parent-child priority for efficient extremum access."
+  },
+  {
+    "id": "gap-158",
+    "section": "Algorithms & data structures",
+    "topic": "Algorithms & data structures",
+    "front": "BFS vs DFS?",
+    "back": "BFS explores by distance using a queue; DFS explores paths using a stack or recursion."
+  },
+  {
+    "id": "gap-159",
+    "section": "Algorithms & data structures",
+    "topic": "Algorithms & data structures",
+    "front": "When is dynamic programming useful?",
+    "back": "When subproblems overlap and optimal solutions can be composed from their results."
+  },
+  {
+    "id": "gap-160",
+    "section": "Algorithms & data structures",
+    "topic": "Algorithms & data structures",
+    "front": "When are prefix sums useful?",
+    "back": "After O(n) preprocessing, range sums can be answered in O(1) using differences of prefix sums."
+  },
+  {
+    "id": "gap-161",
+    "section": "Algorithms & data structures",
+    "topic": "Algorithms & data structures",
+    "front": "Greedy vs backtracking?",
+    "back": "Greedy commits to local choices; backtracking explores alternatives and abandons invalid paths."
+  },
+  {
+    "id": "gap-162",
+    "section": "Operating systems",
+    "topic": "Operating systems",
+    "front": "Process vs thread at the OS level?",
+    "back": "Processes usually have separate address spaces; threads share process resources and have separate execution state."
+  },
+  {
+    "id": "gap-163",
+    "section": "Operating systems",
+    "topic": "Operating systems",
+    "front": "Stack vs heap memory?",
+    "back": "Stacks hold call frames and local execution state; heaps support dynamically allocated objects."
+  },
+  {
+    "id": "gap-164",
+    "section": "Operating systems",
+    "topic": "Operating systems",
+    "front": "What is virtual memory?",
+    "back": "An address-space abstraction mapped to physical memory through page tables; pages may be backed by storage."
+  },
+  {
+    "id": "gap-165",
+    "section": "Operating systems",
+    "topic": "Operating systems",
+    "front": "What makes context switching expensive?",
+    "back": "Saving/restoring state and disrupting CPU caches, pipelines or address-translation caches."
+  },
+  {
+    "id": "gap-166",
+    "section": "Operating systems",
+    "topic": "Operating systems",
+    "front": "What is a system call?",
+    "back": "A controlled transition from user code to the kernel to request an operating system service."
+  },
+  {
+    "id": "gap-167",
+    "section": "Operating systems",
+    "topic": "Operating systems",
+    "front": "What are common IPC mechanisms?",
+    "back": "Pipes, sockets, shared memory and message queues; choose based on isolation and communication needs."
+  },
+  {
+    "id": "gap-168",
+    "section": "Operating systems",
+    "topic": "Operating systems",
+    "front": "What is I/O multiplexing?",
+    "back": "Monitoring many file descriptors for readiness, e.g. using select, poll or epoll."
+  },
+  {
+    "id": "gap-169",
+    "section": "Operating systems",
+    "topic": "Operating systems",
+    "front": "What is a resource leak?",
+    "back": "Resources remain allocated after they are no longer needed, eventually exhausting capacity."
+  },
+  {
+    "id": "gap-170",
+    "section": "Application security",
+    "topic": "Application security",
+    "front": "How do parameterized SQL queries prevent injection?",
+    "back": "They bind untrusted input as data rather than interpreting it as SQL syntax."
+  },
+  {
+    "id": "gap-171",
+    "section": "Application security",
+    "topic": "Application security",
+    "front": "How do you prevent cross-site scripting (XSS)?",
+    "back": "Use contextual output encoding, safe DOM APIs and sanitization where needed; CSP adds defense in depth."
+  },
+  {
+    "id": "gap-172",
+    "section": "Application security",
+    "topic": "Application security",
+    "front": "What is SSRF?",
+    "back": "An attacker induces a server to make unintended requests; restrict destinations and validate resolved addresses."
+  },
+  {
+    "id": "gap-173",
+    "section": "Application security",
+    "topic": "Application security",
+    "front": "What does CORS control?",
+    "back": "Whether a browser permits cross-origin response access; it does not replace authentication or CSRF defenses."
+  },
+  {
+    "id": "gap-174",
+    "section": "Application security",
+    "topic": "Application security",
+    "front": "Hashing vs encryption vs digital signatures?",
+    "back": "Hashing produces a digest; encryption protects confidentiality; signatures authenticate integrity and origin."
+  },
+  {
+    "id": "gap-175",
+    "section": "Application security",
+    "topic": "Application security",
+    "front": "How should passwords be stored?",
+    "back": "Use a salted password KDF such as Argon2id, with suitable cost parameters; optionally add a protected pepper."
+  },
+  {
+    "id": "gap-176",
+    "section": "Application security",
+    "topic": "Application security",
+    "front": "What is least privilege for secrets?",
+    "back": "Grant only necessary access, store secrets securely, limit exposure and rotate them when appropriate."
+  },
+  {
+    "id": "gap-177",
+    "section": "Software architecture",
+    "topic": "Software architecture",
+    "front": "Coupling vs cohesion?",
+    "back": "Coupling measures dependency between modules; cohesion measures how closely a module's responsibilities relate."
+  },
+  {
+    "id": "gap-178",
+    "section": "Software architecture",
+    "topic": "Software architecture",
+    "front": "What do DRY, KISS and YAGNI encourage?",
+    "back": "Avoid duplicating knowledge, prefer simple designs and avoid speculative features."
+  },
+  {
+    "id": "gap-179",
+    "section": "Software architecture",
+    "topic": "Software architecture",
+    "front": "What is a modular monolith?",
+    "back": "One deployable application with explicit internal module boundaries and controlled dependencies."
+  },
+  {
+    "id": "gap-180",
+    "section": "Software architecture",
+    "topic": "Software architecture",
+    "front": "What is Clean Architecture's dependency rule?",
+    "back": "Source dependencies point inward toward domain and application policy, not external frameworks."
+  },
+  {
+    "id": "gap-181",
+    "section": "Software architecture",
+    "topic": "Software architecture",
+    "front": "What are ports and adapters?",
+    "back": "Ports define application boundaries; adapters connect those interfaces to external technologies."
+  },
+  {
+    "id": "gap-182",
+    "section": "Software architecture",
+    "topic": "Software architecture",
+    "front": "What is a DDD aggregate?",
+    "back": "A consistency boundary of related domain objects accessed through an aggregate root."
+  },
+  {
+    "id": "gap-183",
+    "section": "Software architecture",
+    "topic": "Software architecture",
+    "front": "Repository vs Unit of Work?",
+    "back": "A repository abstracts access to aggregates; a Unit of Work coordinates persistence changes in a transaction."
+  },
+  {
+    "id": "gap-184",
+    "section": "Software architecture",
+    "topic": "Software architecture",
+    "front": "Dependency injection vs inversion of control?",
+    "back": "IoC shifts control to another component/framework; DI supplies a component's dependencies from outside."
+  },
+  {
+    "id": "gap-185",
+    "section": "Software architecture",
+    "topic": "Software architecture",
+    "front": "What is CQRS?",
+    "back": "Separate command/write models from query/read models; the separation need not use different databases."
+  },
+  {
+    "id": "gap-186",
+    "section": "Software architecture",
+    "topic": "Software architecture",
+    "front": "What is Event Sourcing?",
+    "back": "Store domain changes as events and reconstruct state by replaying them; snapshots can accelerate replay."
+  },
+  {
+    "id": "gap-187",
+    "section": "System design",
+    "topic": "System design",
+    "front": "Vertical vs horizontal scaling?",
+    "back": "Vertical increases resources per instance; horizontal adds instances and requires coordination."
+  },
+  {
+    "id": "gap-188",
+    "section": "System design",
+    "topic": "System design",
+    "front": "What does a load balancer do?",
+    "back": "Routes traffic among eligible backend instances using health and routing rules."
+  },
+  {
+    "id": "gap-189",
+    "section": "System design",
+    "topic": "System design",
+    "front": "What is a read-replica trade-off?",
+    "back": "Offload reads from the primary, but asynchronous replicas may return stale data."
+  },
+  {
+    "id": "gap-190",
+    "section": "System design",
+    "topic": "System design",
+    "front": "Why use consistent hashing for sharding?",
+    "back": "It can limit key movement when nodes join or leave, compared with simple modulo partitioning."
+  },
+  {
+    "id": "gap-191",
+    "section": "System design",
+    "topic": "System design",
+    "front": "How should SQL vs NoSQL be chosen?",
+    "back": "Evaluate access patterns, integrity, consistency, transactions, scalability and operational requirements."
+  },
+  {
+    "id": "gap-192",
+    "section": "System design",
+    "topic": "System design",
+    "front": "What is Redis commonly used for?",
+    "back": "Fast in-memory data structures, caching and coordination; TTL and persistence are configurable."
+  },
+  {
+    "id": "gap-193",
+    "section": "System design",
+    "topic": "System design",
+    "front": "What is cache-aside?",
+    "back": "The application reads the cache, loads missing data from the database, and populates the cache."
+  },
+  {
+    "id": "gap-194",
+    "section": "System design",
+    "topic": "System design",
+    "front": "What is a cache stampede?",
+    "back": "Many requests rebuild the same expired cache entry at once; coalescing or jitter can reduce load."
+  },
+  {
+    "id": "gap-195",
+    "section": "System design",
+    "topic": "System design",
+    "front": "How does a token bucket rate limiter work?",
+    "back": "Tokens refill at a fixed rate; requests consume tokens, allowing bounded bursts."
+  },
+  {
+    "id": "gap-196",
+    "section": "System design",
+    "topic": "System design",
+    "front": "Kafka vs RabbitMQ at a high level?",
+    "back": "Kafka is a partitioned retained log; RabbitMQ commonly uses routed queues and acknowledgments."
+  },
+  {
+    "id": "gap-197",
+    "section": "System design",
+    "topic": "System design",
+    "front": "Why is exactly-once processing difficult?",
+    "back": "Failures can leave ambiguous outcomes; transactional integration or idempotent effects are often needed."
+  },
+  {
+    "id": "gap-198",
+    "section": "System design",
+    "topic": "System design",
+    "front": "What comes first in system design?",
+    "back": "Clarify functional requirements, constraints, traffic and reliability goals before choosing architecture."
+  },
+  {
+    "id": "gap-199",
+    "section": "Reliability & performance",
+    "topic": "Reliability & performance",
+    "front": "What does p99 latency mean?",
+    "back": "99% of measured requests complete at or below that latency; the remaining 1% are slower."
+  },
+  {
+    "id": "gap-200",
+    "section": "Reliability & performance",
+    "topic": "Reliability & performance",
+    "front": "How do profiling and tracing differ?",
+    "back": "Profiling attributes resource use to code; tracing follows operations across components and time."
+  },
+  {
+    "id": "gap-201",
+    "section": "Reliability & performance",
+    "topic": "Reliability & performance",
+    "front": "Why use connection pooling?",
+    "back": "Reuse expensive connections and bound database concurrency; oversized pools can overload dependencies."
+  },
+  {
+    "id": "gap-202",
+    "section": "Reliability & performance",
+    "topic": "Reliability & performance",
+    "front": "Load vs stress vs spike vs soak testing?",
+    "back": "Expected load, beyond-capacity load, sudden bursts, and sustained workload to expose long-term issues."
+  },
+  {
+    "id": "gap-203",
+    "section": "Reliability & performance",
+    "topic": "Reliability & performance",
+    "front": "SLI vs SLO vs SLA?",
+    "back": "SLI is a measured indicator; SLO is its target; SLA is an agreement with defined consequences."
+  },
+  {
+    "id": "gap-204",
+    "section": "Reliability & performance",
+    "topic": "Reliability & performance",
+    "front": "What is graceful degradation?",
+    "back": "Preserve essential functionality when dependencies or capacity fail by reducing nonessential features."
+  },
+  {
+    "id": "gap-205",
+    "section": "Reliability & performance",
+    "topic": "Reliability & performance",
+    "front": "RPO vs RTO?",
+    "back": "Recovery Point Objective limits acceptable data loss; Recovery Time Objective limits restoration time."
+  },
+  {
+    "id": "gap-206",
+    "section": "DevOps",
+    "topic": "DevOps",
+    "front": "What do Linux file permission bits represent?",
+    "back": "Read, write and execute permissions for owner, group and others."
+  },
+  {
+    "id": "gap-207",
+    "section": "DevOps",
+    "topic": "DevOps",
+    "front": "Docker image vs container?",
+    "back": "An image is a packaged template; a container is an isolated running or stopped instance of it."
+  },
+  {
+    "id": "gap-208",
+    "section": "DevOps",
+    "topic": "DevOps",
+    "front": "What is Docker Compose for?",
+    "back": "Declaring and running a multi-container application with shared networks, volumes and configuration."
+  },
+  {
+    "id": "gap-209",
+    "section": "DevOps",
+    "topic": "DevOps",
+    "front": "Kubernetes Pod vs Deployment vs Service?",
+    "back": "Pod runs containers; Deployment manages replicas/rollouts; Service provides stable access to selected pods."
+  },
+  {
+    "id": "gap-210",
+    "section": "DevOps",
+    "topic": "DevOps",
+    "front": "What is a CI/CD pipeline?",
+    "back": "Automated build, test and delivery/deployment stages with artifacts and quality gates."
+  },
+  {
+    "id": "gap-211",
+    "section": "DevOps",
+    "topic": "DevOps",
+    "front": "What is TLS termination at a reverse proxy?",
+    "back": "The proxy handles client TLS and forwards requests to an upstream, optionally using TLS again."
+  },
+  {
+    "id": "gap-212",
+    "section": "DevOps",
+    "topic": "DevOps",
+    "front": "What is infrastructure drift?",
+    "back": "Actual infrastructure differs from its declared configuration; detect and reconcile the difference."
+  },
+  {
+    "id": "gap-213",
+    "section": "DevOps",
+    "topic": "DevOps",
+    "front": "IaaS vs PaaS vs SaaS?",
+    "back": "Infrastructure resources, managed application platforms, and finished hosted applications."
+  },
+  {
+    "id": "gap-214",
+    "section": "DevOps",
+    "topic": "DevOps",
+    "front": "Rolling vs blue-green vs canary deployment?",
+    "back": "Replace instances incrementally, switch between environments, or expose a new version to a small traffic share."
+  },
+  {
+    "id": "gap-215",
+    "section": "DevOps",
+    "topic": "DevOps",
+    "front": "Readiness vs liveness probes?",
+    "back": "Readiness controls traffic eligibility; liveness detects a condition that requires restarting a container."
+  },
+  {
+    "id": "gap-216",
+    "section": "Python backend",
+    "topic": "Python backend",
+    "front": "WSGI vs ASGI?",
+    "back": "WSGI is a synchronous Python web interface; ASGI supports asynchronous event-driven protocols."
+  },
+  {
+    "id": "gap-217",
+    "section": "Python backend",
+    "topic": "Python backend",
+    "front": "What is Django middleware?",
+    "back": "Components that wrap request/response processing around views for cross-cutting behavior."
+  },
+  {
+    "id": "gap-218",
+    "section": "Python backend",
+    "topic": "Python backend",
+    "front": "When is a Django QuerySet evaluated?",
+    "back": "Usually lazily, when iterated, converted to a list or otherwise forced to execute a database query."
+  },
+  {
+    "id": "gap-219",
+    "section": "Python backend",
+    "topic": "Python backend",
+    "front": "How does FastAPI validate request data?",
+    "back": "It uses declared types and Pydantic models for parsing and validation, with explicit dependency injection."
+  },
+  {
+    "id": "gap-220",
+    "section": "Python backend",
+    "topic": "Python backend",
+    "front": "What is Flask's request context?",
+    "back": "Context-local access to the current request and session during handling, separate from the application context."
+  },
+  {
+    "id": "gap-221",
+    "section": "Python backend",
+    "topic": "Python backend",
+    "front": "What does SQLAlchemy's Session manage?",
+    "back": "An identity map, tracked object changes, transactions and persistence through a unit of work."
+  },
+  {
+    "id": "gap-222",
+    "section": "Python backend",
+    "topic": "Python backend",
+    "front": "Why should Celery tasks be idempotent?",
+    "back": "Retries, worker failures and redelivery can cause repeated execution; repeated effects must be safe."
+  },
+  {
+    "id": "gap-223",
+    "section": "Python backend",
+    "topic": "Python backend",
+    "front": "Gunicorn vs Uvicorn?",
+    "back": "Gunicorn manages worker processes; Uvicorn is an ASGI server for asynchronous Python applications."
+  },
+  {
+    "id": "gap-224",
+    "section": "Python backend",
+    "topic": "Python backend",
+    "front": "How should Python web API tests isolate state?",
+    "back": "Use test clients, isolated databases/transactions and dependency overrides or fixtures as appropriate."
+  },
+  {
+    "id": "gap-225",
+    "section": "Python backend",
+    "topic": "Python backend",
+    "front": "What belongs in a production Python backend design?",
+    "back": "Clear layers, validated inputs, safe data access, bounded concurrency, observability and deployment controls."
   }
 ]

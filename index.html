@@ -8,20 +8,21 @@
 <link rel="icon" href="icons/icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <title>Vocab-GAP · Flashcards</title>
-<link rel="stylesheet" href="style.css?v=2">
-<script src="app.js?v=2" defer></script>
+<link rel="stylesheet" href="style.css?v=3">
+<script src="app.js?v=3" defer></script>
 </head>
 <body>
 <main class="shell">
 <header class="top">
-<div><h1>Vocab<span>-GAP</span></h1><p class="subtitle">Flashcards · HTTP</p></div>
+<div><h1>Vocab<span>-GAP</span></h1><p class="subtitle">Flashcards · English</p></div>
 <button id="theme" class="icon-button" type="button" aria-label="Змінити тему">◐</button>
 </header>
 <section class="stats" aria-label="Статистика карток">
-<div><strong id="total">10</strong><span>Карток</span></div>
+<div><strong id="total">—</strong><span>Карток</span></div>
 <div><strong id="due">—</strong><span>До повторення</span></div>
 <div><strong id="known">—</strong><span>Знаю</span></div>
 </section>
+<label class="section-filter" for="section-filter"><span>Розділ</span><select id="section-filter" disabled><option value="">All topics</option></select></label>
 <nav class="modes" aria-label="Режим навчання">
 <button type="button" data-mode="due" aria-pressed="true">На сьогодні</button>
 <button type="button" data-mode="all" aria-pressed="false">Усі</button>
@@ -29,17 +30,17 @@
 </nav>
 <div id="storage-warning" class="notice" role="status" hidden>Локальне сховище недоступне. Результати зберігаються лише до закриття сторінки.</div>
 <section id="study" hidden aria-label="Навчальна картка">
-<div class="progress-label"><span id="position">1 / 10</span><span id="topic"></span></div>
-<progress id="progress" max="10" value="0" aria-label="Прогрес поточного проходу"></progress>
+<div class="progress-label"><span id="position">—</span><span id="topic" lang="en"></span></div>
+<progress id="progress" max="1" value="0" aria-label="Прогрес поточного проходу"></progress>
 <button id="card" class="flashcard" type="button" aria-label="Показати відповідь" aria-pressed="false">
-<span id="side" class="side">ЗАПИТАННЯ</span><span id="card-text" class="card-text" aria-live="polite"></span><span class="flip-hint">↻ Натисни, щоб перевернути</span>
+<span id="side" class="side">ЗАПИТАННЯ</span><span id="card-text" class="card-text" lang="en" aria-live="polite"></span><span class="flip-hint">↻ Натисни, щоб перевернути</span>
 </button>
 <div class="ratings"><button id="miss" class="miss" type="button" disabled>× Не знаю</button><button id="know" class="know" type="button" disabled>✓ Знаю</button></div>
 
 </section>
 <section id="message" class="message" aria-live="polite">Завантаження карток…</section>
 <footer>
-  <div class="footer-info"><span id="offline-status" role="status">Перевірка офлайн-режиму…</span><span>v0.2 · Локальний прогрес</span></div>
+  <div class="footer-info"><span id="offline-status" role="status">Перевірка офлайн-режиму…</span><span>v0.3 · Локальний прогрес</span></div>
   <div class="footer-actions">
     <button id="install" type="button" class="small-button" aria-expanded="false" aria-controls="install-help">Встановити</button>
     <button id="update" type="button" class="small-button" hidden>Оновити</button>

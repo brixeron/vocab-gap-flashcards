@@ -1,33 +1,43 @@
 # Vocab-GAP Flashcards
 
-Мобільний статичний тренажер технічних понять українською мовою. Пробна колода: 10 самостійно сформульованих загальних карток про HTTP. Публічний сайт не містить приватної історії навчання, конспектів чи персональних оцінок.
+[Open the mobile trainer](https://brixeron.github.io/vocab-gap-flashcards/)
 
-[Відкрити тренажер](https://brixeron.github.io/vocab-gap-flashcards/)
+Version 0.3 includes **235 English flashcards in 23 modules**: one introductory recall card for every topic in the 225-topic learning curriculum, plus the 10 original HTTP cards translated into English. Questions and answers are independently authored summaries of general technical concepts, not personal assessment transcripts. This is a recall deck, not an exhaustive textbook or a measure of mastery.
 
-## Використання
-- Торкнися картки, щоб показати відповідь, потім обери «Знаю» або «Не знаю».
-- «На сьогодні» — нові картки та картки, термін повторення яких настав.
-- «Усі» — повний набір; «Помилки» — картки, остання оцінка яких «Не знаю».
-- Інтервали повторення: 1, 3, 7, 14, 30, 60 і 120 днів; помилки доступні одразу.
-- Дострокове успішне повторення не прискорює розклад.
-- Прогрес і тема оформлення зберігаються в localStorage конкретного браузера. Немає сервера, аналітики або синхронізації між пристроями.
-- v0.2: компактний мобільний інтерфейс та PWA. Перший запуск потребує інтернету. Після появи «Офлайн готовий» усі 10 карток і функції повторення доступні без мережі, доки браузер не очистить сховище.
-- Android Chrome: натисни «Встановити» або меню ⋮ → «Встановити застосунок» / «Додати на головний екран». iOS Safari: «Поділитися» → «На початковий екран». Доступність установки залежить від браузера.
-- При появі «Оновити» можна активувати нову версію та перезавантажити сторінку. Оцінені картки зберігаються; незавершений прохід починається заново.
-- Ключ localStorage та ID карток збережено з v0.1. Прогрес не синхронізується між різними браузерами або профілями; очищення даних сайту видаляє його.
+## Features
+- Tap to reveal the answer, then mark the card known or missed.
+- Select a module or All topics. Counters and review modes apply to the selected module.
+- Due mode prioritizes previously reviewed due cards before new cards; All and Missed modes remain available.
+- Review intervals: 1, 3, 7, 14, 30, 60 and 120 days. Missed cards are immediately due.
+- Successful early practice does not accelerate the schedule.
+- The interface remains Ukrainian; all flashcard content and module names are English.
+- Installable PWA and offline review after the first successful online cache preparation.
+- Existing HTTP card IDs and the localStorage key are preserved. Reviews of the original 10 cards remain valid; new cards have stable gap-NNN IDs.
+- The selected module, ratings and theme are stored in the browser. No backend, analytics, personal data or cross-device synchronization.
 
-## Структура
-- index.html — інтерфейс
-- style.css — адаптивне оформлення
-- app.js — логіка повторення
-- cards.json — колода зі стабільними ID
-- manifest.webmanifest — параметри встановлення PWA
-- sw.js — Service Worker з версійованим кешем статичних ресурсів
-- icons/ — PNG-іконки 192×192 і 512×512
+## Run locally
+`python -m http.server 8000`, then open `http://localhost:8000`.
 
-Для локального запуску: `python -m http.server 8000`, потім відкрити `http://localhost:8000`.
+## Install and update
+On Android Chrome use the Install button or browser menu; on iOS Safari use Share → Add to Home Screen. After the offline-ready indicator appears, the cached deck is available without a connection, subject to browser storage availability. When an update is offered, activate it using the update button. Ratings persist; the current review pass restarts. Do not clear browser site data if you want to retain ratings.
 
-Загальні технічні джерела: [RFC 9110 — HTTP Semantics](https://www.rfc-editor.org/rfc/rfc9110.html), [RFC 9111 — HTTP Caching](https://www.rfc-editor.org/rfc/rfc9111.html).
+## Files
+- index.html — interface
+- style.css — responsive styling
+- app.js — review, module selection and storage
+- cards.json — English deck with stable IDs
+- manifest.webmanifest — installation metadata
+- sw.js — versioned app-shell cache
+- icons/ — application icons
 
-## Оновлення
-При зміні статичних ресурсів синхронно збільшити версію кешу у sw.js та параметри версій у index.html, app.js, sw.js. Не змінювати стабільні ID карток без міграції. Service Worker працює через HTTPS або localhost.
+When changing static assets, bump matching cache and asset versions in index.html, app.js and sw.js. Preserve stable card IDs. Service Workers require HTTPS or localhost.
+
+## Further reading
+- [HTTP Semantics (RFC 9110)](https://www.rfc-editor.org/rfc/rfc9110.html)
+- [HTTP Caching (RFC 9111)](https://www.rfc-editor.org/rfc/rfc9111.html)
+- [Python documentation](https://docs.python.org/3/)
+- [PostgreSQL documentation](https://www.postgresql.org/docs/)
+- [Git documentation](https://git-scm.com/docs)
+- [OWASP cheat sheets](https://cheatsheetseries.owasp.org/)
+- [Kubernetes documentation](https://kubernetes.io/docs/)
+- [Docker documentation](https://docs.docker.com/)

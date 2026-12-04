@@ -2,28 +2,42 @@
 const $=id=>document.getElementById(id);
 const KEY="vocab-gap-flashcards:v1", DAY=86400000, INTERVALS=[1,3,7,14,30,60,120];
 let cards=[], reviews=Object.create(null), queue=[], index=0, revealed=false, ready=false, mode="due";
-let correct=0, missed=0, theme=null, storageOK=true;
+let correct=0, missed=0, theme=null, storageOK=true, section="";
 function warnStorage(){storageOK=false;$("storage-warning").hidden=false;}
 function load(){
   try{
     const saved=JSON.parse(localStorage.getItem(KEY)||"{}");
     if(saved&&typeof saved==="object"){
       if(["light","dark"].includes(saved.theme))theme=saved.theme;
+      if(typeof saved.section==="string")section=saved.section;
       if(saved.reviews&&typeof saved.reviews==="object"&&!Array.isArray(saved.reviews)){
         for(const [id,r] of Object.entries(saved.reviews)){
-          if(/^http-[0-9]+$/.test(id)&&r&&Number.isFinite(r.due)&&Number.isInteger(r.streak)&&r.streak>=0&&r.streak<=INTERVALS.length&&["known","missed"].includes(r.rating))reviews[id]=r;
+          if(/^(?:http|gap)-[0-9]+$/.test(id)&&r&&Number.isFinite(r.due)&&Number.isInteger(r.streak)&&r.streak>=0&&r.streak<=INTERVALS.length&&["known","missed"].includes(r.rating))reviews[id]=r;
         }
       }
     }
   }catch{warnStorage();}
 }
-function save(){if(!storageOK)return;try{localStorage.setItem(KEY,JSON.stringify({reviews,theme}));}catch{warnStorage();}}
+function save(){if(!storageOK)return;try{localStorage.setItem(KEY,JSON.stringify({reviews,theme,section}));}catch{warnStorage();}}
 function isDue(c,now=Date.now()){return !reviews[c.id]||reviews[c.id].due<=now;}
 function isMissed(c){return reviews[c.id]?.rating==="missed";}
+function scopedCards(){return section?cards.filter(c=>c.section===section):cards;}
 function refreshStats(){
-  const now=Date.now();$("total").textContent=cards.length;
-  $("due").textContent=cards.filter(c=>isDue(c,now)).length;
-  $("known").textContent=cards.filter(c=>reviews[c.id]?.rating==="known").length;
+  const now=Date.now(), scope=scopedCards();
+  $("total").textContent=scope.length;
+  $("due").textContent=scope.filter(c=>isDue(c,now)).length;
+  $("known").textContent=scope.filter(c=>reviews[c.id]?.rating==="known").length;
+}
+function populateSections(){
+  const select=$("section-filter");
+  const counts=new Map();
+  for(const c of cards)counts.set(c.section,(counts.get(c.section)||0)+1);
+  select.replaceChildren();
+  const add=(value,label)=>{const option=document.createElement("option");option.value=value;option.textContent=label;select.append(option);};
+  add("","All topics ("+cards.length+")");
+  for(const [name,count] of counts)add(name,name+" ("+count+")");
+  if(section&&!counts.has(section))section="";
+  select.value=section;select.disabled=false;
 }
 function message(title,detail,label,action){
   $("study").hidden=true;const panel=$("message");panel.replaceChildren();
@@ -36,8 +50,8 @@ function start(nextMode){
   if(!ready)return;
   mode=nextMode;index=0;revealed=false;correct=0;missed=0;
   document.querySelectorAll("[data-mode]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.mode===mode)));
-  const now=Date.now();queue=cards.filter(c=>mode==="all"||(mode==="missed"?isMissed(c):isDue(c,now)));
-  if(mode==="due")queue.sort((a,b)=>(reviews[a.id]?.due??0)-(reviews[b.id]?.due??0));
+  const now=Date.now();queue=scopedCards().filter(c=>mode==="all"||(mode==="missed"?isMissed(c):isDue(c,now)));
+  if(mode==="due")queue.sort((a,b)=>Number(!reviews[a.id])-Number(!reviews[b.id])||(reviews[a.id]?.due??0)-(reviews[b.id]?.due??0));
   render();
 }
 function render(){
@@ -73,14 +87,15 @@ load();applyTheme();
 if(systemTheme.addEventListener)systemTheme.addEventListener("change",()=>{if(!theme)applyTheme();});
 $("theme").addEventListener("click",()=>{const dark=theme?theme==="dark":systemTheme.matches;theme=dark?"light":"dark";applyTheme();save();});
 document.querySelectorAll("[data-mode]").forEach(b=>b.addEventListener("click",()=>start(b.dataset.mode)));
+$("section-filter").addEventListener("change",()=>{if(!ready)return;section=$("section-filter").value;save();start(mode);});
 $("card").addEventListener("click",()=>{revealed=!revealed;render();});
 $("know").addEventListener("click",()=>rate(true));$("miss").addEventListener("click",()=>rate(false));
 async function init(){
   try{
-    const response=await fetch("./cards.json?v=2");if(!response.ok)throw Error("HTTP "+response.status);
+    const response=await fetch("./cards.json?v=3");if(!response.ok)throw Error("HTTP "+response.status);
     const data=await response.json();
-    if(!Array.isArray(data)||!data.length||data.some(c=>!c||!["id","topic","front","back"].every(k=>typeof c[k]==="string"&&c[k]))||new Set(data.map(c=>c.id)).size!==data.length)throw Error("Invalid deck");
-    cards=data;ready=true;start("due");
+    if(!Array.isArray(data)||!data.length||data.some(c=>!c||!["id","section","topic","front","back"].every(k=>typeof c[k]==="string"&&c[k]))||new Set(data.map(c=>c.id)).size!==data.length)throw Error("Invalid deck");
+    cards=data;populateSections();ready=true;start("due");
   }catch{message("Не вдалося завантажити картки","Перевір підключення до інтернету та повтори спробу.","Спробувати ще раз",init);}
 }
 init();
