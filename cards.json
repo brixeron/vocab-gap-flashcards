@@ -2203,5 +2203,14 @@
     "back": "Application-Layer Protocol Negotiation selects an application protocol during a TLS handshake.",
     "front_uk": "Що таке ALPN?",
     "back_uk": "Application-Layer Protocol Negotiation — узгодження прикладного протоколу під час TLS handshake."
+  },
+  {
+    "id": "http-021",
+    "section": "HTTP",
+    "topic": "HTTP versions",
+    "front": "Does multiplexing require parallel request execution?",
+    "back": "No. Multiplexing interleaves logical streams on a shared channel; server-side concurrency and CPU parallelism are separate.",
+    "front_uk": "Чи потребує multiplexing паралельного виконання запитів?",
+    "back_uk": "Ні. Multiplexing чергує дані логічних потоків у спільному каналі; concurrency на сервері та CPU parallelism — окремі поняття."
   }
 ]
