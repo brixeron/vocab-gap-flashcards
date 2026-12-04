@@ -2230,5 +2230,14 @@
     "back": "Connection-level control, not an ordinary request/response stream.",
     "front_uk": "Що означає ідентифікатор потоку 0 у HTTP/2?",
     "back_uk": "Керування з'єднанням загалом, а не звичайний потік запиту й відповіді."
+  },
+  {
+    "id": "http-024",
+    "section": "HTTP",
+    "topic": "HTTP versions",
+    "front": "Can one lost QUIC packet affect multiple streams?",
+    "back": "Yes. A QUIC packet may carry STREAM frames from several streams. Loss can delay delivery across gaps in those streams without imposing one global byte order.",
+    "front_uk": "Чи може втрата одного QUIC packet вплинути на кілька потоків?",
+    "back_uk": "Так. QUIC packet може містити STREAM frames кількох потоків. Втрата може затримати доставлення даних після пропусків у цих потоках без єдиного глобального порядку байтів."
   }
 ]
