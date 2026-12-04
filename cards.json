@@ -2113,5 +2113,95 @@
     "back": "Clear layers, validated inputs, safe data access, bounded concurrency, observability and deployment controls.",
     "front_uk": "Що має входити до дизайну Production Python Backend?",
     "back_uk": "Чіткі шари, валідовані вхідні дані, безпечний доступ до даних, обмежена конкурентність, Observability та контроль розгортання."
+  },
+  {
+    "id": "http-011",
+    "section": "HTTP",
+    "topic": "HTTP versions",
+    "front": "What is a persistent HTTP connection?",
+    "back": "A connection reused for multiple exchanges, avoiding a new transport handshake for each request.",
+    "front_uk": "Що таке постійне HTTP-з'єднання?",
+    "back_uk": "З'єднання, яке повторно використовують для кількох обмінів без нового транспортного handshake для кожного запиту."
+  },
+  {
+    "id": "http-012",
+    "section": "HTTP",
+    "topic": "HTTP versions",
+    "front": "Why can HTTP/1.1 pipelining cause HOL blocking?",
+    "back": "Requests can be sent in advance, but responses must be transmitted in request order.",
+    "front_uk": "Чому HTTP/1.1 pipelining може спричиняти HOL blocking?",
+    "back_uk": "Запити можна надсилати завчасно, але відповіді мають передаватися в порядку запитів."
+  },
+  {
+    "id": "http-013",
+    "section": "HTTP",
+    "topic": "HTTP versions",
+    "front": "What are an HTTP/2 frame and stream?",
+    "back": "A frame is a protocol block; a stream is a logical exchange with its own identifier and state.",
+    "front_uk": "Що таке frame і stream у HTTP/2?",
+    "back_uk": "Frame — блок протоколу; stream — логічний обмін із власним ідентифікатором і станом."
+  },
+  {
+    "id": "http-014",
+    "section": "HTTP",
+    "topic": "HTTP versions",
+    "front": "What does HTTP/2 multiplexing enable?",
+    "back": "Interleaving frames from several streams over one TCP connection.",
+    "front_uk": "Що забезпечує multiplexing у HTTP/2?",
+    "back_uk": "Чергування frames кількох потоків в одному TCP-з'єднанні."
+  },
+  {
+    "id": "http-015",
+    "section": "HTTP",
+    "topic": "HTTP versions",
+    "front": "Why does TCP loss affect multiple HTTP/2 streams?",
+    "back": "TCP withholds later bytes from the application until a missing byte range is recovered.",
+    "front_uk": "Чому втрата TCP-даних впливає на кілька HTTP/2 streams?",
+    "back_uk": "TCP не передає застосунку наступні байти, доки не відновлено пропущений діапазон."
+  },
+  {
+    "id": "http-016",
+    "section": "HTTP",
+    "topic": "HTTP versions",
+    "front": "Is HTTP/3 unreliable because it uses UDP?",
+    "back": "No. QUIC provides reliable, ordered delivery within each reliable stream over UDP.",
+    "front_uk": "Чи є HTTP/3 ненадійним через використання UDP?",
+    "back_uk": "Ні. QUIC поверх UDP забезпечує надійну впорядковану доставку в межах кожного надійного потоку."
+  },
+  {
+    "id": "http-017",
+    "section": "HTTP",
+    "topic": "HTTP versions",
+    "front": "How does QUIC reduce transport HOL blocking?",
+    "back": "Independent streams do not require one shared byte order; unaffected streams can continue receiving data.",
+    "front_uk": "Як QUIC зменшує transport HOL blocking?",
+    "back_uk": "Незалежні потоки не потребують єдиного порядку байтів; потоки без втрат можуть продовжувати отримувати дані."
+  },
+  {
+    "id": "http-018",
+    "section": "HTTP",
+    "topic": "HTTP versions",
+    "front": "Which header compression schemes do HTTP/2 and HTTP/3 use?",
+    "back": "HTTP/2 uses HPACK; HTTP/3 uses QPACK, designed for QUIC's independent streams.",
+    "front_uk": "Які механізми стиснення заголовків використовують HTTP/2 і HTTP/3?",
+    "back_uk": "HTTP/2 використовує HPACK; HTTP/3 — QPACK, адаптований до незалежних потоків QUIC."
+  },
+  {
+    "id": "http-019",
+    "section": "HTTP",
+    "topic": "HTTP versions",
+    "front": "Can HTTP/3 streams still experience blocking?",
+    "back": "Yes. QPACK dependencies, shared flow or congestion limits, and application dependencies can delay them.",
+    "front_uk": "Чи можуть HTTP/3 streams усе ще блокуватися?",
+    "back_uk": "Так. Залежності QPACK, спільні обмеження flow/congestion control та залежності застосунку можуть затримувати потоки."
+  },
+  {
+    "id": "http-020",
+    "section": "HTTP",
+    "topic": "HTTP versions",
+    "front": "What is ALPN?",
+    "back": "Application-Layer Protocol Negotiation selects an application protocol during a TLS handshake.",
+    "front_uk": "Що таке ALPN?",
+    "back_uk": "Application-Layer Protocol Negotiation — узгодження прикладного протоколу під час TLS handshake."
   }
 ]
