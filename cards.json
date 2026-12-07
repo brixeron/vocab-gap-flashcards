@@ -2590,5 +2590,32 @@
     "back": "Filter by the resource ID and authorized owner or tenant derived from trusted server context; apply the actual access policy.",
     "front_uk": "Як запит до БД може забезпечити object-level authorization?",
     "back_uk": "Фільтруй за ID ресурсу й дозволеним власником або tenant із довіреного серверного контексту; застосовуй фактичну політику доступу."
+  },
+  {
+    "id": "http-031",
+    "section": "API design",
+    "topic": "URI URL URN",
+    "front": "What are the main components of an HTTP URL?",
+    "back": "Scheme, authority (host and optional port), path, optional query and optional fragment.",
+    "front_uk": "Які основні компоненти HTTP URL?",
+    "back_uk": "Scheme, authority (host і необов'язковий port), path, необов'язкові query та fragment."
+  },
+  {
+    "id": "http-032",
+    "section": "API design",
+    "topic": "URI URL URN",
+    "front": "Is a URL fragment sent in an HTTP request target?",
+    "back": "No. The fragment is interpreted by the client and is excluded from the HTTP request target.",
+    "front_uk": "Чи передається fragment URL у HTTP request target?",
+    "back_uk": "Ні. Fragment інтерпретується клієнтом і не входить до HTTP request target."
+  },
+  {
+    "id": "http-033",
+    "section": "API design",
+    "topic": "URI URL URN",
+    "front": "What is needed to resolve a relative URI reference?",
+    "back": "A base URI; a relative reference alone does not specify a complete absolute identifier.",
+    "front_uk": "Що потрібно для розв'язання relative URI reference?",
+    "back_uk": "Base URI; відносне посилання саме по собі не визначає повного абсолютного ідентифікатора."
   }
 ]
