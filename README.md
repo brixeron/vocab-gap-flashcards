@@ -2,7 +2,7 @@
 
 [Open the mobile trainer](https://brixeron.github.io/vocab-gap-flashcards/)
 
-Version 0.17 includes **291 bilingual English–Ukrainian flashcards in 23 modules**: one introductory recall card for every topic in the 225-topic learning curriculum, plus 33 additional HTTP and URI cards (including the original 10) and 33 authentication and authorization cards. Each question and answer shows the original English and its Ukrainian translation together. Questions and answers are independently authored summaries of general technical concepts, not personal assessment transcripts. This is a recall deck, not an exhaustive textbook or a measure of mastery.
+Version 0.18 includes **293 bilingual English–Ukrainian flashcards in 23 modules**: one introductory recall card for every topic in the 225-topic learning curriculum, plus 35 additional HTTP, URI and resource API cards (including the original 10) and 33 authentication and authorization cards. Each question and answer shows the original English and its Ukrainian translation together. Questions and answers are independently authored summaries of general technical concepts, not personal assessment transcripts. This is a recall deck, not an exhaustive textbook or a measure of mastery.
 
 ## Features
 - Tap to reveal the answer, then mark the card known or missed.

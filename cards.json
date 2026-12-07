@@ -2617,5 +2617,23 @@
     "back": "A base URI; a relative reference alone does not specify a complete absolute identifier.",
     "front_uk": "Що потрібно для розв'язання relative URI reference?",
     "back_uk": "Base URI; відносне посилання саме по собі не визначає повного абсолютного ідентифікатора."
+  },
+  {
+    "id": "http-034",
+    "section": "API design",
+    "topic": "Resource CRUD API",
+    "front": "How do collection and individual resource URIs differ in a resource-oriented API?",
+    "back": "A collection URI identifies the set of items; an item URI identifies a particular member. For example, GET /devices reads the collection, while GET /devices/7 reads a member.",
+    "front_uk": "Чим відрізняються URI колекції та окремого ресурсу в resource-oriented API?",
+    "back_uk": "URI колекції ідентифікує набір елементів, а URI окремого ресурсу — конкретний елемент. Наприклад, GET /devices читає колекцію, а GET /devices/7 — її елемент."
+  },
+  {
+    "id": "http-035",
+    "section": "API design",
+    "topic": "Resource CRUD API",
+    "front": "How can a server communicate the URI of a newly created resource?",
+    "back": "Return 201 Created with a Location header identifying the new resource. The response may also include a representation of it.",
+    "front_uk": "Як сервер може повідомити URI щойно створеного ресурсу?",
+    "back_uk": "Повернути 201 Created із заголовком Location, який ідентифікує новий ресурс. Відповідь також може містити його representation."
   }
 ]
