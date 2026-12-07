@@ -2509,5 +2509,50 @@
     "back": "Send an HTTPS POST with an application/x-www-form-urlencoded body containing grant_type=refresh_token and refresh_token. A new authorization code or PKCE exchange is not required.",
     "front_uk": "Як надіслати OAuth refresh grant до token endpoint?",
     "back_uk": "Надіслати HTTPS POST із тілом application/x-www-form-urlencoded, яке містить grant_type=refresh_token та refresh_token. Новий Authorization Code або PKCE exchange не потрібен."
+  },
+  {
+    "id": "auth-025",
+    "section": "Authentication & authorization",
+    "topic": "JWT and Bearer tokens",
+    "front": "How do JWT, access token and bearer token differ?",
+    "back": "JWT is a format; access token is an API credential; bearer means possession suffices for presentation without proof of a separate key.",
+    "front_uk": "Чим відрізняються JWT, Access Token і Bearer Token?",
+    "back_uk": "JWT — формат; Access Token — credential для API; Bearer означає пред'явлення токена без доказу володіння окремим ключем."
+  },
+  {
+    "id": "auth-026",
+    "section": "Authentication & authorization",
+    "topic": "JWT and Bearer tokens",
+    "front": "Does Base64URL hide a signed JWT's payload?",
+    "back": "No. Base64URL is reversible encoding, not encryption. A signature protects integrity and authenticity, not confidentiality.",
+    "front_uk": "Чи приховує Base64URL payload підписаного JWT?",
+    "back_uk": "Ні. Base64URL — оборотне кодування, а не шифрування. Підпис захищає цілісність та автентичність, а не конфіденційність."
+  },
+  {
+    "id": "auth-027",
+    "section": "Authentication & authorization",
+    "topic": "JWT and Bearer tokens",
+    "front": "How does HS256 differ from RS256 in JWT verification?",
+    "back": "HS256 uses a shared secret for HMAC creation and verification. RS256 signs with a private key and verifies with a trusted public key.",
+    "front_uk": "Чим HS256 відрізняється від RS256 при перевірці JWT?",
+    "back_uk": "HS256 використовує спільний секрет для створення та перевірки HMAC. RS256 підписує приватним ключем, а перевіряє довіреним публічним."
+  },
+  {
+    "id": "auth-028",
+    "section": "Authentication & authorization",
+    "topic": "JWT and Bearer tokens",
+    "front": "Why must an API validate a JWT's audience even with a valid signature?",
+    "back": "A valid signature does not establish that the token was intended for this API. Reject tokens whose audience excludes the API.",
+    "front_uk": "Навіщо API перевіряє audience JWT навіть за чинного підпису?",
+    "back_uk": "Чинний підпис не доводить, що токен призначено саме цьому API. Відхиляй токени, audience яких не містить цей API."
+  },
+  {
+    "id": "auth-029",
+    "section": "Authentication & authorization",
+    "topic": "JWT and Bearer tokens",
+    "front": "Why is immediate revocation harder for self-contained JWTs?",
+    "back": "Local validation can keep accepting a signed, unexpired token. Immediate revocation needs additional state or a revocation check.",
+    "front_uk": "Чому негайне відкликання self-contained JWT складніше?",
+    "back_uk": "Локальна перевірка може й далі приймати підписаний непрострочений токен. Негайне відкликання потребує додаткового стану або перевірки відкликання."
   }
 ]
