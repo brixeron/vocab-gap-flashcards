@@ -2635,5 +2635,32 @@
     "back": "Return 201 Created with a Location header identifying the new resource. The response may also include a representation of it.",
     "front_uk": "Як сервер може повідомити URI щойно створеного ресурсу?",
     "back_uk": "Повернути 201 Created із заголовком Location, який ідентифікує новий ресурс. Відповідь також може містити його representation."
+  },
+  {
+    "id": "http-036",
+    "section": "API design",
+    "topic": "curl",
+    "front": "What is the difference between curl -i and -I?",
+    "back": "-i includes response headers with the output; -I performs an HTTP HEAD request. Options are case-sensitive.",
+    "front_uk": "Чим відрізняються curl -i та -I?",
+    "back_uk": "-i додає заголовки відповіді до виведення; -I виконує HTTP HEAD request. Регістр параметрів має значення."
+  },
+  {
+    "id": "http-037",
+    "section": "API design",
+    "topic": "curl",
+    "front": "Which HTTP method does curl select when -d is used without an explicit method?",
+    "back": "POST. Without a method-changing option the default is GET. The -d option does not automatically declare JSON.",
+    "front_uk": "Який HTTP method вибирає curl з параметром -d без явно заданого методу?",
+    "back_uk": "POST. Без параметрів, що змінюють метод, за замовчуванням використовується GET. Параметр -d не оголошує JSON автоматично."
+  },
+  {
+    "id": "http-038",
+    "section": "API design",
+    "topic": "curl",
+    "front": "What does curl --json do, and does it validate JSON?",
+    "back": "It sends data using --data-binary and sets Content-Type and Accept to application/json by default. It does not validate JSON syntax.",
+    "front_uk": "Що робить curl --json і чи перевіряє він JSON?",
+    "back_uk": "Передає дані через --data-binary і за замовчуванням встановлює Content-Type та Accept у application/json. Не перевіряє синтаксис JSON."
   }
 ]
