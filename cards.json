@@ -2554,5 +2554,41 @@
     "back": "Local validation can keep accepting a signed, unexpired token. Immediate revocation needs additional state or a revocation check.",
     "front_uk": "Чому негайне відкликання self-contained JWT складніше?",
     "back_uk": "Локальна перевірка може й далі приймати підписаний непрострочений токен. Негайне відкликання потребує додаткового стану або перевірки відкликання."
+  },
+  {
+    "id": "auth-030",
+    "section": "Authentication & authorization",
+    "topic": "BOLA / API Security",
+    "front": "Why is a UUID not sufficient protection against BOLA?",
+    "back": "An unpredictable ID is not a permission check. The server must authorize access to the specific object.",
+    "front_uk": "Чому UUID не є достатнім захистом від BOLA?",
+    "back_uk": "Непередбачуваний ID не замінює перевірку прав. Сервер має авторизувати доступ до конкретного об'єкта."
+  },
+  {
+    "id": "auth-031",
+    "section": "Authentication & authorization",
+    "topic": "BOLA / API Security",
+    "front": "How do BOLA and BFLA differ?",
+    "back": "BOLA concerns access to a specific object; BFLA concerns access to a restricted function.",
+    "front_uk": "Чим відрізняються BOLA та BFLA?",
+    "back_uk": "BOLA стосується доступу до конкретного об'єкта; BFLA — доступу до обмеженої функції."
+  },
+  {
+    "id": "auth-032",
+    "section": "Authentication & authorization",
+    "topic": "BOLA / API Security",
+    "front": "What is Broken Object Property Level Authorization (BOPLA)?",
+    "back": "An API fails to enforce permissions for reading or changing individual object properties.",
+    "front_uk": "Що таке Broken Object Property Level Authorization (BOPLA)?",
+    "back_uk": "API не перевіряє права на читання або зміну окремих властивостей об'єкта."
+  },
+  {
+    "id": "auth-033",
+    "section": "Authentication & authorization",
+    "topic": "BOLA / API Security",
+    "front": "How can a database query enforce object-level authorization?",
+    "back": "Filter by the resource ID and authorized owner or tenant derived from trusted server context; apply the actual access policy.",
+    "front_uk": "Як запит до БД може забезпечити object-level authorization?",
+    "back_uk": "Фільтруй за ID ресурсу й дозволеним власником або tenant із довіреного серверного контексту; застосовуй фактичну політику доступу."
   }
 ]
