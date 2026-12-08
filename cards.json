@@ -2788,5 +2788,41 @@
     "back": "The server may no longer recognize the retry and perform the operation again. Align the key retention period with the retry policy.",
     "front_uk": "Що станеться, якщо строк зберігання Idempotency Key закінчиться до retry?",
     "back_uk": "Сервер може не розпізнати повторний запит і виконати операцію знову. Узгоджуй строк зберігання ключа з політикою повторних запитів."
+  },
+  {
+    "id": "http-053",
+    "section": "API design",
+    "topic": "OpenAPI and contract tests",
+    "front": "How do OpenAPI and Swagger UI differ?",
+    "back": "OpenAPI specifies the HTTP API in a machine-readable format; Swagger UI renders that description as interactive documentation.",
+    "front_uk": "Чим OpenAPI відрізняється від Swagger UI?",
+    "back_uk": "OpenAPI описує HTTP API в машинозчитуваному форматі; Swagger UI відображає цей опис як інтерактивну документацію."
+  },
+  {
+    "id": "http-054",
+    "section": "API design",
+    "topic": "OpenAPI and contract tests",
+    "front": "Does declaring a response schema in OpenAPI guarantee that the server complies?",
+    "back": "No. Validate actual responses against the schema and test behavioral guarantees. A valid specification alone does not prove implementation conformance.",
+    "front_uk": "Чи гарантує опис response schema в OpenAPI, що сервер її дотримується?",
+    "back_uk": "Ні. Перевіряй фактичні відповіді за схемою та тестуй гарантовану поведінку. Валідна специфікація сама по собі не доводить відповідності реалізації."
+  },
+  {
+    "id": "http-055",
+    "section": "API design",
+    "topic": "OpenAPI and contract tests",
+    "front": "Why does consumer-driven contract testing require provider verification?",
+    "back": "A consumer test against a mock records expectations. Provider verification checks those expectations against the real provider; a passing mock test alone cannot prove compatibility.",
+    "front_uk": "Навіщо Consumer-Driven Contract Testing потребує Provider Verification?",
+    "back_uk": "Тест Consumer із mock записує очікування. Provider Verification перевіряє їх на реальному Provider; успішний тест із mock сам по собі не доводить сумісності."
+  },
+  {
+    "id": "http-056",
+    "section": "API design",
+    "topic": "OpenAPI and contract tests",
+    "front": "Does passing contract tests prove that all business logic is correct?",
+    "back": "No. They verify covered interaction expectations. Business rules, security, performance and end-to-end flows need appropriate additional tests.",
+    "front_uk": "Чи доводять успішні Contract Tests правильність усієї бізнес-логіки?",
+    "back_uk": "Ні. Вони перевіряють охоплені очікування взаємодії. Бізнес-правила, безпека, продуктивність і наскрізні сценарії потребують відповідних додаткових тестів."
   }
 ]
