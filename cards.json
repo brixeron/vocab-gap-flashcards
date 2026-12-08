@@ -2752,5 +2752,41 @@
     "back": "No. It avoids positional shifts before a stable boundary, but inserts beyond it, deletions and changes to sort keys can still affect later results. Snapshot consistency requires a separate mechanism.",
     "front_uk": "Чи гарантує Keyset Pagination незмінний snapshot між HTTP-запитами?",
     "back_uk": "Ні. Вона уникає зсувів позицій перед стабільною межею, але вставки після межі, видалення та зміни ключів сортування можуть впливати на подальші результати. Узгоджений snapshot потребує окремого механізму."
+  },
+  {
+    "id": "http-049",
+    "section": "API design",
+    "topic": "Idempotency keys",
+    "front": "Why reuse the same idempotency key on retry, but generate a new key for a new operation?",
+    "back": "The key identifies a logical operation, not a network attempt. Reusing it deduplicates retries; a new key distinguishes a separate intended effect.",
+    "front_uk": "Чому під час retry потрібен той самий Idempotency Key, а для нової операції — новий?",
+    "back_uk": "Ключ ідентифікує логічну операцію, а не мережеву спробу. Повторне використання усуває дублікати retry; новий ключ відрізняє окремий задуманий ефект."
+  },
+  {
+    "id": "http-050",
+    "section": "API design",
+    "topic": "Idempotency keys",
+    "front": "Why check the request fingerprint when an idempotency key is reused?",
+    "back": "A fingerprint of relevant request parameters detects accidental key reuse for a different operation. Reject a mismatch rather than replaying an unrelated result or performing another effect.",
+    "front_uk": "Навіщо перевіряти fingerprint запиту при повторному використанні Idempotency Key?",
+    "back_uk": "Відбиток суттєвих параметрів виявляє повторне використання ключа для іншої операції. При невідповідності відхили запит, а не повертай чужий результат чи виконуй новий ефект."
+  },
+  {
+    "id": "http-051",
+    "section": "API design",
+    "topic": "Idempotency keys",
+    "front": "Why must idempotency key reservation be atomic?",
+    "back": "Concurrent requests can both see a missing key and execute the effect twice. An atomic reservation, such as a database unique constraint with transactional coordination, prevents both from winning.",
+    "front_uk": "Чому резервування Idempotency Key має бути атомарним?",
+    "back_uk": "Конкурентні запити можуть одночасно побачити відсутність ключа та двічі виконати ефект. Атомарне резервування, наприклад обмеження UNIQUE у БД з транзакційною координацією, не дозволяє обом перемогти."
+  },
+  {
+    "id": "http-052",
+    "section": "API design",
+    "topic": "Idempotency keys",
+    "front": "What happens if an idempotency key expires before a retry?",
+    "back": "The server may no longer recognize the retry and perform the operation again. Align the key retention period with the retry policy.",
+    "front_uk": "Що станеться, якщо строк зберігання Idempotency Key закінчиться до retry?",
+    "back_uk": "Сервер може не розпізнати повторний запит і виконати операцію знову. Узгоджуй строк зберігання ключа з політикою повторних запитів."
   }
 ]
