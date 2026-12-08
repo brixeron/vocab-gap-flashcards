@@ -2662,5 +2662,32 @@
     "back": "It sends data using --data-binary and sets Content-Type and Accept to application/json by default. It does not validate JSON syntax.",
     "front_uk": "Що робить curl --json і чи перевіряє він JSON?",
     "back_uk": "Передає дані через --data-binary і за замовчуванням встановлює Content-Type та Accept у application/json. Не перевіряє синтаксис JSON."
+  },
+  {
+    "id": "http-039",
+    "section": "API design",
+    "topic": "JSON payloads",
+    "front": "How do JSON serialization and deserialization differ?",
+    "back": "Serialization converts a data structure into JSON text; deserialization parses JSON text into a data structure. In Python, json.dumps() and json.loads() perform these operations.",
+    "front_uk": "Чим відрізняються JSON serialization та deserialization?",
+    "back_uk": "Serialization перетворює структуру даних у JSON-текст; deserialization розбирає JSON-текст у структуру даних. У Python ці операції виконують json.dumps() та json.loads()."
+  },
+  {
+    "id": "http-040",
+    "section": "API design",
+    "topic": "JSON payloads",
+    "front": "Why can a JSON document pass schema validation but fail business validation?",
+    "back": "A schema checks the shape, types and declared constraints of the data. A business rule may depend on current system state, such as available inventory.",
+    "front_uk": "Чому JSON-документ може пройти schema validation, але не пройти business validation?",
+    "back_uk": "Схема перевіряє структуру, типи та задекларовані обмеження даних. Бізнес-правило може залежати від поточного стану системи, наприклад доступного залишку товару."
+  },
+  {
+    "id": "http-041",
+    "section": "API design",
+    "topic": "JSON payloads",
+    "front": "Does declaring a property in JSON Schema's properties make it mandatory?",
+    "back": "No. Use required to require its presence; the property's own schema determines which values are valid, including whether null is allowed.",
+    "front_uk": "Чи робить оголошення властивості в properties JSON Schema її обов'язковою?",
+    "back_uk": "Ні. Для обов'язкової наявності використовують required; схема самої властивості визначає допустимі значення, включно з тим, чи дозволено null."
   }
 ]
