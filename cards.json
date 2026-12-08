@@ -2707,5 +2707,23 @@
     "back": "detail is human-readable and may change or be localized. Use the stable type identifier or a documented machine-readable extension for program logic.",
     "front_uk": "Чому API-клієнт не повинен визначати свою логіку за текстом поля detail у Problem Details?",
     "back_uk": "detail призначене для людини й може змінюватися або локалізуватися. Для програмної логіки використовуй стабільний ідентифікатор type або задокументоване machine-readable extension."
+  },
+  {
+    "id": "http-044",
+    "section": "API design",
+    "topic": "API versioning",
+    "front": "Can an API change be breaking without altering the JSON field names or types?",
+    "back": "Yes. Changing units, defaults, meanings or guaranteed behavior can break existing clients even when the JSON shape is unchanged.",
+    "front_uk": "Чи може зміна API бути breaking change без зміни імен або типів JSON-полів?",
+    "back_uk": "Так. Зміна одиниць вимірювання, значень за замовчуванням, семантики або гарантованої поведінки може зламати існуючих клієнтів навіть за незмінної структури JSON."
+  },
+  {
+    "id": "http-045",
+    "section": "API design",
+    "topic": "API versioning",
+    "front": "How can a backend support two incompatible API versions without duplicating all business logic?",
+    "back": "Keep separate version-specific interface adapters and serializers over shared domain/application logic where their semantics permit. Preserve each supported contract, test both, and provide a migration path.",
+    "front_uk": "Як підтримувати дві несумісні версії API без дублювання всієї бізнес-логіки?",
+    "back_uk": "Використовуй окремі adapters і serializers для контрактів версій над спільною доменною та прикладною логікою там, де це дозволяє семантика. Зберігай кожен підтримуваний контракт, тестуй обидва та надавай шлях міграції."
   }
 ]
