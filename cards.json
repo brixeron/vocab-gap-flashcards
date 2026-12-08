@@ -2689,5 +2689,23 @@
     "back": "No. Use required to require its presence; the property's own schema determines which values are valid, including whether null is allowed.",
     "front_uk": "Чи робить оголошення властивості в properties JSON Schema її обов'язковою?",
     "back_uk": "Ні. Для обов'язкової наявності використовують required; схема самої властивості визначає допустимі значення, включно з тим, чи дозволено null."
+  },
+  {
+    "id": "http-042",
+    "section": "API design",
+    "topic": "API error contracts",
+    "front": "In RFC 9457 Problem Details, how do type and instance differ?",
+    "back": "type identifies the problem category with a URI reference; instance identifies one specific occurrence of that problem. The JSON media type is application/problem+json.",
+    "front_uk": "Чим відрізняються type та instance у Problem Details за RFC 9457?",
+    "back_uk": "type ідентифікує категорію проблеми за допомогою URI reference; instance ідентифікує конкретний випадок цієї проблеми. Медіатип JSON — application/problem+json."
+  },
+  {
+    "id": "http-043",
+    "section": "API design",
+    "topic": "API error contracts",
+    "front": "Why should an API client not branch on the text of Problem Details' detail field?",
+    "back": "detail is human-readable and may change or be localized. Use the stable type identifier or a documented machine-readable extension for program logic.",
+    "front_uk": "Чому API-клієнт не повинен визначати свою логіку за текстом поля detail у Problem Details?",
+    "back_uk": "detail призначене для людини й може змінюватися або локалізуватися. Для програмної логіки використовуй стабільний ідентифікатор type або задокументоване machine-readable extension."
   }
 ]
