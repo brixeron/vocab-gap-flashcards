@@ -2725,5 +2725,32 @@
     "back": "Keep separate version-specific interface adapters and serializers over shared domain/application logic where their semantics permit. Preserve each supported contract, test both, and provide a migration path.",
     "front_uk": "Як підтримувати дві несумісні версії API без дублювання всієї бізнес-логіки?",
     "back_uk": "Використовуй окремі adapters і serializers для контрактів версій над спільною доменною та прикладною логікою там, де це дозволяє семантика. Зберігай кожен підтримуваний контракт, тестуй обидва та надавай шлях міграції."
+  },
+  {
+    "id": "http-046",
+    "section": "API design",
+    "topic": "Pagination",
+    "front": "Why can concurrent inserts or deletes cause duplicate or missing results with offset pagination?",
+    "back": "Changes before the page boundary shift row positions. Keyset pagination resumes after a stable unique ordering key instead, so such shifts do not change its boundary.",
+    "front_uk": "Чому конкурентні INSERT або DELETE можуть спричинити дублікати чи пропуски в Offset Pagination?",
+    "back_uk": "Зміни перед межею сторінки зсувають позиції рядків. Keyset Pagination продовжує після стабільного унікального ключа сортування, тому такі зсуви не змінюють її межу."
+  },
+  {
+    "id": "http-047",
+    "section": "API design",
+    "topic": "Pagination",
+    "front": "Why does keyset pagination ordered by a non-unique timestamp need a unique tie-breaker?",
+    "back": "Rows can share a timestamp. Include a unique key such as id in both ORDER BY and the cursor boundary to make the order deterministic and avoid skipping tied rows.",
+    "front_uk": "Чому Keyset Pagination із сортуванням за неунікальним timestamp потребує унікального tie-breaker?",
+    "back_uk": "Рядки можуть мати однаковий timestamp. Додай унікальний ключ, наприклад id, в ORDER BY та межу cursor, щоб порядок був однозначним і рядки з однаковим timestamp не пропускалися."
+  },
+  {
+    "id": "http-048",
+    "section": "API design",
+    "topic": "Pagination",
+    "front": "Does keyset pagination guarantee an unchanged snapshot across HTTP requests?",
+    "back": "No. It avoids positional shifts before a stable boundary, but inserts beyond it, deletions and changes to sort keys can still affect later results. Snapshot consistency requires a separate mechanism.",
+    "front_uk": "Чи гарантує Keyset Pagination незмінний snapshot між HTTP-запитами?",
+    "back_uk": "Ні. Вона уникає зсувів позицій перед стабільною межею, але вставки після межі, видалення та зміни ключів сортування можуть впливати на подальші результати. Узгоджений snapshot потребує окремого механізму."
   }
 ]
