@@ -2860,5 +2860,32 @@
     "back": "It preserves module boundaries while avoiding much of the network, data coordination and operational complexity of distributed services.",
     "front_uk": "Чому Modular Monolith часто є хорошою початковою архітектурою?",
     "back_uk": "Він зберігає межі модулів, уникаючи значної частини мережевої складності, координації даних і витрат експлуатації розподілених сервісів."
+  },
+  {
+    "id": "micro-004",
+    "section": "Microservices",
+    "topic": "Service Discovery",
+    "front": "How do client-side and server-side service discovery differ?",
+    "back": "In client-side discovery the consumer selects an endpoint from discovered instances. In server-side discovery a network intermediary selects and forwards to an endpoint.",
+    "front_uk": "Чим відрізняються Client-Side та Server-Side Service Discovery?",
+    "back_uk": "У Client-Side Consumer вибирає endpoint зі знайдених екземплярів. У Server-Side мережевий посередник вибирає endpoint і пересилає запит."
+  },
+  {
+    "id": "micro-005",
+    "section": "Microservices",
+    "topic": "Service Discovery",
+    "front": "Why are health checks useful in service discovery?",
+    "back": "They help exclude unhealthy or unready instances from new traffic, but delayed updates mean failures remain possible.",
+    "front_uk": "Навіщо Health Checks у Service Discovery?",
+    "back_uk": "Вони допомагають виключити несправні або неготові екземпляри з нового трафіку, але через затримки оновлень збої все одно можливі."
+  },
+  {
+    "id": "micro-006",
+    "section": "Microservices",
+    "topic": "Service Discovery",
+    "front": "How do discovery and load balancing differ?",
+    "back": "Discovery finds available service endpoints. Load balancing selects an endpoint for traffic.",
+    "front_uk": "Чим Service Discovery відрізняється від Load Balancing?",
+    "back_uk": "Service Discovery знаходить доступні endpoint сервісу. Load Balancing вибирає endpoint для трафіку."
   }
 ]
