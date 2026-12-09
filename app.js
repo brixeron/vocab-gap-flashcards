@@ -34,6 +34,11 @@ function load(){
   }catch{warnStorage();}
 }
 function save(){if(!storageOK)return;try{localStorage.setItem(KEY,JSON.stringify({reviews,theme,section,focusIds}));}catch{warnStorage();}}
+function finishImport(){
+  save();
+  // Keep the import link when persistence is unavailable. Otherwise, avoid re-importing on every refresh.
+  if(storageOK){try{history.replaceState(null,"",location.pathname+location.search);}catch{}}
+}
 function isDue(c,now=Date.now()){return !reviews[c.id]||reviews[c.id].due<=now;}
 function isMissed(c){return reviews[c.id]?.rating==="missed";}
 function scopedCards(){
@@ -118,11 +123,11 @@ async function init(){
     if(!Array.isArray(data)||!data.length||data.some(c=>!c||!["id","section","topic","front","back","front_uk","back_uk"].every(k=>typeof c[k]==="string"&&c[k]))||new Set(data.map(c=>c.id)).size!==data.length)throw Error("Invalid deck");
     cards=data;focusIds=validFocus(focusIds,cards);
     const imported=importFocus();populateSections();ready=true;
-    if(imported){save();start("all");}else start("due");
+    if(imported){finishImport();start("all");}else start("due");
   }catch{message("Не вдалося завантажити картки","Перевір підключення до інтернету та повтори спробу.","Спробувати ще раз",init);}
 }
 init();
-window.addEventListener("hashchange",()=>{if(ready&&importFocus()){populateSections();save();start("all");}});
+window.addEventListener("hashchange",()=>{if(ready&&importFocus()){populateSections();finishImport();start("all");}});
 
 /* Installation and offline readiness are independent of review storage. */
 let installPrompt=null, registration=null, applyUpdate=false, workerReady=false, workerFailed=false;
