@@ -2,7 +2,21 @@
 const $=id=>document.getElementById(id);
 const KEY="vocab-gap-flashcards:v1", DAY=86400000, INTERVALS=[1,3,7,14,30,60,120];
 let cards=[], reviews=Object.create(null), queue=[], index=0, revealed=false, ready=false, mode="due";
-let correct=0, missed=0, theme=null, storageOK=true, section="";
+let correct=0, missed=0, theme=null, storageOK=true, section="", focusIds=[];
+const FOCUS="@focus";
+const CARD_ID=/^(?:http|gap|auth|micro)-[0-9]+$/;
+function validFocus(ids,deck){
+  if(!Array.isArray(ids))return [];
+  const known=new Set(deck.map(c=>c.id));
+  return [...new Set(ids.filter(id=>typeof id==="string"&&CARD_ID.test(id)&&known.has(id)))];
+}
+function importFocus(){
+  const params=new URLSearchParams(location.hash.slice(1));
+  if(!params.has("focus"))return false;
+  const ids=validFocus((params.get("focus")||"").split(","),cards);
+  if(!ids.length)return false;
+  focusIds=ids;section=FOCUS;return true;
+}
 function warnStorage(){storageOK=false;$("storage-warning").hidden=false;}
 function load(){
   try{
@@ -10,18 +24,22 @@ function load(){
     if(saved&&typeof saved==="object"){
       if(["light","dark"].includes(saved.theme))theme=saved.theme;
       if(typeof saved.section==="string")section=saved.section;
+      if(Array.isArray(saved.focusIds))focusIds=saved.focusIds.filter(id=>typeof id==="string"&&CARD_ID.test(id));
       if(saved.reviews&&typeof saved.reviews==="object"&&!Array.isArray(saved.reviews)){
         for(const [id,r] of Object.entries(saved.reviews)){
-          if(/^(?:http|gap|auth)-[0-9]+$/.test(id)&&r&&Number.isFinite(r.due)&&Number.isInteger(r.streak)&&r.streak>=0&&r.streak<=INTERVALS.length&&["known","missed"].includes(r.rating))reviews[id]=r;
+          if(CARD_ID.test(id)&&r&&Number.isFinite(r.due)&&Number.isInteger(r.streak)&&r.streak>=0&&r.streak<=INTERVALS.length&&["known","missed"].includes(r.rating))reviews[id]=r;
         }
       }
     }
   }catch{warnStorage();}
 }
-function save(){if(!storageOK)return;try{localStorage.setItem(KEY,JSON.stringify({reviews,theme,section}));}catch{warnStorage();}}
+function save(){if(!storageOK)return;try{localStorage.setItem(KEY,JSON.stringify({reviews,theme,section,focusIds}));}catch{warnStorage();}}
 function isDue(c,now=Date.now()){return !reviews[c.id]||reviews[c.id].due<=now;}
 function isMissed(c){return reviews[c.id]?.rating==="missed";}
-function scopedCards(){return section?cards.filter(c=>c.section===section):cards;}
+function scopedCards(){
+  if(section===FOCUS){const byId=new Map(cards.map(c=>[c.id,c]));return focusIds.map(id=>byId.get(id)).filter(Boolean);}
+  return section?cards.filter(c=>c.section===section):cards;
+}
 function refreshStats(){
   const now=Date.now(), scope=scopedCards();
   $("total").textContent=scope.length;
@@ -35,8 +53,9 @@ function populateSections(){
   select.replaceChildren();
   const add=(value,label)=>{const option=document.createElement("option");option.value=value;option.textContent=label;select.append(option);};
   add("","All topics ("+cards.length+")");
+  if(focusIds.length)add(FOCUS,"Пріоритетна підколода ("+focusIds.length+")");
   for(const [name,count] of counts)add(name,name+" ("+count+")");
-  if(section&&!counts.has(section))section="";
+  if(section===FOCUS?!focusIds.length:section&&!counts.has(section))section="";
   select.value=section;select.disabled=false;
 }
 function message(title,detail,label,action){
@@ -94,13 +113,16 @@ $("card").addEventListener("click",()=>{revealed=!revealed;render();});
 $("know").addEventListener("click",()=>rate(true));$("miss").addEventListener("click",()=>rate(false));
 async function init(){
   try{
-    const response=await fetch("./cards.json?v=28");if(!response.ok)throw Error("HTTP "+response.status);
+    const response=await fetch("./cards.json?v=29");if(!response.ok)throw Error("HTTP "+response.status);
     const data=await response.json();
     if(!Array.isArray(data)||!data.length||data.some(c=>!c||!["id","section","topic","front","back","front_uk","back_uk"].every(k=>typeof c[k]==="string"&&c[k]))||new Set(data.map(c=>c.id)).size!==data.length)throw Error("Invalid deck");
-    cards=data;populateSections();ready=true;start("due");
+    cards=data;focusIds=validFocus(focusIds,cards);
+    const imported=importFocus();populateSections();ready=true;
+    if(imported){save();start("all");}else start("due");
   }catch{message("Не вдалося завантажити картки","Перевір підключення до інтернету та повтори спробу.","Спробувати ще раз",init);}
 }
 init();
+window.addEventListener("hashchange",()=>{if(ready&&importFocus()){populateSections();save();start("all");}});
 
 /* Installation and offline readiness are independent of review storage. */
 let installPrompt=null, registration=null, applyUpdate=false, workerReady=false, workerFailed=false;
