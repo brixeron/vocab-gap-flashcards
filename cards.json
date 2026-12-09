@@ -2824,5 +2824,14 @@
     "back": "No. They verify covered interaction expectations. Business rules, security, performance and end-to-end flows need appropriate additional tests.",
     "front_uk": "Чи доводять успішні Contract Tests правильність усієї бізнес-логіки?",
     "back_uk": "Ні. Вони перевіряють охоплені очікування взаємодії. Бізнес-правила, безпека, продуктивність і наскрізні сценарії потребують відповідних додаткових тестів."
+  },
+  {
+    "id": "http-057",
+    "section": "API design",
+    "topic": "OpenAPI and contract tests",
+    "front": "How is an OpenAPI file different from a Pact contract file in testing?",
+    "back": "OpenAPI describes the API generally and feeds schema-based tests. A Pact file records a specific consumer's expected interactions and is used by provider verification.",
+    "front_uk": "Чим відрізняються OpenAPI-файл і Pact Contract під час тестування?",
+    "back_uk": "OpenAPI описує API загалом і використовується в тестах на основі схеми. Pact-файл фіксує очікування конкретного Consumer та використовується під час Provider Verification."
   }
 ]
