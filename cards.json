@@ -2833,5 +2833,32 @@
     "back": "OpenAPI describes the API generally and feeds schema-based tests. A Pact file records a specific consumer's expected interactions and is used by provider verification.",
     "front_uk": "Чим відрізняються OpenAPI-файл і Pact Contract під час тестування?",
     "back_uk": "OpenAPI описує API загалом і використовується в тестах на основі схеми. Pact-файл фіксує очікування конкретного Consumer та використовується під час Provider Verification."
+  },
+  {
+    "id": "micro-001",
+    "section": "Microservices",
+    "topic": "Microservices architecture",
+    "front": "How does scaling a microservice differ from scaling a monolith?",
+    "back": "A microservice can be replicated independently; scaling a monolith typically replicates the whole application.",
+    "front_uk": "Чим масштабування мікросервісу відрізняється від масштабування моноліту?",
+    "back_uk": "Мікросервіс можна реплікувати незалежно; масштабування моноліту зазвичай реплікує весь застосунок."
+  },
+  {
+    "id": "micro-002",
+    "section": "Microservices",
+    "topic": "Microservices architecture",
+    "front": "What is a distributed monolith?",
+    "back": "Separately running services that remain so tightly coupled that releases or changes must be coordinated as a single unit.",
+    "front_uk": "Що таке Distributed Monolith?",
+    "back_uk": "Окремо запущені сервіси з настільки сильними залежностями, що релізи або зміни доводиться координувати як єдине ціле."
+  },
+  {
+    "id": "micro-003",
+    "section": "Microservices",
+    "topic": "Microservices architecture",
+    "front": "Why is a modular monolith often a good starting architecture?",
+    "back": "It preserves module boundaries while avoiding much of the network, data coordination and operational complexity of distributed services.",
+    "front_uk": "Чому Modular Monolith часто є хорошою початковою архітектурою?",
+    "back_uk": "Він зберігає межі модулів, уникаючи значної частини мережевої складності, координації даних і витрат експлуатації розподілених сервісів."
   }
 ]
