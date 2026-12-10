@@ -2914,5 +2914,32 @@
     "back": "No. Backend services must enforce authorization for their business operations and specific resources within the system's trust model.",
     "front_uk": "Чи замінює Authentication в API Gateway авторизацію конкретних ресурсів?",
     "back_uk": "Ні. Backend-сервіси мають забезпечувати авторизацію бізнес-операцій та конкретних ресурсів у межах моделі довіри системи."
+  },
+  {
+    "id": "micro-010",
+    "section": "Microservices",
+    "topic": "Resilience",
+    "front": "What are the three states of a circuit breaker?",
+    "back": "CLOSED permits calls and tracks failures. OPEN rejects ordinary calls without contacting the dependency. HALF-OPEN permits limited probes to test recovery.",
+    "front_uk": "Які три стани Circuit Breaker?",
+    "back_uk": "CLOSED дозволяє виклики й відстежує відмови. OPEN відхиляє звичайні виклики без звернення до залежності. HALF-OPEN дозволяє обмежені пробні виклики для перевірки відновлення."
+  },
+  {
+    "id": "micro-011",
+    "section": "Microservices",
+    "topic": "Resilience",
+    "front": "Why combine exponential backoff with jitter?",
+    "back": "Backoff spaces out retry attempts with increasing delays; jitter varies those delays randomly so consumers do not retry in synchronized bursts.",
+    "front_uk": "Навіщо поєднувати Exponential Backoff та Jitter?",
+    "back_uk": "Backoff збільшує паузи між спробами; Jitter випадково варіює ці паузи, щоб Consumer не повторювали запити синхронними сплесками."
+  },
+  {
+    "id": "micro-012",
+    "section": "Microservices",
+    "topic": "Resilience",
+    "front": "Why limit retries and coordinate the retry policy across service layers?",
+    "back": "Retries consume time and resources and can amplify downstream load multiplicatively when several layers retry. Limit attempts and respect a total deadline.",
+    "front_uk": "Навіщо обмежувати Retries та узгоджувати їхню політику між шарами сервісів?",
+    "back_uk": "Повтори споживають час і ресурси, а повтори на кількох шарах можуть кратно збільшити навантаження на залежність. Обмежуй кількість спроб і враховуй загальний deadline."
   }
 ]

@@ -140,7 +140,7 @@ $("focus-prev").addEventListener("click",()=>navigateFocus(-1));
 $("focus-next").addEventListener("click",()=>navigateFocus(1));
 async function init(){
   try{
-    const response=await fetch("./cards.json?v=33");if(!response.ok)throw Error("HTTP "+response.status);
+    const response=await fetch("./cards.json?v=34");if(!response.ok)throw Error("HTTP "+response.status);
     const data=await response.json();
     if(!Array.isArray(data)||!data.length||data.some(c=>!c||!["id","section","topic","front","back","front_uk","back_uk"].every(k=>typeof c[k]==="string"&&c[k]))||new Set(data.map(c=>c.id)).size!==data.length)throw Error("Invalid deck");
     cards=data;focusIds=validFocus(focusIds,cards);
