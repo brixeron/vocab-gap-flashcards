@@ -2896,5 +2896,23 @@
     "back": "It simplifies consumers, including those written in different languages, but adds an infrastructure dependency that may introduce latency, bottlenecks or failures.",
     "front_uk": "Який Trade-off у Server-Side Service Discovery?",
     "back_uk": "Він спрощує Consumer, зокрема написані різними мовами, але додає інфраструктурну залежність, яка може спричинити затримки, вузькі місця або відмови."
+  },
+  {
+    "id": "micro-008",
+    "section": "Microservices",
+    "topic": "API Gateway and BFF",
+    "front": "When are separate Backends for Frontends useful?",
+    "back": "When different clients need substantially different response shapes or aggregation. Separate BFFs add development, deployment and maintenance costs.",
+    "front_uk": "Коли доречні окремі Backend for Frontend?",
+    "back_uk": "Коли різні клієнти потребують суттєво різних структур відповіді або агрегації. Окремі BFF збільшують витрати на розробку, розгортання та підтримку."
+  },
+  {
+    "id": "micro-009",
+    "section": "Microservices",
+    "topic": "API Gateway and BFF",
+    "front": "Does authentication at an API gateway replace resource-level authorization?",
+    "back": "No. Backend services must enforce authorization for their business operations and specific resources within the system's trust model.",
+    "front_uk": "Чи замінює Authentication в API Gateway авторизацію конкретних ресурсів?",
+    "back_uk": "Ні. Backend-сервіси мають забезпечувати авторизацію бізнес-операцій та конкретних ресурсів у межах моделі довіри системи."
   }
 ]
