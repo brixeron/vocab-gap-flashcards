@@ -2941,5 +2941,50 @@
     "back": "Retries consume time and resources and can amplify downstream load multiplicatively when several layers retry. Limit attempts and respect a total deadline.",
     "front_uk": "Навіщо обмежувати Retries та узгоджувати їхню політику між шарами сервісів?",
     "back_uk": "Повтори споживають час і ресурси, а повтори на кількох шарах можуть кратно збільшити навантаження на залежність. Обмежуй кількість спроб і враховуй загальний deadline."
+  },
+  {
+    "id": "micro-013",
+    "section": "Microservices",
+    "topic": "Messaging and events",
+    "front": "What does a message broker do?",
+    "back": "It accepts messages, routes them to configured destinations and delivers or makes them available to consumers. Queues can buffer work while consumers are unavailable, subject to durability and capacity.",
+    "front_uk": "Що робить Message Broker?",
+    "back_uk": "Приймає повідомлення, маршрутизує до налаштованих місць призначення і доставляє або робить доступними для Consumer. Черги можуть накопичувати роботу за недоступності Consumer, у межах гарантій збереження та місткості."
+  },
+  {
+    "id": "micro-014",
+    "section": "Microservices",
+    "topic": "Messaging and events",
+    "front": "How do competing consumers differ from publish/subscribe?",
+    "back": "Competing consumers share work from one queue; independent subscriptions can each receive the same published event. Each subscription may itself have multiple competing workers.",
+    "front_uk": "Чим Competing Consumers відрізняються від Publish/Subscribe?",
+    "back_uk": "Competing Consumers розподіляють роботу з однієї черги; незалежні підписки можуть отримати ту саму опубліковану подію кожна. Усередині кожної підписки також можуть працювати кілька конкуруючих Worker."
+  },
+  {
+    "id": "micro-015",
+    "section": "Microservices",
+    "topic": "Messaging and events",
+    "front": "How does a publisher confirm differ from a consumer acknowledgement?",
+    "back": "A publisher confirm reports the broker's acceptance under the configured guarantees; a consumer ACK reports delivery or processing progress under the protocol. Broker acceptance does not prove business processing completed.",
+    "front_uk": "Чим Publisher Confirm відрізняється від Consumer ACK?",
+    "back_uk": "Publisher Confirm підтверджує приймання брокером за налаштованими гарантіями; Consumer ACK підтверджує доставку або прогрес обробки за протоколом. Приймання брокером не доводить завершення бізнес-обробки."
+  },
+  {
+    "id": "micro-016",
+    "section": "Microservices",
+    "topic": "Messaging and events",
+    "front": "What is the difference between an event and a command?",
+    "back": "An event describes a fact that has happened. A command expresses an intent to perform an action and may fail or be rejected. Both can be transmitted as messages.",
+    "front_uk": "Чим Event відрізняється від Command?",
+    "back_uk": "Event описує факт, який уже відбувся. Command виражає намір виконати дію, яку може бути відхилено або не виконано. Обидва можуть передаватися як повідомлення."
+  },
+  {
+    "id": "micro-017",
+    "section": "Microservices",
+    "topic": "Messaging and events",
+    "front": "Why can an at-least-once delivery produce duplicate business effects?",
+    "back": "A consumer may commit a local change and fail before ACK, causing redelivery. An idempotent consumer can register the event ID and apply the local change in one transaction; external effects need their own guarantees.",
+    "front_uk": "Чому At-least-once delivery може спричинити дублювання бізнес-ефекту?",
+    "back_uk": "Consumer може зафіксувати локальну зміну й зазнати збою до ACK, спричинивши повторну доставку. Idempotent Consumer може зареєструвати ID події та виконати локальну зміну в одній транзакції; зовнішні ефекти потребують власних гарантій."
   }
 ]
