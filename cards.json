@@ -2986,5 +2986,59 @@
     "back": "A consumer may commit a local change and fail before ACK, causing redelivery. An idempotent consumer can register the event ID and apply the local change in one transaction; external effects need their own guarantees.",
     "front_uk": "Чому At-least-once delivery може спричинити дублювання бізнес-ефекту?",
     "back_uk": "Consumer може зафіксувати локальну зміну й зазнати збою до ACK, спричинивши повторну доставку. Idempotent Consumer може зареєструвати ID події та виконати локальну зміну в одній транзакції; зовнішні ефекти потребують власних гарантій."
+  },
+  {
+    "id": "micro-018",
+    "section": "Microservices",
+    "topic": "Saga and Transactional Outbox",
+    "front": "What is the dual-write problem?",
+    "back": "A database commit and message publication are separate writes. A failure between them can leave a committed change without an event, or an event for a change that never commits.",
+    "front_uk": "Що таке Dual Write Problem?",
+    "back_uk": "Запис у БД та публікація повідомлення — окремі операції. Збій між ними може залишити зафіксовану зміну без події або подію про зміну, яка не була зафіксована."
+  },
+  {
+    "id": "micro-019",
+    "section": "Microservices",
+    "topic": "Saga and Transactional Outbox",
+    "front": "How does Transactional Outbox work?",
+    "back": "Store the business change and its outgoing message in one local transaction. A relay later reads committed outbox records and publishes them to the broker.",
+    "front_uk": "Як працює Transactional Outbox?",
+    "back_uk": "Бізнес-зміна та вихідне повідомлення записуються в одній локальній транзакції. Згодом Relay читає зафіксовані записи Outbox і публікує їх у Broker."
+  },
+  {
+    "id": "micro-020",
+    "section": "Microservices",
+    "topic": "Saga and Transactional Outbox",
+    "front": "Why may an Outbox relay publish a message twice?",
+    "back": "It can publish successfully but crash before marking the record published. On recovery it may publish again. Keep a stable event ID and make consumers idempotent.",
+    "front_uk": "Чому Outbox Relay може опублікувати повідомлення двічі?",
+    "back_uk": "Він може успішно опублікувати повідомлення, але зупинитися до позначення запису опублікованим. Після відновлення можливий повтор. Зберігай незмінний ID події та забезпечуй ідемпотентність Consumer."
+  },
+  {
+    "id": "micro-021",
+    "section": "Microservices",
+    "topic": "Saga and Transactional Outbox",
+    "front": "How is a compensating transaction different from rollback?",
+    "back": "Rollback undoes uncommitted changes. A compensation is a new committed business operation that counteracts a prior committed step, such as releasing a reservation or issuing a refund.",
+    "front_uk": "Чим Compensating Transaction відрізняється від Rollback?",
+    "back_uk": "Rollback скасовує незафіксовані зміни. Компенсація — нова зафіксована бізнес-операція, яка компенсує попередній зафіксований крок, наприклад звільнення резерву чи повернення коштів."
+  },
+  {
+    "id": "micro-022",
+    "section": "Microservices",
+    "topic": "Saga and Transactional Outbox",
+    "front": "How do Saga choreography and orchestration differ?",
+    "back": "In choreography, participants react to events and determine their own next actions. In orchestration, a coordinator maintains workflow state and directs steps and compensations.",
+    "front_uk": "Чим Saga Choreography відрізняється від Orchestration?",
+    "back_uk": "У Choreography учасники реагують на події й самі визначають свої наступні дії. У Orchestration координатор зберігає стан процесу та керує кроками й компенсаціями."
+  },
+  {
+    "id": "micro-023",
+    "section": "Microservices",
+    "topic": "Saga and Transactional Outbox",
+    "front": "Does Database per Service require a separate physical database server?",
+    "back": "No. It primarily requires private data ownership and controlled access. Private schemas or databases may share an instance; separate instances offer greater infrastructure isolation at higher operational cost.",
+    "front_uk": "Чи вимагає Database per Service окремого фізичного сервера БД?",
+    "back_uk": "Ні. Насамперед потрібні приватна власність на дані та контроль доступу. Приватні схеми або БД можуть використовувати спільний інстанс; окремі інстанси дають більшу інфраструктурну ізоляцію ціною складнішої експлуатації."
   }
 ]
