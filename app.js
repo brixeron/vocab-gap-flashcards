@@ -4,7 +4,7 @@ const KEY="vocab-gap-flashcards:v1", DAY=86400000, INTERVALS=[1,3,7,14,30,60,120
 let cards=[], reviews=Object.create(null), queue=[], index=0, revealed=false, ready=false, mode="due";
 let correct=0, missed=0, theme=null, storageOK=true, section="", focusIds=[], focusConfigured=false;
 const FOCUS="@focus";
-const CARD_ID=/^(?:http|gap|auth|micro)-[0-9]+$/;
+const CARD_ID=/^(?:http|gap|auth|micro|oop)-[0-9]+$/;
 function validFocus(ids,deck){
   if(!Array.isArray(ids))return [];
   const known=new Set(deck.map(c=>c.id));
@@ -140,7 +140,7 @@ $("focus-prev").addEventListener("click",()=>navigateFocus(-1));
 $("focus-next").addEventListener("click",()=>navigateFocus(1));
 async function init(){
   try{
-    const response=await fetch("./cards.json?v=36");if(!response.ok)throw Error("HTTP "+response.status);
+    const response=await fetch("./cards.json?v=37");if(!response.ok)throw Error("HTTP "+response.status);
     const data=await response.json();
     if(!Array.isArray(data)||!data.length||data.some(c=>!c||!["id","section","topic","front","back","front_uk","back_uk"].every(k=>typeof c[k]==="string"&&c[k]))||new Set(data.map(c=>c.id)).size!==data.length)throw Error("Invalid deck");
     cards=data;focusIds=validFocus(focusIds,cards);

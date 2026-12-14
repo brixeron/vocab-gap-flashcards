@@ -3040,5 +3040,23 @@
     "back": "No. It primarily requires private data ownership and controlled access. Private schemas or databases may share an instance; separate instances offer greater infrastructure isolation at higher operational cost.",
     "front_uk": "Чи вимагає Database per Service окремого фізичного сервера БД?",
     "back_uk": "Ні. Насамперед потрібні приватна власність на дані та контроль доступу. Приватні схеми або БД можуть використовувати спільний інстанс; окремі інстанси дають більшу інфраструктурну ізоляцію ціною складнішої експлуатації."
+  },
+  {
+    "id": "gap-226",
+    "section": "OOP",
+    "topic": "Encapsulation and Information Hiding",
+    "front": "What are the distinct goals of encapsulation and information hiding?",
+    "back": "Encapsulation organizes state and behavior behind a controlled boundary; information hiding keeps changeable implementation decisions out of client dependencies.",
+    "front_uk": "Чим відрізняються цілі Encapsulation та Information Hiding?",
+    "back_uk": "Інкапсуляція організує стан і поведінку за контрольованою межею; Information Hiding не дає клієнтам залежати від змінюваних рішень реалізації."
+  },
+  {
+    "id": "oop-001",
+    "section": "OOP",
+    "topic": "Encapsulation and Information Hiding",
+    "front": "Why can a read-only accessor leak mutable state?",
+    "back": "A returned reference to an internal mutable collection lets clients modify it outside the intended operations. Return an appropriate independent snapshot or immutable representation instead; shallow copies do not isolate nested mutable values.",
+    "front_uk": "Чому навіть getter без setter може спричинити витік mutable state?",
+    "back_uk": "Посилання на внутрішню змінювану колекцію дозволяє клієнтам змінювати її поза передбаченими операціями. Повертай відповідний незалежний snapshot або незмінюване представлення; shallow copy не ізолює вкладені змінювані значення."
   }
 ]
