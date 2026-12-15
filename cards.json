@@ -3046,9 +3046,9 @@
     "section": "OOP",
     "topic": "Encapsulation and Information Hiding",
     "front": "What are the distinct goals of encapsulation and information hiding?",
-    "back": "Encapsulation organizes state and behavior behind a controlled boundary; information hiding keeps changeable implementation decisions out of client dependencies.",
+    "back": "Encapsulation combines data with operations that control and preserve valid object state; information hiding keeps clients independent of changeable implementation details as long as the public contract is preserved.",
     "front_uk": "Чим відрізняються цілі Encapsulation та Information Hiding?",
-    "back_uk": "Інкапсуляція організує стан і поведінку за контрольованою межею; Information Hiding не дає клієнтам залежати від змінюваних рішень реалізації."
+    "back_uk": "Інкапсуляція об'єднує дані з операціями, які контролюють і зберігають коректний стан об'єкта; Information Hiding дозволяє клієнтам не залежати від змінюваних деталей реалізації, якщо публічний контракт збережено."
   },
   {
     "id": "oop-001",
@@ -3058,5 +3058,14 @@
     "back": "A returned reference to an internal mutable collection lets clients modify it outside the intended operations. Return an appropriate independent snapshot or immutable representation instead; shallow copies do not isolate nested mutable values.",
     "front_uk": "Чому навіть getter без setter може спричинити витік mutable state?",
     "back_uk": "Посилання на внутрішню змінювану колекцію дозволяє клієнтам змінювати її поза передбаченими операціями. Повертай відповідний незалежний snapshot або незмінюване представлення; shallow copy не ізолює вкладені змінювані значення."
+  },
+  {
+    "id": "oop-002",
+    "section": "OOP",
+    "topic": "Encapsulation and Information Hiding",
+    "front": "How should public operations preserve an object invariant?",
+    "back": "Validate all relevant input types, value constraints and the proposed state before committing changes. An invalid operation must not leave the object in an invalid state. For example, a counter restricted to non-negative integers must reject fractional and negative increments.",
+    "front_uk": "Як публічні операції повинні забезпечувати дотримання інваріанта об'єкта?",
+    "back_uk": "Перед зміною стану перевіряй усі потрібні типи аргументів, обмеження значень і запропонований новий стан. Некоректна операція не повинна залишати об'єкт у некоректному стані. Наприклад, лічильник невід'ємних цілих чисел має відхиляти дробові та від'ємні прирости."
   }
 ]
