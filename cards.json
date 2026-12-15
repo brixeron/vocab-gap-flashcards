@@ -3067,5 +3067,23 @@
     "back": "Validate all relevant input types, value constraints and the proposed state before committing changes. An invalid operation must not leave the object in an invalid state. For example, a counter restricted to non-negative integers must reject fractional and negative increments.",
     "front_uk": "Як публічні операції повинні забезпечувати дотримання інваріанта об'єкта?",
     "back_uk": "Перед зміною стану перевіряй усі потрібні типи аргументів, обмеження значень і запропонований новий стан. Некоректна операція не повинна залишати об'єкт у некоректному стані. Наприклад, лічильник невід'ємних цілих чисел має відхиляти дробові та від'ємні прирости."
+  },
+  {
+    "id": "gap-227",
+    "section": "OOP",
+    "topic": "Abstraction, Interfaces and Contracts",
+    "front": "What is the role of abstraction in object-oriented design?",
+    "back": "Select the capabilities and behavior relevant to a client, without requiring the client to understand irrelevant implementation details. An abstraction can be expressed through ordinary public methods, a Protocol or an abstract base class.",
+    "front_uk": "Яку роль відіграє абстракція в об'єктно-орієнтованому проєктуванні?",
+    "back_uk": "Виділяє суттєві для клієнта можливості та поведінку, не вимагаючи знання несуттєвих деталей реалізації. Абстракцію можна виразити звичайними публічними методами, Protocol або абстрактним базовим класом."
+  },
+  {
+    "id": "oop-003",
+    "section": "OOP",
+    "topic": "Abstraction, Interfaces and Contracts",
+    "front": "What does a behavioral contract specify?",
+    "back": "It specifies valid inputs, results, observable state changes, failure behavior and other guarantees. For example, a lookup may promise to return None for an absent record and raise an exception when the store is unavailable. Type signatures alone do not establish these semantics.",
+    "front_uk": "Що визначає поведінковий контракт?",
+    "back_uk": "Допустимі аргументи, результати, спостережувані зміни стану, поведінку при відмовах та інші гарантії. Наприклад, пошук може обіцяти None для відсутнього запису та виняток при недоступності сховища. Самі сигнатури типів не визначають ці правила."
   }
 ]
