@@ -3085,5 +3085,41 @@
     "back": "It specifies valid inputs, results, observable state changes, failure behavior and other guarantees. For example, a lookup may promise to return None for an absent record and raise an exception when the store is unavailable. Type signatures alone do not establish these semantics.",
     "front_uk": "Що визначає поведінковий контракт?",
     "back_uk": "Допустимі аргументи, результати, спостережувані зміни стану, поведінку при відмовах та інші гарантії. Наприклад, пошук може обіцяти None для відсутнього запису та виняток при недоступності сховища. Самі сигнатури типів не визначають ці правила."
+  },
+  {
+    "section": "OOP",
+    "topic": "Polymorphism and Dynamic Dispatch",
+    "id": "gap-228",
+    "front": "What is subtype polymorphism?",
+    "back": "Client code uses different implementations through a shared behavioral contract. Each object supplies the required operation without the client branching on its concrete type.",
+    "front_uk": "Що таке subtype polymorphism?",
+    "back_uk": "Клієнтський код використовує різні реалізації за спільним поведінковим контрактом. Кожен об'єкт надає потрібну операцію без розгалуження клієнта за конкретним типом."
+  },
+  {
+    "section": "OOP",
+    "topic": "Polymorphism and Dynamic Dispatch",
+    "id": "oop-004",
+    "front": "What does dynamic dispatch select?",
+    "back": "It selects the concrete method implementation at runtime. In normal Python instance method lookup, the actual object's class and its method resolution order govern which method is found.",
+    "front_uk": "Що вибирає dynamic dispatch?",
+    "back_uk": "Конкретну реалізацію методу під час виконання. Для звичайного пошуку методу екземпляра Python визначальними є фактичний клас об'єкта та порядок пошуку методів (MRO)."
+  },
+  {
+    "section": "OOP",
+    "topic": "Polymorphism and Dynamic Dispatch",
+    "id": "oop-005",
+    "front": "Does Python duck typing require inheritance?",
+    "back": "No. A caller can use an object's compatible operations without requiring a particular base class. The operations must also satisfy the expected behavioral contract.",
+    "front_uk": "Чи вимагає duck typing у Python успадкування?",
+    "back_uk": "Ні. Клієнт може використовувати сумісні операції об'єкта без вимоги певного базового класу. Операції також мають виконувати очікуваний поведінковий контракт."
+  },
+  {
+    "section": "OOP",
+    "topic": "Polymorphism and Dynamic Dispatch",
+    "id": "oop-006",
+    "front": "How does overriding differ from overloading in Python?",
+    "back": "Overriding replaces an inherited method in a derived class. Classical signature-based overloading is not provided automatically by Python def: a later same-name definition replaces the earlier one. typing.overload describes call signatures for static analysis, not runtime dispatch.",
+    "front_uk": "Чим overriding відрізняється від overloading у Python?",
+    "back_uk": "Overriding перевизначає успадкований метод у похідному класі. Звичайний Python def не забезпечує автоматичного класичного перевантаження за сигнатурою: пізніше однойменне визначення замінює попереднє. typing.overload описує сигнатури для статичного аналізу, а не для runtime-dispatch."
   }
 ]
