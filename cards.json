@@ -3121,5 +3121,32 @@
     "back": "Overriding replaces an inherited method in a derived class. Classical signature-based overloading is not provided automatically by Python def: a later same-name definition replaces the earlier one. typing.overload describes call signatures for static analysis, not runtime dispatch.",
     "front_uk": "Чим overriding відрізняється від overloading у Python?",
     "back_uk": "Overriding перевизначає успадкований метод у похідному класі. Звичайний Python def не забезпечує автоматичного класичного перевантаження за сигнатурою: пізніше однойменне визначення замінює попереднє. typing.overload описує сигнатури для статичного аналізу, а не для runtime-dispatch."
+  },
+  {
+    "section": "OOP",
+    "topic": "Association / has-a",
+    "id": "oop-007",
+    "front": "How is UML association multiplicity read?",
+    "back": "The multiplicity shown at one end specifies how many instances at that end may be related to one instance at the opposite end. For example, 0..* means zero or more, while 1 means exactly one.",
+    "front_uk": "Як читати multiplicity асоціації в UML?",
+    "back_uk": "Кратність біля одного кінця визначає, скільки екземплярів цього кінця можуть бути пов'язані з одним екземпляром протилежного кінця. Наприклад, 0..* — нуль або більше, 1 — рівно один."
+  },
+  {
+    "section": "OOP",
+    "topic": "Association / has-a",
+    "id": "oop-008",
+    "front": "What is association navigability?",
+    "back": "Navigability describes the direction in which related objects can be accessed. A unidirectional association supports navigation from one side; bidirectional navigation is supported from both sides. It does not determine ownership or multiplicity.",
+    "front_uk": "Що означає navigability асоціації?",
+    "back_uk": "Навігація описує, з якого боку можна отримати доступ до пов'язаних об'єктів. Unidirectional — з одного боку, bidirectional — з обох. Це не визначає ownership чи multiplicity."
+  },
+  {
+    "section": "OOP",
+    "topic": "Association / has-a",
+    "id": "oop-009",
+    "front": "Does a mandatory association imply ownership?",
+    "back": "No. Multiplicity 1 says a related object is required; it does not by itself make that object an owned part or determine deletion policy. A domain can forbid an absent link while managing each participant's lifetime separately.",
+    "front_uk": "Чи означає обов'язкова асоціація ownership?",
+    "back_uk": "Ні. Кратність 1 означає, що пов'язаний об'єкт обов'язковий, але сама по собі не робить його частиною, якою володіють, і не визначає правила видалення. Домен може вимагати наявність зв'язку, але керувати життєвими циклами учасників окремо."
   }
 ]
