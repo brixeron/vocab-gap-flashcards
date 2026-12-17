@@ -3148,5 +3148,23 @@
     "back": "No. Multiplicity 1 says a related object is required; it does not by itself make that object an owned part or determine deletion policy. A domain can forbid an absent link while managing each participant's lifetime separately.",
     "front_uk": "Чи означає обов'язкова асоціація ownership?",
     "back_uk": "Ні. Кратність 1 означає, що пов'язаний об'єкт обов'язковий, але сама по собі не робить його частиною, якою володіють, і не визначає правила видалення. Домен може вимагати наявність зв'язку, але керувати життєвими циклами учасників окремо."
+  },
+  {
+    "section": "OOP",
+    "topic": "Aggregation / weak part-of",
+    "id": "oop-010",
+    "front": "When is aggregation more meaningful than an ordinary association?",
+    "back": "When one object groups other independently managed objects as parts of a whole. A reference or collection alone does not establish a whole–part relationship.",
+    "front_uk": "Коли Aggregation змістовніша за звичайну Association?",
+    "back_uk": "Коли один об'єкт групує інші незалежно керовані об'єкти як частини цілого. Саме посилання або колекція не доводять відношення ціле–частина."
+  },
+  {
+    "section": "OOP",
+    "topic": "Aggregation / weak part-of",
+    "id": "oop-011",
+    "front": "What does the hollow UML diamond indicate, and what cannot be inferred from it?",
+    "back": "It marks the whole end of a shared aggregation. Its exact semantics are domain-dependent; multiplicity, navigability and membership/deletion rules must be specified separately.",
+    "front_uk": "Що позначає порожній ромб UML і чого з нього не можна вивести?",
+    "back_uk": "Він позначає кінець цілого у shared aggregation. Точна семантика залежить від домену; кратність, навігацію та правила членства й видалення задають окремо."
   }
 ]
